@@ -2,12 +2,12 @@
  "surum": 1,
  "dosyalar": {
   "sarj.txt": {
-   "zaman": 1795862785230,
+   "zaman": 1795949583042,
    "sayi": 13303,
    "boyut": 1088678
   },
   "opet.json": {
-   "zaman": 1795862913207,
+   "zaman": 1795949760255,
    "sayi": 82,
    "boyut": 26488
   },
@@ -22,10 +22,10 @@
    "boyut": 739478
   },
   "sarj_fiyat.txt": {
-   "zaman": 1795852189024,
+   "zaman": 1795949665409,
    "sayi": 33,
    "boyut": 2361
   }
  },
- "guncelleme": 1795862913207
+ "guncelleme": 1795949760255
 }
