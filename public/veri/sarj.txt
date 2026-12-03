@@ -1514,7 +1514,6 @@ S;C;40.583444;34.964824;1;1;60.0;0;PROMASTER;PROMASTER • HİTİT PARK 2 SİTES
 S;C;40.71756;31.524687;1;0;180.0;0;PROMASTER;PROMASTER • BOLU ABANT İZZET BAYSAL DİŞ HEKİMLİĞİ
 S;C;40.714699;31.516895;0;1;22.0;0;PROMASTER;PROMASTER • Bolu Üniversitesi İdari Bina
 S;C;40.715515;31.513987;0;1;22.0;0;PROMASTER;PROMASTER • Bolu Üniversitesi Kültür Merkezi
-S;C;41.058709;28.714431;1;1;120.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Bizim Evler 4 Sitesi
 S;C;39.947343;32.76357;0;1;22.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Ostim
 S;C;39.904204;32.868652;0;1;22.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Cankaya
 S;C;41.125793;29.05473;0;1;11.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin İstinye
@@ -1566,6 +1565,7 @@ S;C;41.088128;28.98265;1;1;180.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zep
 S;C;36.841349;30.596518;1;0;120.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Toyota Yazıcı
 S;C;36.666382;29.109889;1;1;60.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Bezay Otel
 S;C;40.98951;28.63099;1;0;120.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin A Gross Market
+S;C;41.058709;28.714431;1;1;120.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Bizim Evler 4 Sitesi
 S;C;40.96013;28.82765;0;1;7.0;0;GREEN ŞARJ İSTASYONLARI;GREEN ŞARJ İSTASYONLARI • Pembe Köşk
 S;C;41.005454;28.81595;1;1;60.0;0;GREEN ŞARJ İSTASYONLARI;GREEN ŞARJ İSTASYONLARI • Borsa Kule
 S;C;39.86491;32.85126;0;1;7.0;0;GREEN ŞARJ İSTASYONLARI;GREEN ŞARJ İSTASYONLARI
@@ -3675,7 +3675,6 @@ S;C;37.820229;27.487761;1;0;360.0;0;Otojet;Otojet - TotalEnergies Argavlı
 S;C;39.91076;32.742487;1;0;150.0;0;Otojet;Otojet - Renault Mais Ankara
 S;C;39.84767;32.71109;1;0;30.0;0;Otojet;Otojet - DOCO Beytepe
 S;C;39.945736;32.760256;1;0;30.0;0;Otojet;Otojet - DOCO Macunköy
-S;C;39.95515;32.69367;1;1;150.0;0;Otojet;Otojet - Kars Petrol
 S;C;39.884384;32.811518;1;1;150.0;0;Otojet;Otojet - Cihan Oto
 S;C;39.897704;32.648437;1;1;60.0;0;Otojet;Otojet - Yılpet Enerji
 S;C;39.86511;32.7116;1;0;30.0;0;Otojet;Otojet - DOCO Ümitköy
@@ -3720,6 +3719,7 @@ S;C;36.84578;28.25617;1;1;180.0;0;Otojet;Otojet - Blue Port AVM
 S;C;36.9469;30.853601;1;0;60.0;0;Otojet;Otojet - Yeğinaltay Petrol
 S;C;40.47522;33.273722;1;0;60.0;0;Otojet;Otojet - M Oil Dilara Akaryakıt
 S;C;40.5276;29.3418;1;0;180.0;0;Otojet;Otojet - TotalEnergies Orhangazi İzmir Yönü
+S;C;39.95515;32.69367;1;1;150.0;0;Otojet;Otojet - Kars Petrol
 S;C;40.360329;36.106148;1;0;120.0;0;Otopriz;Otopriz • İso Gross, Turhal - DC
 S;C;40.68156;36.552526;1;0;120.0;0;Otopriz;Otopriz • Başak Petrol, Erbaa - DC
 S;C;40.28431;36.550019;1;0;120.0;0;Otopriz;Otopriz • Yeşil Vadi, Tokat Merkez - DC
@@ -7415,10 +7415,10 @@ S;C;39.813997;32.713369;0;1;22.0;0;ERC SİSTEM;ERC SİSTEM • Çağdaş Market 
 S;C;39.890694;32.640802;0;1;22.0;0;ERC SİSTEM;ERC SİSTEM • Çağdaş Market Bağlıca-3 Şubesi
 S;C;39.897243;32.652734;0;1;22.0;0;ERC SİSTEM;ERC SİSTEM • Çağdaş Market Bağlıca-1 Şubesi
 S;C;39.886194;32.88636;0;1;22.0;0;ERC SİSTEM;ERC SİSTEM • Çağdaş Market Kırkkonaklar Şubesi
+S;C;37.262304;35.845384;1;1;60.0;0;ACROBAT;ACROBAT • Öz Nergizler
 S;C;37.02572;37.299767;0;1;22.0;0;ACROBAT;ACROBAT • Brent Lojistik
 S;C;37.208031;36.401244;0;1;11.0;0;ACROBAT;ACROBAT • Bpet Düziçi
 S;C;37.032175;36.079144;0;1;11.0;0;ACROBAT;ACROBAT • Gani Oğulları
-S;C;37.262304;35.845384;1;1;60.0;0;ACROBAT;ACROBAT • Öz Nergizler
 S;C;36.966894;35.625956;0;1;11.0;0;ACROBAT;ACROBAT • Berrak Makina
 S;C;36.978477;35.390226;0;1;11.0;0;ACROBAT;ACROBAT • Utku Ahşap Dünyası
 S;C;41.012491;28.94786;0;1;22.0;0;ECOCONNECT;ECOCONNECT • Empark İskenderpaşa Şarj İstasyonu
@@ -8037,6 +8037,7 @@ S;C;40.848225;33.216256;1;0;160.0;0;ovolt;ovolt • GÖKMENOĞLU PETROL OPET
 S;C;37.730727;28.605915;0;1;22.0;0;ovolt;ovolt • T.C. Karacasu Hükümet Konağı
 S;C;36.856536;30.606151;1;0;240.0;0;ovolt;ovolt • OPET ERDEM PETROL (HURMA)
 S;C;36.921467;30.676183;1;0;240.0;0;ovolt;ovolt • OPET ERDEM PETROL ANTALYA (SAKARYA)
+S;C;38.348455;33.95797;1;0;240.0;0;ovolt;ovolt • MAVİ ÇARŞI OPET
 S;C;38.476589;28.113173;1;0;120.0;0;HIZZLAN Charge N'Drive;HIZZLAN Charge N'Drive • REY MANES HOTEL
 S;C;38.315593;27.137462;1;0;120.0;0;HIZZLAN Charge N'Drive;HIZZLAN Charge N'Drive • ALTAY SPOR KULUBÜ
 S;C;39.675843;27.942812;1;0;120.0;0;HIZZLAN Charge N'Drive;HIZZLAN Charge N'Drive • BALIKESİR OTOBÜS TERMİNALİ
@@ -8270,6 +8271,7 @@ S;C;38.560415;38.239386;1;0;240.0;0;MKS-ŞARJ;MKS-ŞARJ • GEZSAN PETROL YAZIHA
 S;C;41.0367;28.7833;0;1;11.0;0;MKS-ŞARJ;MKS-ŞARJ • ADRES ATAKENT EVLERİ
 S;C;41.037404;28.783959;1;0;120.0;0;MKS-ŞARJ;MKS-ŞARJ • ADRES ATAKENT EVLERİ  SİTESİ DC
 S;C;40.976111;28.814167;1;1;240.0;0;MKS-ŞARJ;MKS-ŞARJ • ATATÜRK HAVALİMANI MİLLET BAHÇESİ
+S;C;38.670571;34.741175;1;0;240.0;0;MKS-ŞARJ;MKS-ŞARJ • DEDEMAN OTEL NEVŞEHİR
 S;C;38.781348;30.486692;0;1;22.0;0;biogreen;BioGreen: Söztürk Hotel - 22 kW AC
 S;C;41.652796;26.600113;0;1;22.0;0;biogreen;BioGreen: Adresin Hotel - 22 kW AC
 S;C;36.898893;30.699867;0;1;22.0;0;biogreen;BioGreen: Grand Kayalar Otel - 22 kW AC
@@ -8745,6 +8747,9 @@ S;C;37.394514;38.864194;1;0;300.0;0;ASTOR;ASTORŞARJ İKRA PETROL
 S;C;37.087286;37.426353;1;0;300.0;0;ASTOR;ASTORŞARJ ŞEHİTKAMİL BOSSAN HOSPİTAL
 S;C;39.875354;32.651685;1;0;300.0;0;ASTOR;ASTORŞARJ ELYA CENTER
 S;C;41.01114;28.65838;1;0;300.0;0;ASTOR;ASTORŞARJ ESENYURT CARREFOURSA
+S;C;36.673757;29.102753;1;1;180.0;0;ASTOR;ASTORŞARJ FETHİYE JİVA BEACH RESORT
+S;C;38.35258;38.04509;1;0;180.0;0;ASTOR;ASTORŞARJ AKÇADAĞ KINAY KARDEŞLER AKARYAKIT
+S;C;41.391938;26.800146;1;0;180.0;0;ASTOR;ASTORŞARJ KIRCASALİH BELEDİYESİ
 S;C;37.030408;27.409079;0;1;22.0;0;zes;zes • Karinna Gümbet
 S;C;36.963516;27.298379;0;1;22.0;0;zes;zes • Kefaluka Resort Hotel
 S;C;39.535522;31.662464;0;1;22.0;0;zes;zes • Nasrettin Hoca Dinlenme Tesisleri
@@ -10884,6 +10889,7 @@ S;C;41.00087;28.68601;1;1;120.0;0;efish;efish • AVCILAR TİCARET MERKEZİ
 S;C;38.7544;35.6072;1;1;80.0;0;efish;efish • RADİSSON MOUNT ERCİYES
 S;C;41.054734;28.791085;1;0;120.0;0;efish;efish • ARENAPARK AVM DC
 S;C;38.723416;35.49474;1;0;120.0;0;efish;efish • RADİSSON BLU KAYSERİ 2
+S;C;40.998998;28.634743;1;0;180.0;0;efish;efish • ALYA GRANDİS
 S;C;40.991873;29.045892;1;0;120.0;0;Qopuz Energy proton neutron;Qopuz Energy proton neutron • Kentplus Sitesi A Blok
 S;C;40.933235;29.313123;1;0;60.0;0;Qopuz Energy proton neutron;Qopuz Energy proton neutron • Mopaş Kurtköy
 S;C;40.940368;29.14284;1;0;30.0;0;Qopuz Energy proton neutron;Qopuz Energy proton neutron • Mopaş Zümrütevler
@@ -10900,9 +10906,9 @@ S;C;40.98945;29.06609;0;1;22.0;0;Qopuz Energy proton neutron;Qopuz Energy proton
 S;C;41.01928;29.05168;1;0;180.0;0;Qopuz Energy proton neutron;Qopuz Energy proton neutron • Marmara Cağ Kebap
 S;C;40.989775;29.06694;0;1;11.0;0;Qopuz Energy proton neutron;Qopuz Energy proton neutron • Brooklyn Park 2
 S;C;36.978924;35.389489;0;1;11.0;0;ACROBAT;ACROBAT • Gündüz Kardeşler
+S;C;37.050884;36.116229;1;1;60.0;0;ACROBAT;ACROBAT • Veli Fidan Tarım
 S;C;37.23928;36.452127;1;1;60.0;0;ACROBAT;ACROBAT • GO Düziçi
 S;C;37.010614;35.264846;0;1;10.9;0;ACROBAT;ACROBAT • Eonus Şarj İstasyonu
-S;C;37.050884;36.116229;1;1;60.0;0;ACROBAT;ACROBAT • Veli Fidan Tarım
 S;C;36.747351;29.955085;1;0;180.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • ÖZKUR KURUYEMİŞ
 S;C;36.70652;29.91787;1;0;180.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • Ünal Soğuk Hava Deposu
 S;C;41.007593;28.623216;0;1;22.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • CV Charging-Vista Residenza 4
@@ -11579,6 +11585,7 @@ S;C;40.753502;30.002425;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;
 S;C;38.721731;35.497269;1;1;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • Forum Kayseri Alışveriş Merkezi Şarj İstasyonu
 S;C;40.767227;30.004345;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KAVANİUM ÇARŞI AVM
 S;C;40.822327;29.933622;1;0;240.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TEPE RESİDENCE
+S;C;40.783868;29.977374;0;1;11.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • GREEN HİLL SİTESİ
 S;C;40.995927;28.824156;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH A BLOK
 S;C;40.995263;28.824971;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH C BLOK
 S;C;40.995296;28.823902;0;1;22.0;0;TAMŞARJ;TAMŞARJ • Nish İstanbul A Blok
@@ -12583,7 +12590,6 @@ S;C;41.29618;28.00219;0;1;11.0;0;wat mobilite;wat mobilite • Narin Park Evleri
 S;C;39.9858;32.65905;1;0;180.0;0;wat mobilite;wat mobilite • Başakşehir 2. Etap Sitesi Dış
 S;C;40.799295;29.995086;1;0;180.0;0;wat mobilite;wat mobilite • Opet Öz Nida
 S;C;39.083431;26.898789;1;0;180.0;0;wat mobilite;wat mobilite • Örs Dikili
-S;C;39.9718;32.77108;1;1;180.0;0;wat mobilite;wat mobilite • Anadolu 1919
 S;C;36.7715;31.42217;1;0;90.0;0;wat mobilite;wat mobilite • Sorgun Acısu Şok
 S;C;39.98935;32.725139;1;0;180.0;0;wat mobilite;wat mobilite • Mc Donald's Yuva
 S;C;37.543645;29.045835;1;0;180.0;0;wat mobilite;wat mobilite • Enerji Park
@@ -12608,6 +12614,7 @@ S;C;37.610109;30.51365;1;0;180.0;0;wat mobilite;wat mobilite • Long Güneş Pe
 S;C;40.942278;29.127623;1;0;120.0;0;wat mobilite;wat mobilite • Club Aydınoğlu
 S;C;40.177837;26.430422;0;1;22.0;0;wat mobilite;wat mobilite • Ardes Elegance
 S;C;36.875412;30.708227;1;1;30.0;0;wat mobilite;wat mobilite • Divan Talya Otel
+S;C;39.9718;32.77108;1;0;180.0;0;wat mobilite;wat mobilite • Anadolu 1919
 S;C;36.841447;31.117213;1;0;180.0;0;ODEON ŞARJ;ODEON ŞARJ • Xanadu Otel Otopark-2
 S;C;36.86049;31.078773;0;1;22.0;0;ODEON ŞARJ;ODEON ŞARJ • Xanadu Lojman Otopark
 S;C;36.890693;31.224202;1;0;180.0;0;ODEON ŞARJ;ODEON ŞARJ • BEPET Akaryakıt Şarj İstasyonu
@@ -13067,6 +13074,7 @@ S;C;38.0839;35.361;1;0;150.0;0;CNS Solar ŞARJ;CNS Solar ŞARJ • CNS NARTAŞ M
 S;C;38.7277;35.493;1;1;80.0;0;CNS Solar ŞARJ;CNS Solar ŞARJ • CNS SAHABİYE-2
 S;C;38.758;35.4961;1;1;80.0;0;CNS Solar ŞARJ;CNS Solar ŞARJ • CNS ZÜMRÜT-1
 S;C;36.644048;34.37128;1;1;100.0;0;CNS Solar ŞARJ;CNS Solar ŞARJ • CNS ZİYA ERDEN TATİL KÖYÜ
+S;C;38.7442;35.4979;1;1;100.0;0;CNS Solar ŞARJ;CNS Solar ŞARJ • CNS YAKUT-1
 S;C;37.6944;30.3473;0;1;22.0;0;windmark;windmark • 001-002
 S;C;37.6891;30.3404;0;1;22.0;0;windmark;windmark • 003-004
 S;C;37.692;30.3402;0;1;22.0;0;windmark;windmark • 005-006
