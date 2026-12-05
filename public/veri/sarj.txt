@@ -406,6 +406,9 @@ S;C;38.7383;35.4271;1;0;240.0;0;K-ŞARJ;K-ŞARJ • OSMAN KAVUNCU MH. TEİAŞ G�
 S;C;38.735582;35.36512;1;1;240.0;0;K-ŞARJ;K-ŞARJ • OSB 12. CADDE ESKİ BÖLGE MÜDÜRLÜK BİNASI YANI
 S;C;38.7584;35.563;1;1;80.0;0;K-ŞARJ;K-ŞARJ • YAVUZ SELİM MH. 416. SK.
 S;C;38.5297;35.5259;1;0;240.0;0;K-ŞARJ;K-ŞARJ • ERCİYES DAĞI MAGNA APEX
+S;C;38.7791;35.577;1;0;240.0;0;K-ŞARJ;K-ŞARJ • BEYAZŞEHİR 820. SK
+S;C;38.7298;35.5362;1;0;30.0;0;K-ŞARJ;K-ŞARJ • YILDIRIM BEYAZIT CIRLAVUK SOKAK
+S;C;38.7076;35.4949;1;0;30.0;0;K-ŞARJ;K-ŞARJ • ESENYURT EMEK SOKAK
 S;C;41.085564;28.968503;1;0;180.0;0;SHELL;SHELL KAĞITHANE - OSMANPAŞA
 S;C;41.071778;28.693916;1;0;180.0;0;SHELL;SHELL BAHÇEŞEHİR GÖLET
 S;C;38.39852;27.077819;1;0;180.0;0;SHELL;SHELL GÜZELYALI
@@ -1152,7 +1155,6 @@ S;C;37.98329;32.52033;0;1;11.0;0;Monokon elektrik;Monokon elektrik • FLORYA WE
 S;C;37.80923;32.429582;0;1;22.0;0;Monokon elektrik;Monokon elektrik • GÜNDOĞDU PETR.ÜRÜNLERİ
 S;C;37.563821;32.841875;1;0;90.0;0;Monokon elektrik;Monokon elektrik • BUĞDAYLAR PETROL
 S;C;37.831;32.415;0;1;22.0;0;Monokon elektrik;Monokon elektrik • 5 INC MERAM
-S;C;37.8396;32.4658;0;1;22.0;0;Monokon elektrik;Monokon elektrik • GÜVENPARK KONUTLARI SAKARYA SİTESİ
 S;C;37.941143;32.515338;0;1;7.0;0;Monokon elektrik;Monokon elektrik • FLZ OTO LASTİK
 S;C;37.8701;32.4661;0;1;22.0;0;Monokon elektrik;Monokon elektrik • ARMAĞAN KOLEJİ - MERAM
 S;C;39.652545;32.805518;0;1;22.0;0;Monokon elektrik;Monokon elektrik • GÜDERLER ET RESTAURANT - YAĞLIPINAR
@@ -1164,21 +1166,16 @@ S;C;37.5173;34.0522;0;1;22.0;0;Monokon elektrik;Monokon elektrik • REFİK KOÇ
 S;C;37.934488;32.573523;1;1;60.0;0;Monokon elektrik;Monokon elektrik • RAVZA CAMİİ ÖNÜ
 S;C;39.182617;33.129153;1;0;180.0;0;Monokon elektrik;Monokon elektrik • AYRANCI DİNLENME TESİSLERİ
 S;C;37.9853;32.60254;1;0;120.0;0;Monokon elektrik;Monokon elektrik • KOS BANKALAR
-S;C;37.8797;32.4303;0;1;22.0;0;Monokon elektrik;Monokon elektrik • BAŞAK KOLEJİ - MERAM
 S;C;38.143356;31.67517;1;0;120.0;0;Monokon elektrik;Monokon elektrik • DOĞANHİSAR BELEDİYE BİNASI OTOPARK
 S;C;38.3792;34.0159;0;1;22.0;0;Monokon elektrik;Monokon elektrik • AK İRFAN KOLEJİ
 S;C;37.919095;32.525209;1;1;60.0;0;Monokon elektrik;Monokon elektrik • GÜRBÜZOĞULLARI - SELÇUKLU
-S;C;37.860928;32.469998;0;1;22.0;0;Monokon elektrik;Monokon elektrik • BEYZADE 2 EVLERİ
 S;C;37.984915;32.59048;1;1;120.0;0;Monokon elektrik;Monokon elektrik • FERA COFFEE PELEN MERKEZ ANKARA YOLU
 S;C;39.751657;32.804486;0;1;22.0;0;Monokon elektrik;Monokon elektrik • ULAŞAN OTEL
-S;C;37.8394;32.465;0;1;11.0;0;Monokon elektrik;Monokon elektrik • GÜVENPARK KONUTLARI NİL SİTESİ
 S;C;37.549073;31.88036;0;1;22.0;0;Monokon elektrik;Monokon elektrik • HAMİT PETROL
 S;C;41.02421;28.64759;0;1;22.0;0;Monokon elektrik;Monokon elektrik • HILLSTANBUL KONAKLARI
-S;C;37.934481;32.513602;0;1;22.0;0;Monokon elektrik;Monokon elektrik • YAVUZ RENAULT ÖZEL SERVİSİ
 S;C;38.279;31.889;1;1;120.0;0;Monokon elektrik;Monokon elektrik • ILGIN BELEDİYESİ TERMAL SU OYUNLARI PARKI
 S;C;38.1967;33.3441;1;0;90.0;0;Monokon elektrik;Monokon elektrik • KELİKLER PERTOL
 S;C;37.947886;32.495173;0;1;11.0;0;Monokon elektrik;Monokon elektrik • İSTANBUL PASTANESİ
-S;C;38.257708;32.414412;0;1;7.0;0;Monokon elektrik;Monokon elektrik • SARAYÖNÜ  TOKİ 4. ETAP
 S;C;37.97341;32.60948;0;1;22.0;0;Monokon elektrik;Monokon elektrik • KOS Cami Yanı
 S;C;40.610961;27.106566;1;0;60.0;0;Monokon elektrik;Monokon elektrik • MARMARA 5 SAHİL SİTESİ
 S;C;38.328303;33.980237;1;1;120.0;0;Monokon elektrik;Monokon elektrik • Aksaray Üniversitesi İktisadi ve İdari Bilimler Fakültesi
@@ -2233,6 +2230,7 @@ S;C;38.056168;30.145585;1;0;180.0;0;AOSTECHNOLOGY;AOSTECHNOLOGY • Iyaş Dinar 
 S;C;40.557169;33.613797;0;1;22.0;0;AOSTECHNOLOGY;AOSTECHNOLOGY • Tuz Life Otel AC
 S;C;40.595098;33.633501;1;0;120.0;0;AOSTECHNOLOGY;AOSTECHNOLOGY • RTE Parkı DC
 S;C;38.614577;27.402168;1;1;180.0;0;AOSTECHNOLOGY;AOSTECHNOLOGY • Yunusemre Belediye Binası Otoparkı
+S;C;37.169675;28.380331;1;0;120.0;0;AOSTECHNOLOGY;AOSTECHNOLOGY • Muğla Kötekli DC
 S;C;39.331597;26.652403;0;1;22.0;0;solarşarj;solarşarj • Mola Cunda Otel
 S;C;41.004383;28.683927;1;1;120.0;0;solarşarj;solarşarj • Marmara Otomotiv
 S;C;40.204338;27.726994;0;1;22.0;0;solarşarj;solarşarj • Gönen OSB
@@ -6260,6 +6258,10 @@ S;C;38.360426;28.519758;1;0;240.0;0;Trugo;Trugo • Can Deluxe Otel
 S;C;37.00815;31.759736;1;0;180.0;0;Trugo;Trugo • Efendi Köfte
 S;C;40.962;38.7412;1;0;120.0;0;Trugo;Trugo • Giresun Espiye Devlet Hastanesi
 S;C;41.041826;28.835567;1;0;120.0;0;Trugo;Trugo • Bağcılar Kadir Topbaş Halk Sarayı
+S;C;41.07299;28.886759;1;0;120.0;0;Trugo;Trugo • Birikim Petrol Akaryakıt İstasyonu
+S;C;36.807507;31.346432;1;0;240.0;0;Trugo;Trugo • Stone AVM
+S;C;39.902847;41.275128;1;0;160.0;0;Trugo;Trugo • Yoncalık Petrol Akaryakıt İstasyonu
+S;C;38.730331;35.480751;1;0;240.0;0;Trugo;Trugo • Shell Kayseri OSB
 S;C;37.04048;27.41107;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • BODRUM OASIS AVM
 S;C;38.6695;39.187035;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • RAMADA BY WYNDHAM ELAZIĞ
 S;C;40.90846;38.37049;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • GİRESUN SABAH CENTER AVM
@@ -9394,7 +9396,6 @@ S;C;40.734951;30.029434;0;1;22.0;0;zes;zes • Kartepe Belediyesi
 S;C;40.720285;30.367986;0;1;22.0;0;zes;zes • Sakarya Köfteci Mert
 S;C;38.594107;34.905073;0;1;22.0;0;zes;zes • Ajwa Kapadokya Hotel
 S;C;37.8943;32.4812;0;1;22.0;0;zes;zes • Anemon Hotel Konya
-S;C;37.477769;34.047162;0;1;22.0;0;zes;zes • Dem AŞ Akaryakıt Konya
 S;C;37.674636;34.330074;0;1;22.0;0;zes;zes • DMR Akaryakıt Konya
 S;C;37.886024;32.460411;0;1;22.0;0;zes;zes • Ibis Hotel Konya
 S;C;37.815778;32.557048;0;1;22.0;0;zes;zes • Karaaslan Hobi Bahçeleri Konya
@@ -10629,6 +10630,14 @@ S;C;38.927993;27.70282;1;0;180.0;0;zes;zes • Oksijen O320 İstanbul Yönü
 S;C;38.930311;27.703305;1;0;180.0;0;zes;zes • Oksijen O320 İzmir Yönü
 S;C;39.437496;31.559413;1;0;720.0;0;zes;zes • TŞOF Sivrihisar DC
 S;C;39.08668;26.916823;1;0;400.0;0;zes;zes • Ramiz Plus Dikili
+S;C;41.07024;36.030337;1;0;60.0;0;zes;zes • An İnşaat Acar Petrol Kavak
+S;C;36.802195;34.567973;1;0;160.0;0;zes;zes • Ekinci Solaris
+S;C;38.722611;35.497211;1;0;180.0;0;zes;zes • Forum Kayseri AVM
+S;C;36.785298;34.588565;1;0;180.0;0;zes;zes • Forum Mersin AVM
+S;C;39.90815;32.750453;1;1;60.0;0;zes;zes • ODTÜ Teknokent Bilişim ve İnovasyon Merkezi
+S;C;39.966118;32.656886;1;0;160.0;0;zes;zes • Onyx Corner
+S;C;41.346873;36.241307;1;0;60.0;0;zes;zes • Orhan Acar Petrol
+S;C;40.226227;29.059722;1;1;400.0;0;zes;zes • Özdilek Bursa AVM
 S;C;40.64941;29.16395;0;1;11.0;0;fixcharge;fixcharge • BEYTTÜRK PLUS
 S;C;40.697575;29.50938;1;1;30.0;0;fixcharge;fixcharge • ALTINOVA BELEDİYESİ
 S;C;40.694691;29.616951;0;1;22.0;0;fixcharge;fixcharge • ESKİ HÜKÜMET KONAĞI
@@ -11019,6 +11028,8 @@ S;C;38.654537;39.149164;1;0;120.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV �
 S;C;36.978407;30.606863;0;1;22.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • CV Charging-Barınak Balıkevi Döşemealtı
 S;C;37.853808;32.549411;1;0;90.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • CW PLUS KONYA
 S;C;41.020855;28.644305;0;1;22.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • İsthanbul Evleri Han5
+S;C;37.959615;32.490189;0;1;22.0;0;biogreen;biogreen • Panorama Konutları
+S;C;37.8475;32.4748;1;0;60.0;0;biogreen;biogreen • Konevi Konutları
 S;C;37.8814;32.4664;0;1;22.0;0;biogreen;biogreen • AVRUPA KONUTLARI
 S;C;38.0583;32.4987;0;1;11.0;0;biogreen;biogreen • Meridyen Sitesi
 S;C;37.8552;32.4762;0;1;22.0;0;biogreen;biogreen • PARK MAHAL E BLOK
@@ -11034,8 +11045,6 @@ S;C;37.88302;32.449;0;1;22.0;0;biogreen;biogreen • Korukent Siteleri
 S;C;37.854;32.472;0;1;18.0;0;biogreen;biogreen • Çarşı Meram İş Merkezleri
 S;C;37.8851;32.4559;0;1;22.0;0;biogreen;biogreen • İnci Köşk Siteleri
 S;C;37.8857;32.4644;0;1;22.0;0;biogreen;biogreen • Üçkon Nisan Konutları
-S;C;37.959615;32.490189;0;1;22.0;0;biogreen;biogreen • Panorama Konutları
-S;C;37.8475;32.4748;1;0;60.0;0;biogreen;biogreen • Konevi Konutları
 S;C;37.0981;41.1514;1;1;180.0;0;AUTOVOLT;AUTOVOLT • Duhok Saray Restoran
 S;C;37.2422;40.6445;0;1;22.0;0;AUTOVOLT;AUTOVOLT • Piran Orman Ürünleri
 S;C;37.2647;41.425;0;1;11.0;0;AUTOVOLT;AUTOVOLT • İzla Pizzeria
@@ -11408,6 +11417,7 @@ S;C;40.987912;29.113091;1;0;120.0;0;VOLTRUN;VOLTRUN • EMP CLINICS ATAŞEHİR
 S;C;37.953096;29.102433;0;1;22.0;0;VOLTRUN;VOLTRUN • RAMADA RESORT BY WYNDHAM PAMUKALE THERMAL HOTEL
 S;C;40.13611;27.675829;1;0;120.0;0;VOLTRUN;VOLTRUN • AYER GIDA OTOPARK
 S;C;38.715069;34.83692;1;0;120.0;0;VOLTRUN;VOLTRUN • SUHAN CAPPADOCIA HOTEL&SPA
+S;C;40.2033;28.3526;1;0;80.0;0;VOLTRUN;VOLTRUN • SELFMİ OTOPARK
 S;C;39.9861;32.7243;0;1;22.0;0;ACROPOL;ACROPOL • Alyapark Sitesi
 S;C;36.848058;30.802992;1;0;120.0;0;ACROPOL;ACROPOL • Ornekkoy Geziyolu Cad.
 S;C;36.55184;32.04215;0;1;22.0;0;ACROPOL;ACROPOL • Another World H Blok
@@ -11831,98 +11841,6 @@ S;C;40.93274;32.04611;0;1;11.0;0;TR CHARGE;TR CHARGE • KORU AURA OTEL
 S;C;40.071058;32.625622;0;1;22.0;0;TR CHARGE;TR CHARGE • OTP OGULTURK PANO MISAFIR
 S;C;39.936913;32.642902;0;1;15.0;0;TR CHARGE;TR CHARGE • PALMİYE EVLERİ
 S;C;41.030177;29.046964;1;1;180.0;0;ecojet;ecojet • AYDIN HOLDİNG GENEL MERKEZ
-S;C;40.212211;28.927612;0;1;22.0;0;5 şarj;5 şarj • Teknik OTO-2  Bursa
-S;C;40.83653;31.16758;1;0;120.0;0;5 şarj;5 şarj • PO Düzce-Düzcem
-S;C;40.23011;28.96439;1;0;120.0;0;5 şarj;5 şarj • PO Nilüfer-Bursa Akaryakıt
-S;C;39.071599;27.116671;1;0;240.0;0;5 şarj;5 şarj • PO Bergama (Aysallar)
-S;C;38.619814;27.357017;1;0;180.0;0;5 şarj;5 şarj • PO Manisa OSB-1
-S;C;38.613796;27.380265;1;0;180.0;0;5 şarj;5 şarj • PO Manisa OSB-2
-S;C;40.498071;30.095285;1;0;180.0;0;5 şarj;5 şarj • PO Pamukova-Aydın Özdemir
-S;C;36.985057;30.625775;1;0;240.0;0;5 şarj;5 şarj • PO Döşemealtı (Kepez)
-S;C;41.028514;28.916573;1;0;180.0;0;5 şarj;5 şarj • PO Zeytinburnu-Alpcansın
-S;C;40.728775;30.147033;1;0;240.0;0;5 şarj;5 şarj • PO Kartepe-Eker
-S;C;41.021871;28.584063;1;0;180.0;0;5 şarj;5 şarj • PO Büyükçekmece-Kapıcıoğlu
-S;C;36.978099;30.576682;1;0;180.0;0;5 şarj;5 şarj • PO Antalya-Berrak
-S;C;40.21203;28.94519;1;0;150.0;0;5 şarj;5 şarj • PO Nilüfer-Nilüfer
-S;C;40.706912;29.849025;1;0;180.0;0;5 şarj;5 şarj • PO Gölcük-Toprak Petrol
-S;C;41.42448;27.117471;1;0;180.0;0;5 şarj;5 şarj • PO Babaeski-Pazarcı Petrol
-S;C;38.27363;28.62117;1;0;180.0;0;5 şarj;5 şarj • PO Alaşehir-Yanıklar Petrol
-S;C;40.875861;26.607292;1;0;150.0;0;5 şarj;5 şarj • PO Keşan-Kale Madencilik
-S;C;38.320285;33.978488;1;0;120.0;0;5 şarj;5 şarj • PO Aksaray-Abaylar
-S;C;38.317047;27.140877;1;1;180.0;0;5 şarj;5 şarj • Özgörkey Otomotiv
-S;C;38.317047;27.140877;1;0;180.0;0;5 şarj;5 şarj • Özgörköy Otomotiv - Gaziemir
-S;C;41.048023;28.807557;1;0;180.0;0;5 şarj;5 şarj • Defacto-Küçükçekmece-2
-S;C;37.052014;35.252925;1;0;180.0;0;5 şarj;5 şarj • PO Çukurova Ödül
-S;C;41.009755;28.830944;1;0;120.0;0;5 şarj;5 şarj • PO Yenibosna-Dinç
-S;C;40.817502;29.367103;1;0;150.0;0;5 şarj;5 şarj • PO Çayırova (Demirler)
-S;C;39.951009;32.836502;1;0;180.0;0;5 şarj;5 şarj • PO Altındağ-Gençlikparkı
-S;C;38.253868;28.659727;1;0;180.0;0;5 şarj;5 şarj • PO Sarıgöl-Günerler
-S;C;40.22625;28.8465;1;0;130.0;0;5 şarj;5 şarj • PO Nilüfer-Görükle
-S;C;41.2237;36.559;1;0;150.0;0;5 şarj;5 şarj • PO Samsun-FKM Lojistik
-S;C;41.331;36.2096;1;0;150.0;0;5 şarj;5 şarj • PO Atakum-Yeni Yüceloğlu
-S;C;39.479937;31.595951;1;0;240.0;0;5 şarj;5 şarj • PO Sivrihisar-Özkaradeniz
-S;C;38.45789;27.410675;1;0;180.0;0;5 şarj;5 şarj • PO Kemalpaşa-Yaman
-S;C;37.288069;27.800612;1;0;180.0;0;5 şarj;5 şarj • PO Milas-İke
-S;C;41.021871;28.584063;1;0;180.0;0;5 şarj;5 şarj • Defacto-Küçükçekmece
-S;C;40.2579;28.9532;1;1;50.0;0;5 şarj;5 şarj • PO Osmangazi-Sura
-S;C;37.387089;27.662681;1;0;180.0;0;5 şarj;5 şarj • PO Milas-İke-2
-S;C;36.912342;31.101872;1;0;120.0;0;5 şarj;5 şarj • PO Serik - Abdullah Ege
-S;C;41.034399;28.628223;1;0;180.0;0;5 şarj;5 şarj • DeFacto Esenyurt
-S;C;38.491295;27.051557;1;0;150.0;0;5 şarj;5 şarj • PO Çiğli (Yaman)
-S;C;41.002191;29.05459;1;0;180.0;0;5 şarj;5 şarj • Akasya AVM-Üsküdar
-S;C;41.002661;29.070726;1;0;120.0;0;5 şarj;5 şarj • Emaar AVM
-S;C;41.006777;29.025125;1;0;300.0;0;5 şarj;5 şarj • PO Üsküdar
-S;C;38.49182;27.040998;1;0;150.0;0;5 şarj;5 şarj • PO Çiğli-Yaman AOSB
-S;C;37.05416;27.378325;1;0;180.0;0;5 şarj;5 şarj • Defacto-Bodrum
-S;C;39.585453;26.906221;1;0;150.0;0;5 şarj;5 şarj • PO Edremit-Çetin
-S;C;36.651315;29.132418;1;0;180.0;0;5 şarj;5 şarj • PO Fethiye-Aysan
-S;C;40.838455;29.407981;1;0;50.0;0;5 şarj;5 şarj • PO Çayırova-Karaca
-S;C;41.129401;29.853421;1;0;50.0;0;5 şarj;5 şarj • PO Şile-Ertürk
-S;C;41.0636;29.17031;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Çekmeköy
-S;C;41.21644;29.15398;1;0;180.0;0;5 şarj;5 şarj • Bi'Mola Poyraz Güney
-S;C;41.193302;29.142445;1;0;180.0;0;5 şarj;5 şarj • Bi'Mola Poyraz Kuzey
-S;C;41.233898;28.886884;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Odayeri
-S;C;41.195786;28.825995;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Işıklar
-S;C;41.197415;28.822262;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Fenertepe
-S;C;41.236229;28.909037;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Çiftalan
-S;C;41.103359;29.29101;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Reşadiye
-S;C;41.08928;29.286948;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Ömerli
-S;C;40.773;29.52;1;0;180.0;0;5 şarj;5 şarj • O3 Dilovası
-S;C;40.282615;28.995436;1;0;180.0;0;5 şarj;5 şarj • O86 Bursa Kuzey İzmir Yönü
-S;C;40.281414;28.994686;1;0;180.0;0;5 şarj;5 şarj • O86 Bursa Kuzey İstanbul Yönü
-S;C;37.207742;28.357625;1;0;180.0;0;5 şarj;5 şarj • PO Menteşe-HAS
-S;C;39.654916;27.729278;1;0;400.0;0;5 şarj;5 şarj • O228 Balıkesir Batı İzmir Yönü
-S;C;39.654485;27.730044;1;0;400.0;0;5 şarj;5 şarj • O228 Balıkesir Batı İstanbul Yönü
-S;C;40.99277;29.10194;0;1;22.0;0;5 şarj;5 şarj • PO Quick Tower
-S;C;39.923771;28.13181;1;0;400.0;0;5 şarj;5 şarj • O178 Susurluk İzmir Yönü
-S;C;39.922838;28.134061;1;0;400.0;0;5 şarj;5 şarj • O178 Susurluk İstanbul Yönü
-S;C;36.919;30.6978;1;0;120.0;0;5 şarj;5 şarj • PO Kepez-İbrahim Temiz
-S;C;41.013282;29.107213;1;0;120.0;0;5 şarj;5 şarj • PO Ümraniye - Atakent
-S;C;40.235114;32.68841;1;0;180.0;0;5 şarj;5 şarj • PO Kahramankazan-Atlı Tarım
-S;C;39.777301;26.34841;1;0;180.0;0;5 şarj;5 şarj • PO Ezine-Uysal
-S;C;40.525582;29.341626;1;0;240.0;0;5 şarj;5 şarj • O37 Orhangazi İzmir Yönü
-S;C;40.523873;29.344067;1;0;240.0;0;5 şarj;5 şarj • O37 Orhangazi İstanbul Yönü
-S;C;41.209882;27.11239;1;0;180.0;0;5 şarj;5 şarj • PO Hayrabolu-Mehmet Başol
-S;C;36.8124;34.6532;1;0;150.0;0;5 şarj;5 şarj • PO Akdeniz-Yusuf Kalkavanoğlu
-S;C;41.127731;29.096346;1;0;300.0;0;5 şarj;5 şarj • PO Beykoz ( Mermer )
-S;C;36.977589;35.080322;1;1;400.0;0;5 şarj;5 şarj • Borusan Oto Tarsus
-S;C;39.9458;32.7516;1;1;160.0;0;5 şarj;5 şarj • Park Vera-Yenimahalle
-S;C;36.748488;27.664927;1;0;160.0;0;5 şarj;5 şarj • PO Datça-Kayalar
-S;C;41.2086;36.7471;1;0;150.0;0;5 şarj;5 şarj • PO Çarşamba-Toramanlar
-S;C;41.08527;28.97808;1;0;180.0;0;5 şarj;5 şarj • PO Kağıthane-Aslantepe
-S;C;41.057617;28.942045;1;0;180.0;0;5 şarj;5 şarj • PO Eyüpsultan-Kuran
-S;C;40.613097;32.2583;1;0;180.0;0;5 şarj;5 şarj • PO Gerede-Kaya Turistik
-S;C;41.022609;29.109785;1;0;160.0;0;5 şarj;5 şarj • PO Ümraniye-Mithatpaşa
-S;C;40.1972;31.3452;1;0;200.0;0;5 şarj;5 şarj • PO Nallıhan-Cabbar
-S;C;38.728609;27.920871;1;0;150.0;0;5 şarj;5 şarj • PO Gölmarmara-Erkan Pamuk
-S;C;40.96658;27.375402;1;0;180.0;0;5 şarj;5 şarj • PO Seymenli (Saygıoğulları)
-S;C;40.998684;27.652509;1;0;240.0;0;5 şarj;5 şarj • PO Süleymanpaşa (Trakpet)
-S;C;38.646554;27.354697;1;0;180.0;0;5 şarj;5 şarj • PO Yunusemre-Niobe
-S;C;37.589166;36.8799;1;0;150.0;0;5 şarj;5 şarj • PO Onikişubat-Kemal Sezal
-S;C;40.736801;31.568112;1;0;180.0;0;5 şarj;5 şarj • Via14 – Bolu Merkez
-S;C;37.059827;29.338739;1;0;180.0;0;5 şarj;5 şarj • PO Çameli-Güçlü
-S;C;40.985751;29.20078;1;0;180.0;0;5 şarj;5 şarj • PO Sancaktepe-Sancak
-S;C;39.957195;30.016001;1;0;150.0;0;5 şarj;5 şarj • PO Bozüyük-Otosar Bursa Yönü
 S;C;41.043888;29.279101;1;0;180.0;0;5 şarj;5 şarj • PO Sancaktepe (Aras Petrol)
 S;C;40.088185;32.974678;1;1;300.0;0;5 şarj;5 şarj • Borusan Oto Esenboğa
 S;C;40.975337;29.228593;1;1;300.0;0;5 şarj;5 şarj • Borusan Oto Samandıra
@@ -12042,6 +11960,98 @@ S;C;36.982954;35.418194;1;0;180.0;0;5 şarj;5 şarj • PO Sarıçam - Marcem
 S;C;38.419435;29.713461;1;0;180.0;0;5 şarj;5 şarj • PO Çivril-HS Gayrimenkul
 S;C;38.403387;27.128671;1;0;180.0;0;5 şarj;5 şarj • İzmirpark Konak
 S;C;37.709127;27.384747;1;0;180.0;0;5 şarj;5 şarj • Modalife Söke
+S;C;40.212211;28.927612;0;1;22.0;0;5 şarj;5 şarj • Teknik OTO-2  Bursa
+S;C;40.83653;31.16758;1;0;120.0;0;5 şarj;5 şarj • PO Düzce-Düzcem
+S;C;40.23011;28.96439;1;0;120.0;0;5 şarj;5 şarj • PO Nilüfer-Bursa Akaryakıt
+S;C;39.071599;27.116671;1;0;240.0;0;5 şarj;5 şarj • PO Bergama (Aysallar)
+S;C;38.619814;27.357017;1;0;180.0;0;5 şarj;5 şarj • PO Manisa OSB-1
+S;C;38.613796;27.380265;1;0;180.0;0;5 şarj;5 şarj • PO Manisa OSB-2
+S;C;40.498071;30.095285;1;0;180.0;0;5 şarj;5 şarj • PO Pamukova-Aydın Özdemir
+S;C;36.985057;30.625775;1;0;240.0;0;5 şarj;5 şarj • PO Döşemealtı (Kepez)
+S;C;41.028514;28.916573;1;0;180.0;0;5 şarj;5 şarj • PO Zeytinburnu-Alpcansın
+S;C;40.728775;30.147033;1;0;240.0;0;5 şarj;5 şarj • PO Kartepe-Eker
+S;C;41.021871;28.584063;1;0;180.0;0;5 şarj;5 şarj • PO Büyükçekmece-Kapıcıoğlu
+S;C;36.978099;30.576682;1;0;180.0;0;5 şarj;5 şarj • PO Antalya-Berrak
+S;C;40.21203;28.94519;1;0;150.0;0;5 şarj;5 şarj • PO Nilüfer-Nilüfer
+S;C;40.706912;29.849025;1;0;180.0;0;5 şarj;5 şarj • PO Gölcük-Toprak Petrol
+S;C;41.42448;27.117471;1;0;180.0;0;5 şarj;5 şarj • PO Babaeski-Pazarcı Petrol
+S;C;38.27363;28.62117;1;0;180.0;0;5 şarj;5 şarj • PO Alaşehir-Yanıklar Petrol
+S;C;40.875861;26.607292;1;0;150.0;0;5 şarj;5 şarj • PO Keşan-Kale Madencilik
+S;C;38.320285;33.978488;1;0;120.0;0;5 şarj;5 şarj • PO Aksaray-Abaylar
+S;C;38.317047;27.140877;1;1;180.0;0;5 şarj;5 şarj • Özgörkey Otomotiv
+S;C;38.317047;27.140877;1;0;180.0;0;5 şarj;5 şarj • Özgörköy Otomotiv - Gaziemir
+S;C;41.048023;28.807557;1;0;180.0;0;5 şarj;5 şarj • Defacto-Küçükçekmece-2
+S;C;37.052014;35.252925;1;0;180.0;0;5 şarj;5 şarj • PO Çukurova Ödül
+S;C;41.009755;28.830944;1;0;120.0;0;5 şarj;5 şarj • PO Yenibosna-Dinç
+S;C;40.817502;29.367103;1;0;150.0;0;5 şarj;5 şarj • PO Çayırova (Demirler)
+S;C;39.951009;32.836502;1;0;180.0;0;5 şarj;5 şarj • PO Altındağ-Gençlikparkı
+S;C;38.253868;28.659727;1;0;180.0;0;5 şarj;5 şarj • PO Sarıgöl-Günerler
+S;C;40.22625;28.8465;1;0;130.0;0;5 şarj;5 şarj • PO Nilüfer-Görükle
+S;C;41.2237;36.559;1;0;150.0;0;5 şarj;5 şarj • PO Samsun-FKM Lojistik
+S;C;41.331;36.2096;1;0;150.0;0;5 şarj;5 şarj • PO Atakum-Yeni Yüceloğlu
+S;C;39.479937;31.595951;1;0;240.0;0;5 şarj;5 şarj • PO Sivrihisar-Özkaradeniz
+S;C;38.45789;27.410675;1;0;180.0;0;5 şarj;5 şarj • PO Kemalpaşa-Yaman
+S;C;37.288069;27.800612;1;0;180.0;0;5 şarj;5 şarj • PO Milas-İke
+S;C;41.021871;28.584063;1;0;180.0;0;5 şarj;5 şarj • Defacto-Küçükçekmece
+S;C;40.2579;28.9532;1;1;50.0;0;5 şarj;5 şarj • PO Osmangazi-Sura
+S;C;37.387089;27.662681;1;0;180.0;0;5 şarj;5 şarj • PO Milas-İke-2
+S;C;36.912342;31.101872;1;0;120.0;0;5 şarj;5 şarj • PO Serik - Abdullah Ege
+S;C;41.034399;28.628223;1;0;180.0;0;5 şarj;5 şarj • DeFacto Esenyurt
+S;C;38.491295;27.051557;1;0;150.0;0;5 şarj;5 şarj • PO Çiğli (Yaman)
+S;C;41.002191;29.05459;1;0;180.0;0;5 şarj;5 şarj • Akasya AVM-Üsküdar
+S;C;41.002661;29.070726;1;0;120.0;0;5 şarj;5 şarj • Emaar AVM
+S;C;41.006777;29.025125;1;0;300.0;0;5 şarj;5 şarj • PO Üsküdar
+S;C;38.49182;27.040998;1;0;150.0;0;5 şarj;5 şarj • PO Çiğli-Yaman AOSB
+S;C;37.05416;27.378325;1;0;180.0;0;5 şarj;5 şarj • Defacto-Bodrum
+S;C;39.585453;26.906221;1;0;150.0;0;5 şarj;5 şarj • PO Edremit-Çetin
+S;C;36.651315;29.132418;1;0;180.0;0;5 şarj;5 şarj • PO Fethiye-Aysan
+S;C;40.838455;29.407981;1;0;50.0;0;5 şarj;5 şarj • PO Çayırova-Karaca
+S;C;41.129401;29.853421;1;0;50.0;0;5 şarj;5 şarj • PO Şile-Ertürk
+S;C;41.0636;29.17031;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Çekmeköy
+S;C;41.21644;29.15398;1;0;180.0;0;5 şarj;5 şarj • Bi'Mola Poyraz Güney
+S;C;41.193302;29.142445;1;0;180.0;0;5 şarj;5 şarj • Bi'Mola Poyraz Kuzey
+S;C;41.233898;28.886884;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Odayeri
+S;C;41.195786;28.825995;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Işıklar
+S;C;41.197415;28.822262;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Fenertepe
+S;C;41.236229;28.909037;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Çiftalan
+S;C;41.103359;29.29101;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Reşadiye
+S;C;41.08928;29.286948;1;0;180.0;0;5 şarj;5 şarj • Bi' Mola Ömerli
+S;C;40.773;29.52;1;0;180.0;0;5 şarj;5 şarj • O3 Dilovası
+S;C;40.282615;28.995436;1;0;180.0;0;5 şarj;5 şarj • O86 Bursa Kuzey İzmir Yönü
+S;C;40.281414;28.994686;1;0;180.0;0;5 şarj;5 şarj • O86 Bursa Kuzey İstanbul Yönü
+S;C;37.207742;28.357625;1;0;180.0;0;5 şarj;5 şarj • PO Menteşe-HAS
+S;C;39.654916;27.729278;1;0;400.0;0;5 şarj;5 şarj • O228 Balıkesir Batı İzmir Yönü
+S;C;39.654485;27.730044;1;0;400.0;0;5 şarj;5 şarj • O228 Balıkesir Batı İstanbul Yönü
+S;C;40.99277;29.10194;0;1;22.0;0;5 şarj;5 şarj • PO Quick Tower
+S;C;39.923771;28.13181;1;0;400.0;0;5 şarj;5 şarj • O178 Susurluk İzmir Yönü
+S;C;39.922838;28.134061;1;0;400.0;0;5 şarj;5 şarj • O178 Susurluk İstanbul Yönü
+S;C;36.919;30.6978;1;0;120.0;0;5 şarj;5 şarj • PO Kepez-İbrahim Temiz
+S;C;41.013282;29.107213;1;0;120.0;0;5 şarj;5 şarj • PO Ümraniye - Atakent
+S;C;40.235114;32.68841;1;0;180.0;0;5 şarj;5 şarj • PO Kahramankazan-Atlı Tarım
+S;C;39.777301;26.34841;1;0;180.0;0;5 şarj;5 şarj • PO Ezine-Uysal
+S;C;40.525582;29.341626;1;0;240.0;0;5 şarj;5 şarj • O37 Orhangazi İzmir Yönü
+S;C;40.523873;29.344067;1;0;240.0;0;5 şarj;5 şarj • O37 Orhangazi İstanbul Yönü
+S;C;41.209882;27.11239;1;0;180.0;0;5 şarj;5 şarj • PO Hayrabolu-Mehmet Başol
+S;C;36.8124;34.6532;1;0;150.0;0;5 şarj;5 şarj • PO Akdeniz-Yusuf Kalkavanoğlu
+S;C;41.127731;29.096346;1;0;300.0;0;5 şarj;5 şarj • PO Beykoz ( Mermer )
+S;C;36.977589;35.080322;1;1;400.0;0;5 şarj;5 şarj • Borusan Oto Tarsus
+S;C;39.9458;32.7516;1;1;160.0;0;5 şarj;5 şarj • Park Vera-Yenimahalle
+S;C;36.748488;27.664927;1;0;160.0;0;5 şarj;5 şarj • PO Datça-Kayalar
+S;C;41.2086;36.7471;1;0;150.0;0;5 şarj;5 şarj • PO Çarşamba-Toramanlar
+S;C;41.08527;28.97808;1;0;180.0;0;5 şarj;5 şarj • PO Kağıthane-Aslantepe
+S;C;41.057617;28.942045;1;0;180.0;0;5 şarj;5 şarj • PO Eyüpsultan-Kuran
+S;C;40.613097;32.2583;1;0;180.0;0;5 şarj;5 şarj • PO Gerede-Kaya Turistik
+S;C;41.022609;29.109785;1;0;160.0;0;5 şarj;5 şarj • PO Ümraniye-Mithatpaşa
+S;C;40.1972;31.3452;1;0;200.0;0;5 şarj;5 şarj • PO Nallıhan-Cabbar
+S;C;38.728609;27.920871;1;0;150.0;0;5 şarj;5 şarj • PO Gölmarmara-Erkan Pamuk
+S;C;40.96658;27.375402;1;0;180.0;0;5 şarj;5 şarj • PO Seymenli (Saygıoğulları)
+S;C;40.998684;27.652509;1;0;240.0;0;5 şarj;5 şarj • PO Süleymanpaşa (Trakpet)
+S;C;38.646554;27.354697;1;0;180.0;0;5 şarj;5 şarj • PO Yunusemre-Niobe
+S;C;37.589166;36.8799;1;0;150.0;0;5 şarj;5 şarj • PO Onikişubat-Kemal Sezal
+S;C;40.736801;31.568112;1;0;180.0;0;5 şarj;5 şarj • Via14 – Bolu Merkez
+S;C;37.059827;29.338739;1;0;180.0;0;5 şarj;5 şarj • PO Çameli-Güçlü
+S;C;40.985751;29.20078;1;0;180.0;0;5 şarj;5 şarj • PO Sancaktepe-Sancak
+S;C;39.957195;30.016001;1;0;150.0;0;5 şarj;5 şarj • PO Bozüyük-Otosar Bursa Yönü
 S;C;41.182695;28.612956;0;1;19.0;0;ADZE;ADZE • KİPTAŞ HADIMKÖY EVLERİ
 S;C;41.051977;28.855021;0;1;22.0;0;ADZE;ADZE • HARMONYPARK EVLERİ 1
 S;C;41.05199;28.854932;0;1;11.0;0;ADZE;ADZE • HARMONYPARK EVLERİ 2
@@ -12050,7 +12060,6 @@ S;C;41.046628;28.790896;0;1;15.0;0;ADZE;ADZE • DEFNE 1 SİTESİ
 S;C;41.052055;28.783485;0;1;16.0;0;ADZE;ADZE • TOKİ KARDELEN KONUTLARI 1
 S;C;41.052055;28.783485;0;1;16.0;0;ADZE;ADZE • TOKİ KARDELEN KONUTLARI 2
 S;C;41.078949;28.69145;0;1;19.0;0;ADZE;ADZE • ERGUVANLI BAHÇE EVLERİ
-S;C;39.565177;26.712252;0;1;22.0;0;ADZE;ADZE • MAVİ İDA HOTEL
 S;C;40.269957;28.944014;0;1;18.0;0;ADZE;ADZE • GEÇİT PARK SİTESİ
 S;C;40.254309;28.940864;0;1;22.0;0;ADZE;ADZE • BALAT ZÜMRÜT SİTESİ
 S;C;38.48349;27.064308;0;1;9.0;0;ADZE;ADZE • MAVİKENT SİTESİ
