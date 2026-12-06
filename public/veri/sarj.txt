@@ -11028,8 +11028,6 @@ S;C;38.654537;39.149164;1;0;120.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV �
 S;C;36.978407;30.606863;0;1;22.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • CV Charging-Barınak Balıkevi Döşemealtı
 S;C;37.853808;32.549411;1;0;90.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • CW PLUS KONYA
 S;C;41.020855;28.644305;0;1;22.0;0;CHARGING VEHICLES CV;CHARGING VEHICLES CV • İsthanbul Evleri Han5
-S;C;37.959615;32.490189;0;1;22.0;0;biogreen;biogreen • Panorama Konutları
-S;C;37.8475;32.4748;1;0;60.0;0;biogreen;biogreen • Konevi Konutları
 S;C;37.8814;32.4664;0;1;22.0;0;biogreen;biogreen • AVRUPA KONUTLARI
 S;C;38.0583;32.4987;0;1;11.0;0;biogreen;biogreen • Meridyen Sitesi
 S;C;37.8552;32.4762;0;1;22.0;0;biogreen;biogreen • PARK MAHAL E BLOK
@@ -11045,6 +11043,8 @@ S;C;37.88302;32.449;0;1;22.0;0;biogreen;biogreen • Korukent Siteleri
 S;C;37.854;32.472;0;1;18.0;0;biogreen;biogreen • Çarşı Meram İş Merkezleri
 S;C;37.8851;32.4559;0;1;22.0;0;biogreen;biogreen • İnci Köşk Siteleri
 S;C;37.8857;32.4644;0;1;22.0;0;biogreen;biogreen • Üçkon Nisan Konutları
+S;C;37.959615;32.490189;0;1;22.0;0;biogreen;biogreen • Panorama Konutları
+S;C;37.8475;32.4748;1;0;60.0;0;biogreen;biogreen • Konevi Konutları
 S;C;37.0981;41.1514;1;1;180.0;0;AUTOVOLT;AUTOVOLT • Duhok Saray Restoran
 S;C;37.2422;40.6445;0;1;22.0;0;AUTOVOLT;AUTOVOLT • Piran Orman Ürünleri
 S;C;37.2647;41.425;0;1;11.0;0;AUTOVOLT;AUTOVOLT • İzla Pizzeria
