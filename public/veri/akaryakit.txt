@@ -42,11 +42,11 @@ S;F;40.4362038;29.2550843;0;0;;0;Hazar;Hazar
 S;F;40.4230286;29.2146741;0;0;;0;Shell;Shell
 S;F;40.4221097;29.1653556;0;0;;0;Aygaz;Aygaz
 S;F;40.3318522;29.0869965;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.2882432;29.0560617;0;0;;0;;Akaryakıt istasyonu
-S;F;40.2828023;29.0540138;0;0;;0;;Akaryakıt istasyonu
-S;F;40.2563988;29.0634492;0;0;;0;;Akaryakıt istasyonu
-S;F;40.205094;29.3445752;0;0;;0;;Akaryakıt istasyonu
-S;F;40.196537;29.3536448;0;0;;0;;Akaryakıt istasyonu
+S;F;40.2882432;29.0560617;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;40.2828023;29.0540138;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;40.2563988;29.0634492;0;0;;0;Shell;Shell
+S;F;40.205094;29.3445752;0;0;;0;Aytemiz;Aytemiz
+S;F;40.196537;29.3536448;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.067801;29.5581008;0;0;;0;;Akaryakıt istasyonu
 S;F;36.726886;31.54898;0;0;;0;BP;BP
 S;F;39.9534016;32.8392293;0;0;;0;Shell;Shell
@@ -130,7 +130,7 @@ S;F;40.0133173;30.1905286;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.9208002;32.7775466;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;39.9563979;32.7049728;0;0;;0;Shell;Shell
 S;F;39.9520893;32.7967313;0;0;;0;Opet;Opet
-S;F;39.745216;30.612217;0;0;;0;BP;BP
+S;F;39.7451663;30.6121082;0;0;;0;BP;BP
 S;F;36.6380338;29.3678492;0;0;;0;;Turkuaz
 S;F;37.3487717;27.7149297;0;0;;0;Alpet;Alpet
 S;F;37.4013415;27.65426;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -140,7 +140,7 @@ S;F;37.3236501;27.7816005;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;37.3416397;28.1581417;0;0;;0;Total;Total
 S;F;37.8837717;28.2017301;0;0;;0;Alpet;Alpet
 S;F;38.3802819;34.7351149;0;0;;0;Opet;Opet
-S;F;41.0050371;29.0307907;0;0;;0;Shell;Shell Baban Petrol
+S;F;41.0050371;29.0307907;0;0;;0;Shell;Shell
 S;F;36.6333575;29.1316958;0;0;;0;Opet;Opet
 S;F;37.8720676;34.6334372;0;0;;0;Alpet;Alpet
 S;F;38.3870087;34.744612;0;0;;0;;Bpet
@@ -260,7 +260,7 @@ S;F;36.1459418;36.0783067;0;0;;0;;Akaryakıt istasyonu
 S;F;38.8933761;34.972592;0;0;;0;;Akaryakıt istasyonu
 S;F;39.3106518;37.85673;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1499132;38.1610675;0;0;;1;;Turnapet
-S;F;39.9881234;29.653527;0;0;;0;;Total Energies Mezitler
+S;F;39.9881234;29.653527;0;0;;0;;TotalEnergies
 S;F;39.793812;29.6014121;0;0;;0;;Akaryakıt istasyonu
 S;F;39.6110787;29.4637982;0;0;;0;Alpet;Alpet
 S;F;38.2751579;28.005092;0;0;;1;;Göldağ Petrol (akpet)
@@ -370,7 +370,7 @@ S;F;38.7644281;34.0921346;0;0;;0;;Akaryakıt istasyonu
 S;F;38.7259799;34.0270719;0;0;;0;;Akaryakıt istasyonu
 S;F;38.7517835;34.0225911;0;0;;0;;Akaryakıt istasyonu
 S;F;37.2986052;32.1019262;0;0;;0;;Soyucaklar Petrol
-S;F;40.9876439;29.087031;0;0;;0;TotalEnergies;Total
+S;F;40.9876439;29.087031;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.0877238;29.0177524;0;0;;0;Shell;Shell
 S;F;41.321658;27.3989341;0;0;;0;Türkiye Petrolleri;Raşit Elmas
 S;F;41.3229682;27.3994014;0;0;;0;;Mehmet Doğan Benzinlik
@@ -722,7 +722,7 @@ S;F;38.4763156;39.0101051;0;0;;0;;Akaryakıt istasyonu
 S;F;38.4766242;38.9981683;0;0;;0;;Akaryakıt istasyonu
 S;F;38.4766571;39.0005756;0;0;;0;;Akaryakıt istasyonu
 S;F;40.6758337;43.1667511;0;0;;0;;Akaryakıt istasyonu
-S;F;40.5047449;29.3165739;0;0;;0;TotalEnergies;Total
+S;F;40.5047449;29.3165739;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.0179158;34.0808867;0;0;;0;;TP
 S;F;41.0187778;34.0809813;0;0;;0;Shell;Shell
 S;F;40.0792536;35.4877435;0;0;;0;;Akaryakıt istasyonu
@@ -861,7 +861,7 @@ S;F;41.1545022;27.8232164;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.1530563;27.7789292;0;0;;0;BP;Bp
 S;F;37.862762;39.7464946;0;0;;0;;Starpet
 S;F;40.2311786;27.2539343;0;0;;0;;Akaryakıt istasyonu
-S;F;40.9961049;28.6252197;0;0;;0;Alpet;Alpet Gürpınar
+S;F;40.9961049;28.6252197;0;0;;0;Alpet;Alpet
 S;F;40.257962;27.343578;0;0;;0;Shell;Shell
 S;F;40.2392785;27.23274;0;0;;0;hasanaga;hasanaga
 S;F;40.2382451;27.2461015;0;0;;0;Türkiye Petrolleri;TP
@@ -943,7 +943,7 @@ S;F;40.729148;30.1435284;0;0;;0;;Akaryakıt istasyonu
 S;F;40.7303284;30.1335223;0;0;;0;;Akaryakıt istasyonu
 S;F;40.7307851;30.1321746;0;0;;0;;Akaryakıt istasyonu
 S;F;39.9848859;32.5610268;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;39.9284985;32.8660935;0;0;;0;BP;BP
+S;F;39.9284985;32.8660935;0;0;;0;Shell;Shell
 S;F;40.2218888;33.0351941;0;0;;0;;Akaryakıt istasyonu
 S;F;40.765049;29.7763079;0;0;;0;Alpet;Alpet
 S;F;40.7660268;29.77684;0;0;;0;;Akaryakıt istasyonu
@@ -1026,7 +1026,7 @@ S;F;41.0260109;30.3082169;0;0;;0;;113 metta petrol gıda
 S;F;41.6276891;27.690578;0;0;;0;Teco;Teco Benzin İstasyonu
 S;F;41.6989125;27.6200149;0;0;;0;;Akaryakıt istasyonu
 S;F;41.015639;27.7547582;0;0;;0;termo;termo
-S;F;41.1351115;28.4656276;0;0;;0;;Akaryakıt istasyonu
+S;F;41.1351269;28.4656533;0;0;;0;Shell;Shell
 S;F;41.1579646;28.4545528;0;0;;0;;Akaryakıt istasyonu
 S;F;41.1580163;28.4540224;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0156405;29.074591;0;0;;0;Opet;Opet
@@ -1328,7 +1328,7 @@ S;F;41.3811592;27.9264955;0;0;;0;;Akaryakıt istasyonu
 S;F;40.0286257;36.3035725;0;0;;0;;Akaryakıt istasyonu
 S;F;41.52379;32.0924374;0;0;;0;Lukoil;Lukoil
 S;F;41.5333246;32.0796545;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.9879309;28.7960684;0;0;;0;Shell;Shell Şenlikköy
+S;F;40.9879309;28.7960684;0;0;;0;Shell;Shell
 S;F;38.1804298;28.5287856;0;0;;0;;Akaryakıt istasyonu
 S;F;37.806516;32.8821822;0;0;;0;;Akaryakıt istasyonu
 S;F;37.808148;32.8792772;0;0;;0;;Akaryakıt istasyonu
@@ -1519,7 +1519,7 @@ S;F;39.5557616;29.4672998;0;0;;0;Lukoil;Lukoil Akaryakıt İstasyonu
 S;F;39.3030076;29.2314663;0;0;;0;;Akaryakıt istasyonu
 S;F;40.7782465;32.8493399;0;0;;0;;Akaryakıt istasyonu
 S;F;37.5713756;41.3839034;0;0;;0;Kadoil;Kadoil
-S;F;40.9897124;28.6651997;0;0;;0;Shell;Shell - Karma Grup
+S;F;40.9897124;28.6651997;0;0;;0;Shell;Shell
 S;F;37.354975;33.6732032;0;0;;0;;Akaryakıt istasyonu
 S;F;36.2389415;36.213261;0;0;;0;;Akaryakıt istasyonu
 S;F;36.2548954;36.3062297;0;0;;0;;Akaryakıt istasyonu
@@ -1863,16 +1863,16 @@ S;F;38.0579589;30.1594754;0;0;;0;;Petline
 S;F;41.466092;34.809453;0;0;;1;Opet;Opet Boyabat
 S;F;37.6912742;27.3812623;0;0;;1;Shell;Shell
 S;F;39.909182;32.790246;0;0;;1;Opet;Opet Çankaya
-S;F;40.9612;29.282842;0;0;;1;Opet;Opet Sultanbeyli
+S;F;40.9612;29.282842;0;0;;1;Opet;Opet
 S;F;40.095865;34.130677;0;0;;1;Opet Petrolcülük A.Ş.;Opet Sungurlu
-S;F;40.9093711;29.2951636;0;0;;1;Opet;Opet Pendik
+S;F;40.9093711;29.2951636;0;0;;1;Opet;Opet
 S;F;41.080441;28.652694;0;0;;1;Opet;Opet
 S;F;37.57386;36.92035;0;0;;1;Opet;Opet Onikişubat
 S;F;39.425587;26.8603728;0;0;;1;Opet;Opet
 S;F;39.387925;38.109993;0;0;;1;Opet;Opet Divriği
 S;F;39.767607;32.768368;0;0;;1;Opet Petrolcülük A.Ş.;Opet Gölbaşı
 S;F;39.8641124;32.8187115;0;0;;1;Opet;Opet Çankaya
-S;F;41.0292155;28.8065018;0;0;;1;Opet;Opet Küçükçekmece Halkalı
+S;F;41.0292155;28.8065018;0;0;;1;Opet;Opet
 S;F;38.312228;26.344997;0;0;;1;Opet Petrolcülük A.Ş.;Opet Çeşme
 S;F;38.6796833;27.478792;0;0;;1;Opet;Opet Şehzadeler
 S;F;40.938292;38.196651;0;0;;1;Opet;Opet Bulancak
@@ -1887,7 +1887,7 @@ S;F;41.0205686;37.4770757;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;38.76683;30.53128;0;0;;1;Opet;Opet Afyonkarahisar Merkez
 S;F;37.0558223;36.1906485;0;0;;1;Opet;Opet Osmaniye Merkez
 S;F;36.978383;35.323442;0;0;;1;Opet;Opet Seyhan
-S;F;40.191321;29.121196;0;0;;1;Opet;Opet Yıldırım
+S;F;40.191321;29.121196;0;0;;1;Opet;Opet
 S;F;41.0112488;29.0752818;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;37.004944;36.622999;0;0;;1;Opet Petrolcülük A.Ş.;Opet İslahiye
 S;F;36.8634388;30.6318299;0;0;;1;Opet;Opet Konyaaltı
@@ -1908,10 +1908,10 @@ S;F;39.932882;28.15872;0;0;;1;Opet Petrolcülük A.Ş.;Opet Susurluk
 S;F;38.304715;31.165592;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yalvaç
 S;F;39.921501;32.904835;0;0;;1;Opet;Opet Mamak
 S;F;41.0033575;27.8097694;0;0;;1;Shell;Shell
-S;F;40.9877235;28.883948;0;0;;1;Opet;Opet Bakırköy
-S;F;41.041235;28.967225;0;0;;1;Opet;Opet Beyoğlu
+S;F;40.9877235;28.883948;0;0;;1;Opet;Opet
+S;F;41.041235;28.967225;0;0;;1;Opet;Opet
 S;F;39.9761074;32.8667269;0;0;;1;Opet;Opet
-S;F;40.9076681;29.3433329;0;0;;1;Opet;Opet Tuzla
+S;F;40.9076681;29.3433329;0;0;;1;Opet;Opet
 S;F;37.1613069;38.858891;0;0;;1;Opet Petrolcülük A.Ş.;Opet Haliliye
 S;F;40.449683;39.49572;0;0;;1;Opet;Opet Gümüşhane Merkez
 S;F;40.839155;31.177705;0;0;;1;Opet Petrolcülük A.Ş.;Opet Düzce Merkez
@@ -1935,15 +1935,15 @@ S;F;40.881089;29.2323267;0;0;;1;Opet;Opet
 S;F;40.891269;29.17731;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;39.747316;30.608591;0;0;;1;Opet;Opet Odunpazarı
 S;F;40.99775;28.6052587;0;0;;1;Opet;Opet
-S;F;41.0490769;28.8768088;0;0;;1;Opet;Opet Esenler Fevzi Çakmak
-S;F;41.0477;28.859748;0;0;;1;Opet;Opet Bağcılar
+S;F;41.0490769;28.8768088;0;0;;1;Opet;Opet
+S;F;41.0477;28.859748;0;0;;1;Opet;Opet
 S;F;39.748499;27.9988938;0;0;;1;Opet Petrolcülük A.Ş.;Opet Karesi
 S;F;38.3754931;31.4307384;0;0;;1;Opet;Opet Akşehir
 S;F;40.073115;32.942802;0;0;;1;Opet Petrolcülük A.Ş.;Opet Pursaklar
 S;F;37.596909;36.877268;0;0;;1;Opet;Opet Onikişubat
 S;F;36.245837;36.156856;0;0;;1;Opet;Opet Antakya
-S;F;40.989872;28.668452;0;0;;1;Opet;Opet Beylikdüzü
-S;F;41.0115506;28.828365;0;0;;1;Opet;Opet Bahçelievler
+S;F;40.989872;28.668452;0;0;;1;Opet;Opet
+S;F;41.0115506;28.828365;0;0;;1;Opet;Opet
 S;F;37.029323;37.965705;0;0;;1;Opet;Opet Birecik
 S;F;38.0560488;30.1398569;0;0;;1;Opet;Opet Dinar
 S;F;40.033902;32.856143;0;0;;1;Opet Petrolcülük A.Ş.;Opet Keçiören
@@ -1956,7 +1956,7 @@ S;F;37.542234;34.527847;0;0;;1;Opet Petrolcülük A.Ş.;Opet Ulukışla
 S;F;39.9979213;32.8211624;0;0;;1;Opet;Opet Keçiören
 S;F;39.897636;32.842733;0;0;;1;Opet;Opet Çankaya
 S;F;41.125765;37.290181;0;0;;1;Opet;Opet Ünye
-S;F;40.912108;29.191968;0;0;;1;Opet;Opet Kartal
+S;F;40.912108;29.191968;0;0;;1;Opet;Opet
 S;F;38.923539;27.834514;0;0;;1;Opet;Opet Akhisar
 S;F;40.7898222;30.3735704;0;0;;1;Opet;Opet Adapazarı
 S;F;37.0385478;37.3202394;0;0;;1;Opet;Opet Şehitkamil
@@ -1974,7 +1974,7 @@ S;F;39.9913356;32.6348009;0;0;;1;Opet;Opet Etimesgut
 S;F;40.5092497;30.1997609;0;0;;1;Opet;Opet Pamukova
 S;F;37.1408593;38.7250086;0;0;;1;Opet Petrolcülük A.Ş.;Opet Eyyübiye
 S;F;36.9531107;36.1586347;0;0;;1;Opet;Opet Erzin
-S;F;40.212031;29.235982;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kestel
+S;F;40.212031;29.235982;0;0;;1;Opet;Opet
 S;F;37.981056;34.717676;0;0;;1;Opet;Opet Niğde Merkez
 S;F;36.9480181;34.7928791;0;0;;1;Opet;Opet Tarsus
 S;F;36.9460526;34.7938188;0;0;;1;Opet;Opet Tarsus
@@ -1983,8 +1983,8 @@ S;F;37.342801;36.073029;0;0;;1;Opet;Opet Kadirli
 S;F;39.8814302;32.6577034;0;0;;1;Opet;Opet Etimesgut
 S;F;37.086732;36.251342;0;0;;1;Opet;Opet Osmaniye Merkez
 S;F;38.6265912;39.2556035;0;0;;1;Opet Petrolcülük A.Ş.;Opet Elazığ Merkez
-S;F;39.676913;29.115791;0;0;;1;Opet;Opet Harmancık
-S;F;41.131936;28.826931;0;0;;1;Opet;Opet Sultangazi
+S;F;39.676913;29.115791;0;0;;1;Opet;Opet
+S;F;41.131936;28.826931;0;0;;1;Opet;Opet
 S;F;37.6384016;28.0338496;0;0;;1;Opet;Opet Çine
 S;F;41.382313;31.953577;0;0;;1;Opet Petrolcülük A.Ş.;Opet Zonguldak Merkez
 S;F;39.910743;41.271179;0;0;;1;Opet;Opet Yakutiye
@@ -1997,7 +1997,7 @@ S;F;39.891622;32.927237;0;0;;1;Opet;Opet Mamak
 S;F;39.9413332;34.0295985;0;0;;1;Opet;Opet Delice
 S;F;36.6417533;32.8663615;0;0;;1;Opet;Opet Ermenek
 S;F;38.7924694;30.0839849;0;0;;1;Opet;Opet Sinanpaşa
-S;F;40.2141775;29.0991944;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yıldırım
+S;F;40.2141775;29.0991944;0;0;;1;Opet;Opet
 S;F;41.570757;27.147804;0;0;;1;Opet Petrolcülük A.Ş.;Opet Pul-Kar Petrol Babaeski
 S;F;40.735679;31.58525;0;0;;1;Opet;Opet/Mogaz
 S;F;40.7877061;29.929809;0;0;;1;Opet;Opet Alda Petrol
@@ -2025,14 +2025,14 @@ S;F;41.629554;32.351381;0;0;;1;Opet;Opet Bartın Merkez
 S;F;37.1124757;37.3819245;0;0;;1;Opet;Opet Şehitkamil
 S;F;41.245589;27.885988;0;0;;1;Opet Petrolcülük A.Ş.;Opet Çerkezköy
 S;F;38.4316673;27.2255316;0;0;;1;Opet;Opet
-S;F;41.032443;28.883817;0;0;;1;;Mehmetçik Petrol
+S;F;41.032443;28.883817;0;0;;1;;Opet
 S;F;37.7650777;38.2372978;0;0;;1;Opet;Opet Adıyaman Merkez
 S;F;36.9973225;35.2493801;0;0;;1;Opet;Opet Seyhan
 S;F;38.6497815;39.1387562;0;0;;1;Opet;Opet Elazığ Merkez
 S;F;37.68343;34.322125;0;0;;1;Opet Petrolcülük A.Ş.;Opet Ereğli
 S;F;36.912197;30.734325;0;0;;0;;BP
 S;F;40.84819;33.216309;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kurşunlu
-S;F;40.9426842;29.1438714;0;0;;1;Opet;Opet Maltepe
+S;F;40.9426842;29.1438714;0;0;;1;Opet;Opet
 S;F;38.3513446;38.3021016;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yeşilyurt
 S;F;37.1563381;38.7875623;0;0;;1;Opet;Opet Haliliye
 S;F;39.949037;32.840215;0;0;;1;Opet;Opet Altındağ
@@ -2052,7 +2052,7 @@ S;F;39.950908;32.898795;0;0;;1;Opet Petrolcülük A.Ş.;Opet Mamak
 S;F;38.8539228;30.7587144;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;38.377518;27.109703;0;0;;1;Opet;Opet Karabağlar
 S;F;36.955893;30.7094199;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kepez
-S;F;41.083953;28.036584;0;0;;1;Opet;Opet Silivri
+S;F;41.083953;28.036584;0;0;;1;Opet;Opet
 S;F;37.0406609;30.0851783;0;0;;1;Opet;Opet Korkuteli
 S;F;38.336422;38.23441;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yeşilyurt
 S;F;37.3767243;31.8689366;0;0;;1;Opet;Opet Seydişehir
@@ -2063,18 +2063,18 @@ S;F;36.9621234;36.1767736;0;0;;1;Opet;Opet Erzin
 S;F;37.032833;27.302798;0;0;;1;Opet Petrolcülük A.Ş.;Opet
 S;F;40.7369306;31.6573493;0;0;;1;Opet Petrolcülük A.Ş.;Opet Bolu Merkez
 S;F;39.944693;32.758016;0;0;;1;Opet;Nacar Altın OPET Petrol
-S;F;40.4951754;29.3108454;0;0;;1;Opet;Opet Osmangazi
+S;F;40.4951754;29.3108454;0;0;;1;Opet;Opet
 S;F;38.633178;34.863016;0;0;;1;Opet;Opet Ürgüp
 S;F;38.4649605;27.189841;0;0;;1;Opet;Opet
 S;F;38.7748534;30.56916;0;0;;1;Opet;Opet
-S;F;41.2493765;28.0378966;0;0;;1;Opet;Opet Silivri Büyükçavuşlu Rüya Petrol
+S;F;41.2493765;28.0378966;0;0;;1;Opet;Opet
 S;F;40.112262;38.295658;0;0;;1;Opet;Opet Akıncılar
 S;F;38.549048;28.67673;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kula
 S;F;41.0701119;36.0306097;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kavak
 S;F;40.6807688;36.5506067;0;0;;1;Opet;Opet Erbaa
 S;F;40.9645913;38.0719508;0;0;;1;Opet;Opet Gülyalı
 S;F;37.869465;34.558537;0;0;;1;Opet Petrolcülük A.Ş.;Opet Bor
-S;F;41.060352;28.78946;0;0;;1;Opet;Opet İkitelli
+S;F;41.060352;28.78946;0;0;;1;Opet;Opet
 S;F;39.6898585;37.0080384;0;0;;1;Opet Petrolcülük A.Ş.;Opet Sivas Merkez
 S;F;40.7606486;29.957761;0;0;;1;Aytemiz;Aytemiz
 S;F;36.3803632;34.0301666;0;0;;1;TotalEnergies;Total Energies
@@ -2097,7 +2097,7 @@ S;F;40.870801;31.169229;0;0;;1;Opet;Opet Düzce Merkez
 S;F;38.348529;33.9581093;0;0;;1;Opet;Opet Aksaray Merkez
 S;F;36.9095351;30.7409713;0;0;;1;Opet;Opet Muratpaşa
 S;F;37.2207767;38.7967074;0;0;;1;Opet;Opet Karaköprü
-S;F;41.109934;29.310702;0;0;;1;Opet;Opet Çekmeköy
+S;F;41.109934;29.310702;0;0;;1;Opet;Opet
 S;F;38.468927;43.347146;0;0;;1;Opet;Opet Edremit
 S;F;37.1634493;38.8052474;0;0;;1;Opet;Opet Haliliye
 S;F;37.917107;40.157239;0;0;;1;Opet;Opet Bağlar
@@ -2148,7 +2148,7 @@ S;F;39.584655;27.93153;0;0;;1;Opet;Opet Altıeylül
 S;F;39.4450558;30.0059032;0;0;;1;Opet;Opet Kütahya Merkez
 S;F;38.601607;31.030288;0;0;;1;Opet Petrolcülük A.Ş.;Opet Çay
 S;F;39.949231;32.597493;0;0;;1;Opet Petrolcülük A.Ş.;Opet Sincan
-S;F;41.0601373;28.8410873;0;0;;1;Opet;Opet Bağcılar Göztepe
+S;F;41.0601373;28.8410873;0;0;;1;Opet;Opet
 S;F;37.426984;35.789325;0;0;;1;Opet;Opet Kozan
 S;F;39.965571;32.8542815;0;0;;1;Opet;Opet Keçiören
 S;F;41.2181755;36.64227;0;0;;1;Opet Petrolcülük A.Ş.;Opet Çarşamba
@@ -2161,7 +2161,7 @@ S;F;39.9784257;32.7636897;0;0;;1;Opet;Opet Yenimahalle
 S;F;41.259957;27.663362;0;0;;0;;Pasific Petrol
 S;F;39.974582;32.592524;0;0;;1;Aytemiz;Aytemiz
 S;F;36.9885443;30.8128778;0;0;;1;Aygaz;Aygaz
-S;F;41.0079204;29.2019898;0;0;;1;Opet;Opet Ümraniye
+S;F;41.0079204;29.2019898;0;0;;1;Opet;Opet
 S;F;36.750441;31.523209;0;0;;1;Opet;Opet Manavgat
 S;F;40.5260506;26.7655268;0;0;;1;Opet;Opet Gelibolu
 S;F;37.034272;35.415499;0;0;;1;Opet;Opet Sarıçam
@@ -2177,7 +2177,7 @@ S;F;39.100985;27.345142;0;0;;1;Opet;Opet
 S;F;38.7325077;27.5870486;0;0;;1;Opet;Opet Saruhanlı
 S;F;39.739023;30.628597;0;0;;1;Opet;Opet Odunpazarı
 S;F;39.958819;41.291612;0;0;;1;Opet;Opet Yakutiye
-S;F;40.982402;29.106104;0;0;;1;Opet;Opet Ataşehir
+S;F;40.982402;29.106104;0;0;;1;Opet;Opet
 S;F;41.183317;28.597697;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;40.9445;31.165876;0;0;;1;Opet Petrolcülük A.Ş.;Opet Düzce Merkez
 S;F;36.9397243;30.8202627;0;0;;1;TotalEnergies;Total Energies
@@ -2195,14 +2195,14 @@ S;F;40.970332;34.852038;0;0;;1;Opet;Opet Osmancık
 S;F;40.363446;26.703989;0;0;;1;Opet;Opet Lapseki
 S;F;40.520348;26.743954;0;0;;1;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;40.242996;27.272853;0;0;;1;Opet;Opet Biga
-S;F;40.3909422;29.1354963;0;0;;1;Opet;Opet Gemlik
-S;F;40.216474;28.84454;0;0;;1;Opet;Opet Nilüfer
-S;F;40.4191859;29.7165145;0;0;;1;Opet;Opet İznik
-S;F;40.09453;29.48577;0;0;;1;Opet;Opet İnegöl
-S;F;40.03539;28.374236;0;0;;1;Opet;Opet Mustafakemalpaşa
-S;F;40.252659;29.064403;0;0;;1;Opet;Opet Osmangazi
-S;F;40.258283;28.952542;0;0;;1;Opet;Opet Osmangazi
-S;F;40.2144666;28.900619;0;0;;1;Opet;Opet Nilüfer
+S;F;40.3909422;29.1354963;0;0;;1;Opet;Opet
+S;F;40.216474;28.84454;0;0;;1;Opet;Opet
+S;F;40.4191859;29.7165145;0;0;;1;Opet;Opet
+S;F;40.09453;29.48577;0;0;;1;Opet;Opet
+S;F;40.03539;28.374236;0;0;;1;Opet;Opet
+S;F;40.252659;29.064403;0;0;;1;Opet;Opet
+S;F;40.258283;28.952542;0;0;;1;Opet;Opet
+S;F;40.2144666;28.900619;0;0;;1;Opet;Opet
 S;F;40.7232339;31.467246;0;0;;1;Opet;Opet Bolu Merkez
 S;F;40.725079;31.4655859;0;0;;1;Opet;Opet
 S;F;40.817901;32.294642;0;0;;1;Opet Petrolcülük A.Ş.;Opet Gerede
@@ -2231,11 +2231,11 @@ S;F;36.9921558;35.316152;0;0;;1;Opet;Opet Seyhan
 S;F;37.1250668;38.8114821;0;0;;1;Opet;Opet Eyyübiye
 S;F;39.1934892;34.8433081;0;0;;1;Opet;Opet Kozaklı
 S;F;36.5287297;29.3420276;0;0;;1;Opet;Opet Seydikemer
-S;F;40.9015949;29.2470027;0;0;;1;Opet;Opet Pendik
+S;F;40.9015949;29.2470027;0;0;;1;Opet;Opet
 S;F;38.676055;29.370841;0;0;;1;Opet;Opet
 S;F;39.758178;32.804102;0;0;;1;Opet;Opet Gölbaşı
 S;F;39.9357186;32.894733;0;0;;1;Opet;Turkuaz Petrol Mamak
-S;F;41.05038;28.62848;0;0;;1;Opet;Opet Esenyurt
+S;F;41.05038;28.62848;0;0;;1;Opet;Opet
 S;F;39.561885;29.460994;0;0;;1;Opet;TotalEnergies Akaryakıt İstasyonu
 S;F;37.173527;34.608867;0;0;;1;Opet;Opet Çamlıyayla
 S;F;41.102081;42.708357;0;0;;1;Opet Petrolcülük A.Ş.;Opet Ardahan Merkez
@@ -2245,7 +2245,7 @@ S;F;37.09356;37.34266;0;0;;1;Opet;Opet Şehitkamil
 S;F;39.20744;42.830876;0;0;;1;Opet Petrolcülük A.Ş.;Opet Patnos
 S;F;38.348486;38.367356;0;0;;1;Opet;Opet Battalgazi
 S;F;40.895696;29.2490574;0;0;;1;Opet;Opet
-S;F;40.866335;29.3348073;0;0;;1;Opet;Opet Tuzla
+S;F;40.866335;29.3348073;0;0;;1;Opet;Opet
 S;F;39.7477576;39.468293;0;0;;1;Shell;Shell Erzincan Merkez
 S;F;36.99093;35.34515;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yüreğir
 S;F;36.989615;35.331914;0;0;;1;Opet;Opet Seyhan
@@ -2265,15 +2265,15 @@ S;F;36.894164;30.584438;0;0;;1;Opet;Opet Konyaaltı
 S;F;38.4339518;30.2488656;0;0;;1;Opet;Opet Sandıklı
 S;F;40.681435;36.549351;0;0;;1;Opet Petrolcülük A.Ş.;Opet Erbaa
 S;F;37.6136199;29.1439483;0;0;;1;Opet Petrolcülük A.Ş.;Opet Tavas
-S;F;40.871794;29.371641;0;0;;1;Opet Petrolcülük A.Ş.;Opet Tuzla
+S;F;40.871794;29.371641;0;0;;1;Opet Petrolcülük A.Ş.;Opet
 S;F;40.6607777;30.354225;0;0;;1;Opet;Opet Geyve
-S;F;40.19007;29.071948;0;0;;1;Opet;Opet Osmangazi
+S;F;40.19007;29.071948;0;0;;1;Opet;Opet
 S;F;39.7137798;43.0197825;0;0;;1;Opet;Opet Ağrı Merkez
 S;F;41.679229;26.576808;0;0;;1;Opet;Opet Edirne Merkez
 S;F;39.2181868;36.1099013;0;0;;1;Opet;Opet Gemerek
 S;F;39.957652;32.885118;0;0;;1;Opet;Opet Altındağ
-S;F;40.1822657;28.3634167;0;0;;1;Opet;Opet Karacabey
-S;F;40.3563163;28.9146967;0;0;;1;Opet;Opet Mudanya
+S;F;40.1822657;28.3634167;0;0;;1;Opet;Opet
+S;F;40.3563163;28.9146967;0;0;;1;Opet;Opet
 S;F;41.1819653;41.8294336;0;0;;1;Opet;Opet Artvin Merkez
 S;F;40.7620823;29.9199589;0;0;;1;Opet;Opet İzmit
 S;F;41.2303471;36.4209063;0;0;;1;Opet;Opet
@@ -2284,12 +2284,12 @@ S;F;41.19259;36.706565;0;0;;1;Opet;Opet Çarşamba
 S;F;37.9859;34.716483;0;0;;1;Opet;Opet Niğde Merkez
 S;F;36.499662;36.3737632;0;0;;1;Opet;Opet Kırıkhan
 S;F;36.6407841;36.2118946;0;0;;1;Opet;Opet İskenderun
-S;F;40.264861;29.658461;0;0;;1;Opet Petrolcülük A.Ş.;Opet Yenişehir
+S;F;40.264861;29.658461;0;0;;1;Opet;Opet
 S;F;36.909339;34.887265;0;0;;1;Opet;Opet Tarsus
 S;F;36.382665;33.947598;0;0;;1;Opet;Opet Silifke
 S;F;40.953452;38.723008;0;0;;1;Opet Petrolcülük A.Ş.;Opet Espiye
 S;F;40.943764;38.26861;0;0;;1;Opet;Opet Bulancak
-S;F;40.0934374;29.4855479;0;0;;1;Opet;Opet İnegöl
+S;F;40.0934374;29.4855479;0;0;;1;Opet;Opet
 S;F;37.874464;32.478565;0;0;;1;Opet;Opet Selçuklu
 S;F;38.993599;27.845589;0;0;;1;;Şahh
 S;F;41.570436;35.876254;0;0;;1;Opet Petrolcülük A.Ş.;Opet Bafra
@@ -2331,7 +2331,7 @@ S;F;37.568514;29.0645769;0;0;;1;Opet Petrolcülük A.Ş.;Opet Tavas
 S;F;36.8028018;34.6017742;0;0;;1;Opet;Opet Toroslar
 S;F;36.912337;30.646563;0;0;;1;Opet;Opet Kepez
 S;F;41.6433;26.868483;0;0;;1;Go;Go Petrol İpragaz
-S;F;40.8374032;29.2960611;0;0;;1;Opet;Opet Tuzla
+S;F;40.8374032;29.2960611;0;0;;1;Opet;Opet
 S;F;41.408484;32.088728;0;0;;1;Opet Petrolcülük A.Ş.;Opet Çaycuma
 S;F;38.479952;28.119021;0;0;;1;Opet Petrolcülük A.Ş.;Opet
 S;F;39.892264;30.081544;0;0;;1;Opet;Opet Bozüyük
@@ -2512,7 +2512,7 @@ S;F;40.83632;40.272147;0;0;;1;Opet Petrolcülük A.Ş.;Opet Of
 S;F;41.011989;39.61271;0;0;;1;Opet Petrolcülük A.Ş.;Opet Akçaabat
 S;F;40.99734;39.748503;0;0;;1;Opet;Opet Ortahisar
 S;F;38.672835;29.424092;0;0;;1;Opet;Opet
-S;F;40.659288;29.300411;0;0;;1;TotalEnergies;Total Energies Yalova Merkez
+S;F;40.659288;29.300411;0;0;;1;TotalEnergies;TotalEnergies
 S;F;40.6354864;29.27528;0;0;;1;Opet;Opet
 S;F;39.81706;34.7890004;0;0;;1;Opet;Opet Yozgat Merkez
 S;F;39.1765234;35.2353114;0;0;;1;Opet;Opet Boğazlıyan
@@ -2522,20 +2522,20 @@ S;F;38.5062603;27.0497039;0;0;;1;Opet;Opet
 S;F;38.2275656;27.9878104;0;0;;1;Opet;Opet Ödemiş
 S;F;39.1175948;27.1991036;0;0;;1;Opet;Opet
 S;F;38.4409753;27.2699695;0;0;;1;Opet;Opet Bornova
-S;F;40.9681282;29.2531294;0;0;;1;Opet;Opet Sultanbeyli
-S;F;40.9104;29.211534;0;0;;1;Opet;Opet Kartal
-S;F;40.98387;29.165959;0;0;;1;Opet;Opet Ümraniye
-S;F;40.859498;29.2815455;0;0;;1;Opet;Opet Pendik
-S;F;41.050131;28.812081;0;0;;1;Opet;Opet Bağcılar
-S;F;41.019717;28.9088162;0;0;;1;Opet;Opet Topkapı
-S;F;41.205103;28.728262;0;0;;1;Opet;Opet Islah Petrol
+S;F;40.9681282;29.2531294;0;0;;1;Opet;Opet
+S;F;40.9104;29.211534;0;0;;1;Opet;Opet
+S;F;40.98387;29.165959;0;0;;1;Opet;Opet
+S;F;40.859498;29.2815455;0;0;;1;Opet;Opet
+S;F;41.050131;28.812081;0;0;;1;Opet;Opet
+S;F;41.019717;28.9088162;0;0;;1;Opet;Opet
+S;F;41.205103;28.728262;0;0;;1;Opet;Opet
 S;F;41.031458;29.079681;0;0;;1;Opet;Opet
-S;F;41.0554191;28.6719297;0;0;;1;Opet;Opet Esenkent
-S;F;40.883978;29.349287;0;0;;1;Opet;Opet Tuzla
-S;F;40.9266858;29.3175598;0;0;;1;Shell;Shell Sabiha Gökçen
+S;F;41.0554191;28.6719297;0;0;;1;Opet;Opet
+S;F;40.883978;29.349287;0;0;;1;Opet;Opet
+S;F;40.9266858;29.3175598;0;0;;1;Shell;Shell
 S;F;41.0084986;29.2159429;0;0;;1;Opet;Opet
 S;F;41.064034;28.621961;0;0;;1;Shell;Shell
-S;F;40.891373;29.233194;0;0;;1;Opet;Opet Pendik
+S;F;40.891373;29.233194;0;0;;1;Opet;Opet
 S;F;37.051632;35.810666;0;0;;1;Opet Petrolcülük A.Ş.;Opet Ceyhan
 S;F;37.0466265;35.2824362;0;0;;1;Opet;Opet Çukurova
 S;F;40.2995378;28.0291416;0;0;;1;Opet;Opet Bandırma
@@ -2546,36 +2546,36 @@ S;F;39.938294;41.285912;0;0;;1;Opet;Opet Yakutiye
 S;F;41.9602193;34.0126062;0;0;;0;Shell;Shell
 S;F;37.720852;30.289368;0;0;;1;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;40.592556;33.61909;0;0;;1;Opet;Opet Çankırı Merkez
-S;F;41.007237;29.244293;0;0;;1;Opet;Opet Sancaktepe
+S;F;41.007237;29.244293;0;0;;1;Opet;Opet
 S;F;39.4666272;30.0246679;0;0;;1;Opet;Opet Kütahya Merkez
 S;F;36.802987;34.6010159;0;0;;1;Opet;Opet Toroslar
 S;F;39.8973855;41.2740777;0;0;;1;Opet;Petrol ofisi
 S;F;36.27445;36.189234;0;0;;1;Opet Petrolcülük A.Ş.;Opet Antakya
 S;F;41.156979;29.628344;0;0;;1;Opet;Opet
 S;F;37.2261906;39.7335947;0;0;;1;Opet;Opet Viranşehir
-S;F;40.9776;29.2206066;0;0;;1;Opet;Opet Sancaktepe
+S;F;40.9776;29.2206066;0;0;;1;Opet;Opet
 S;F;39.0856993;33.0695244;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kulu
 S;F;37.774368;30.549892;0;0;;1;Opet;Opet Isparta Merkez
 S;F;38.344657;33.9721664;0;0;;1;Opet;Opet Aksaray Merkez
-S;F;40.990082;29.263793;0;0;;1;Opet;Opet Sultanbeyli
+S;F;40.990082;29.263793;0;0;;1;Opet;Opet
 S;F;36.9032452;30.6844775;0;0;;1;Opet;Opet Muratpaşa
 S;F;36.9163896;30.6752669;0;0;;1;Opet;Opet Kepez
-S;F;41.0179351;28.6462917;0;0;;1;Opet;Opet Esenyurt
-S;F;41.0353809;28.4457793;0;0;;1;Opet;Opet Büyükçekmece Kamiloba
+S;F;41.0179351;28.6462917;0;0;;1;Opet;Opet
+S;F;41.0353809;28.4457793;0;0;;1;Opet;Opet
 S;F;38.242053;39.7833482;0;0;;1;Opet;Opet Ergani
 S;F;36.9721403;37.461246;0;0;;1;Opet Petrolcülük A.Ş.;Opet Oğuzeli
 S;F;40.7653744;29.7772395;0;0;;1;Opet;Opet Körfez
 S;F;40.8865592;29.2418964;0;0;;1;Opet;Opet
 S;F;39.9584075;32.9728569;0;0;;1;Opet;Opet Altındağ
 S;F;39.9286146;32.868444;0;0;;1;Opet;Opet
-S;F;41.009864;29.012243;0;0;;1;Opet;Opet Üsküdar
+S;F;41.009864;29.012243;0;0;;1;Opet;Opet
 S;F;38.74522;30.55473;0;0;;1;Opet;Opet Afyonkarahisar Merkez
 S;F;40.692153;31.545336;0;0;;1;Opet;Opet Bolu Merkez
 S;F;39.4211201;29.9871669;0;0;;1;Opet;Opet Kütahya Merkez
-S;F;40.885945;29.286563;0;0;;1;Opet;Opet Pendik
+S;F;40.885945;29.286563;0;0;;1;Opet;Opet
 S;F;36.242047;36.562521;0;0;;1;Opet Petrolcülük A.Ş.;Opet Reyhanlı
 S;F;38.7950459;30.0996886;0;0;;1;Opet;Opet Sinanpaşa
-S;F;41.0275113;28.8574214;0;0;;1;Opet;Opet Bağcılar
+S;F;41.0275113;28.8574214;0;0;;1;Opet;Opet
 S;F;37.425463;35.790081;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kozan
 S;F;40.071;32.936195;0;0;;1;Opet Petrolcülük A.Ş.;Opet Pursaklar
 S;F;39.93076;32.847999;0;0;;1;Opet;Opet Çankaya
@@ -2584,7 +2584,7 @@ S;F;40.90815;33.632789;0;0;;1;Opet;Opet
 S;F;41.3978031;33.7859436;0;0;;1;Opet;Opet Ünlüler Petrol
 S;F;39.821449;32.569583;0;0;;1;Opet;Opet Etimesgut
 S;F;37.0177618;30.6004438;0;0;;1;Opet Petrolcülük A.Ş.;Opet Döşemealtı
-S;F;40.680647;29.397555;0;0;;1;Opet;Opet Çiftlikköy
+S;F;40.680647;29.397555;0;0;;1;Opet;Opet
 S;F;37.2316353;40.6324843;0;0;;1;Opet Petrolcülük A.Ş.;Opet Kızıltepe
 S;F;40.759549;30.421061;0;0;;1;Opet;Opet
 S;F;39.9093841;32.8590721;0;0;;1;Opet;Opet Çankaya
@@ -2698,7 +2698,7 @@ S;F;37.0765058;36.2518923;0;0;;0;BP;BP Petrol Ofisi
 S;F;37.0640789;36.2258162;0;0;;0;BP;BP
 S;F;37.0741557;36.2298873;0;0;;0;termo;Termo
 S;F;37.0685794;36.2356516;0;0;;0;;Akaryakıt istasyonu
-S;F;40.9240928;29.151085;0;0;;0;Petrol Ofisi;Petrol Ofisi - Bulut Petrol
+S;F;40.9240928;29.151085;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9377236;29.138014;0;0;;0;Opet;Opet
 S;F;40.9388796;29.1361722;0;0;;0;Shell;Shell
 S;F;40.9397682;29.1332185;0;0;;0;TotalEnergies;Total
@@ -3294,7 +3294,7 @@ S;F;41.0416582;28.9664429;0;0;;0;;Petro Ofisi
 S;F;41.0381426;28.9680383;0;0;;0;Shell;Shell
 S;F;41.0384552;28.9734829;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0388283;28.9726346;0;0;;0;Energy;Energy
-S;F;41.0398116;28.9775232;0;0;;0;TotalEnergies;Total Milangaz
+S;F;41.0398116;28.9775232;0;0;;0;TotalEnergies;TotalEnergies
 S;F;37.0951047;37.4182586;0;0;;0;Opet;Opet
 S;F;37.120566;37.3954007;0;0;;0;Türkiye Petrolleri;TP
 S;F;41.516574;27.8638802;0;0;;0;Turkuaz Cici Petrol;Turkuaz Cici Petrol
@@ -3749,7 +3749,7 @@ S;F;40.174851;28.3543783;0;0;;0;;Maspet
 S;F;40.178161;28.3545089;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1845965;28.3555934;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.1983501;28.3524795;0;0;;0;;Akaryakıt istasyonu
-S;F;40.2018121;28.351985;0;0;;0;TotalEnergies;Total
+S;F;40.2018121;28.351985;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.2026039;28.3526528;0;0;;0;BP;BP
 S;F;40.2058834;28.3499903;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2220665;28.3430092;0;0;;0;;Ecoxpert
@@ -3846,7 +3846,7 @@ S;F;36.9010691;30.7612571;0;0;;0;Aytemiz;Aytemiz
 S;F;36.9079199;30.7458845;0;0;;0;BP;Petrol Ofisi
 S;F;36.9246918;30.7318891;0;0;;0;BP;BP
 S;F;39.4864728;26.9457676;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0313261;28.8229913;0;0;;0;TotalEnergies;Total
+S;F;41.0313261;28.8229913;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.9998425;31.1872574;0;0;;0;;Akaryakıt istasyonu
 S;F;37.0366338;30.5550641;0;0;;0;;Akaryakıt istasyonu
 S;F;37.0118752;30.6000295;0;0;;0;;Akaryakıt istasyonu
@@ -3938,7 +3938,7 @@ S;F;37.8434208;40.6918082;0;0;;0;;Go
 S;F;37.8264592;40.2898747;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;37.7596497;39.3036429;0;0;;0;;Remoil
 S;F;37.877019;38.764025;0;0;;0;;Turkuaz
-S;F;40.484056;29.5499663;0;0;;0;;Total Boyalica
+S;F;40.484056;29.5499663;0;0;;0;;TotalEnergies
 S;F;37.8612966;38.6518696;0;0;;0;;Akaryakıt istasyonu
 S;F;37.767971;39.2890214;0;0;;0;;Akaryakıt istasyonu
 S;F;37.7710371;39.2854825;0;0;;0;;Akaryakıt istasyonu
@@ -3958,7 +3958,7 @@ S;F;37.5475591;29.2946706;0;0;;0;;Akaryakıt istasyonu
 S;F;37.5459954;29.295127;0;0;;0;;Akaryakıt istasyonu
 S;F;37.4805468;29.3245144;0;0;;0;;Akaryakıt istasyonu
 S;F;37.9337422;40.1561091;0;0;;0;Shell;Shell
-S;F;40.9881116;28.8842153;0;0;;0;BP;BP Veliefendi
+S;F;40.9881116;28.8842153;0;0;;0;BP;BP
 S;F;37.8550892;41.1719024;0;0;;0;;Soil
 S;F;37.8555954;41.1709931;0;0;;0;Euroil;Euroil
 S;F;37.8923911;41.1299391;0;0;;0;Shell;Shell
@@ -4053,7 +4053,7 @@ S;F;40.8634323;29.3909564;0;0;;0;;Akaryakıt istasyonu
 S;F;40.8826491;29.4158287;0;0;;0;;Akaryakıt istasyonu
 S;F;40.8855778;29.41396;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.903528;29.3945702;0;0;;0;;Akaryakıt istasyonu
-S;F;40.899745;29.3511643;0;0;;0;;Aytepe petrol
+S;F;40.899745;29.3511643;0;0;;0;Aytepe;Aytepe Petrol
 S;F;40.8986284;29.2596818;0;0;;0;Shell;Shell
 S;F;40.8975594;29.2541411;0;0;;0;Aytemiz;Aytemiz
 S;F;40.8903882;29.2360378;0;0;;0;TotalEnergies;TotalEnergies
@@ -4332,7 +4332,7 @@ S;F;40.5144933;29.3164964;0;0;;0;;Sanoil
 S;F;40.4807537;29.3070672;0;0;;0;Shell;Shell
 S;F;40.4653947;29.2946269;0;0;;0;;Sanoil
 S;F;40.5128412;28.8349971;0;0;;0;Lukoil;Lukoil
-S;F;41.0216485;28.6875944;0;0;;0;Aytemiz;Aytemiz Esenyurt Tabela
+S;F;41.0216485;28.6875944;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0134315;28.695405;0;0;;0;;Akaryakıt istasyonu
 S;F;40.9234235;29.151039;0;0;;0;Shell;Shell
 S;F;39.1482742;42.5214222;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -4374,10 +4374,10 @@ S;F;40.694271;29.5370558;0;0;;0;;Akaryakıt istasyonu
 S;F;40.6847786;29.5534056;0;0;;0;Kadoil;Kadoil
 S;F;40.6866897;29.5689517;0;0;;0;Shell;Shell
 S;F;40.6904767;29.605434;0;0;;0;Aytemiz;Aytemiz
-S;F;41.0274482;28.8475262;0;0;;0;Petrol Ofisi;Petrol Ofisi Benzin İstasyonu
+S;F;41.0274482;28.8475262;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0285322;28.846468;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0417944;28.8497953;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0540287;28.8335832;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri SRS Akaryakıt
+S;F;41.0540287;28.8335832;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;41.0131146;28.8468078;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0098412;28.8310577;0;0;;0;Shell;Shell
 S;F;41.0084828;28.794635;0;0;;0;;Milangaz
@@ -4458,8 +4458,7 @@ S;F;40.7827631;29.4121471;0;0;;0;;Akaryakıt istasyonu
 S;F;40.7804096;29.4076708;0;0;;0;;Akaryakıt istasyonu
 S;F;40.7702417;29.3983464;0;0;;0;;Akaryakıt istasyonu
 S;F;36.7817855;34.5892325;0;0;;0;TotalEnergies;Total
-S;F;40.5273536;29.3416273;0;0;;0;TotalEnergies;Total
-S;F;40.5246424;29.3411137;0;0;;0;TotalEnergies;O37 - Orhangazi
+S;F;40.5273536;29.3416273;0;0;;0;TotalEnergies;TotalEnergies
 S;F;37.0068599;35.3608076;0;0;;0;;Akaryakıt istasyonu
 S;F;37.0086929;35.3576711;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;38.4984649;43.4042026;0;0;;0;;Akaryakıt istasyonu
@@ -4630,8 +4629,8 @@ S;F;40.7758516;31.3030746;0;0;;0;;Akaryakıt istasyonu
 S;F;40.789785;31.2429041;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.3645837;41.675567;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9902534;29.1758465;0;0;;0;Lukoil;Lukoil
-S;F;41.0151886;28.968297;0;0;;0;Opet;Opet Tahtakale
-S;F;41.0017886;28.9725372;0;0;;0;TotalEnergies;Kumkapi TotalEnergies
+S;F;41.0151886;28.968297;0;0;;0;Opet;Opet
+S;F;41.0017886;28.9725372;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.7756073;29.9765523;0;0;;0;TotalEnergies;Total
 S;F;41.2259987;27.7208494;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.2134638;27.7349129;0;0;;0;;Parkoil
@@ -4641,7 +4640,7 @@ S;F;41.3105076;27.7876881;0;0;;0;Kadoil;Kesimler Petrol Kadoil
 S;F;41.3024774;27.7820823;0;0;;0;Sezgin Petrol;Sezgin Petrol
 S;F;40.8002931;29.9838471;0;0;;0;;Akaryakıt istasyonu
 S;F;40.796768;29.992341;0;0;;0;Opet;Opet
-S;F;40.9939415;28.8945802;0;0;;0;Shell;Shell benzinci
+S;F;40.9939415;28.8945802;0;0;;0;Shell;Shell
 S;F;41.176591;28.8902738;0;0;;0;Shell;Shell
 S;F;40.7732556;29.3795226;0;0;;0;Lukoil;Lukoil
 S;F;36.8945786;30.7154892;0;0;;1;Petrol Ofisi;Mevlana Petrol
@@ -4698,7 +4697,7 @@ S;F;40.6479462;43.1478704;0;0;;0;;Akaryakıt istasyonu
 S;F;40.6463583;43.1475482;0;0;;0;;Akaryakıt istasyonu
 S;F;40.6183035;43.1188905;0;0;;0;;Akaryakıt istasyonu
 S;F;40.5746874;43.1069782;0;0;;0;Shell;Shell
-S;F;40.8908871;29.2632647;0;0;;0;Petrol Ofisi;Petrol Ofisi Arasena
+S;F;40.8908871;29.2632647;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.8629904;35.4114784;0;0;;0;;TP
 S;F;40.8636007;35.3866788;0;0;;0;;Power
 S;F;40.8631019;35.3854113;0;0;;0;Moil;Power
@@ -4776,8 +4775,8 @@ S;F;39.5429732;27.9015827;0;0;;0;;fox
 S;F;41.1428796;37.1473596;0;0;;0;;Akaryakıt istasyonu
 S;F;41.1565686;37.1009699;0;0;;0;;Mola
 S;F;40.9590421;35.66638;0;0;;0;Shell;Shell
-S;F;41.0230956;29.1080125;0;0;;0;Opet;Opet Gültepe
-S;F;41.0020489;29.1636539;0;0;;0;Opet;Opet imes 1
+S;F;41.0230956;29.1080125;0;0;;0;Opet;Opet
+S;F;41.0020489;29.1636539;0;0;;0;Opet;Opet
 S;F;40.1783981;30.5188858;0;0;;0;;Hatipoğlu gulf petrol  yenipazar
 S;F;40.8554842;29.3678858;0;0;;0;;Besa petlıine
 S;F;39.1024185;28.976831;0;0;;0;Mustafa Atasoy;Teco
@@ -4793,7 +4792,7 @@ S;F;40.9199897;30.4798312;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2794243;30.3157991;0;0;;0;;Aytekin teco petrol Gölpazarı
 S;F;40.396711;30.5232121;0;0;;0;;cantaş sunpet
 S;F;41.0558304;30.8520107;0;0;;0;termo;Termo Petrol
-S;F;40.2224703;29.1806955;0;0;;0;;as umut petline petrol
+S;F;40.2224703;29.1806955;0;0;;0;Shell;Shell
 S;F;41.0721196;30.8460914;0;0;;0;;041 Salih petrol    tp
 S;F;40.2436058;30.7646705;0;0;;0;374 kayalar inşaat;sunpet
 S;F;37.9125434;40.1786384;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -5254,12 +5253,11 @@ S;F;41.2723033;27.6367374;0;0;;0;Shell;Shell Select
 S;F;41.214225;27.540662;0;0;;0;Petrol Ofisi;Petrol Ofisi Aşağısevindikli
 S;F;40.9643673;29.281366;0;0;;0;;Onex
 S;F;40.9711613;29.2575172;0;0;;0;Opet;Opet
-S;F;40.9694406;29.2571926;0;0;;0;TotalEnergies;Total
-S;F;40.9419343;29.30161;0;0;;0;;Bulvar girişi
+S;F;40.9694406;29.2571926;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.948057;29.2996747;0;0;;0;;Akşamsettin
 S;F;40.9825628;29.2667627;0;0;;0;Shell;Shell
-S;F;40.951119;29.2976145;0;0;;0;TotalEnergies;total Emkar petrol sanayi karsì
-S;F;40.9638346;29.2844653;0;0;;0;Türkiye Petrolleri;TP - Türkiye Petrolleri
+S;F;40.951119;29.2976145;0;0;;0;TotalEnergies;TotalEnergies
+S;F;40.9638346;29.2844653;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;40.8594511;29.3772812;0;0;;0;;Akaryakıt istasyonu
 S;F;40.8093883;29.4603929;0;0;;0;;Shell
 S;F;38.5830554;34.810117;0;0;;0;;Akaryakıt istasyonu
@@ -5391,11 +5389,11 @@ S;F;38.0225714;36.5064885;0;0;;0;Opet;Opet
 S;F;38.0239716;36.510459;0;0;;0;Shell;Shell
 S;F;37.1405535;38.7269025;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.020533;28.9066419;0;0;;0;;Starpet
-S;F;40.9821539;28.8937035;0;0;;0;BP;bp taşıtmatık
-S;F;41.0562669;28.8526468;0;0;;0;Petrol Ofisi;Petrol Ofisi Bağcılar 100. Yıl
+S;F;40.9821539;28.8937035;0;0;;0;BP;BP
+S;F;41.0562669;28.8526468;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0285248;28.8464788;0;0;;0;Shell;Shell
 S;F;41.032617;28.8341154;0;0;;0;Opet;Opet
-S;F;41.0283367;28.856824;0;0;;0;TotalEnergies;Total Bağcılar-2
+S;F;41.0283367;28.856824;0;0;;0;TotalEnergies;TotalEnergies
 S;F;37.588997;36.9202428;0;0;;0;;Akaryakıt istasyonu
 S;F;37.5654476;36.9035906;0;0;;0;;Akaryakıt istasyonu
 S;F;37.2693268;36.4535035;0;0;;0;;Akaryakıt istasyonu
@@ -5433,7 +5431,7 @@ S;F;41.0795924;29.1425113;0;0;;0;;Akaryakıt istasyonu
 S;F;41.1216431;29.1462166;0;0;;0;;TotalEnergies
 S;F;38.8829431;40.5088885;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.1365841;28.6230491;0;0;;0;;Akaryakıt istasyonu
-S;F;41.1234795;28.6248907;0;0;;0;BP;BP-Artı Kurumsal Kart Ve Petrol
+S;F;41.1234795;28.6248907;0;0;;0;BP;BP
 S;F;41.1525006;28.6170195;0;0;;0;Shell;Shell
 S;F;41.1173181;28.6282691;0;0;;0;;Akaryakıt istasyonu
 S;F;41.1174784;28.629389;0;0;;0;TotalEnergies;TotalEnergies
@@ -5736,7 +5734,7 @@ S;F;39.5534547;31.0165543;0;0;;0;;Akaryakıt istasyonu
 S;F;39.7667745;30.9553358;0;0;;0;;Akaryakıt istasyonu
 S;F;39.793775;31.0890107;0;0;;0;;Akaryakıt istasyonu
 S;F;40.5273896;30.3029875;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0298186;28.8635582;0;0;;0;;Akaryakıt istasyonu
+S;F;41.0298186;28.8635582;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;36.8702642;34.6635444;0;0;;0;;Akaryakıt istasyonu
 S;F;36.8634575;34.6731044;0;0;;0;;Akaryakıt istasyonu
 S;F;36.8759142;34.8295709;0;0;;0;;Akaryakıt istasyonu
@@ -5853,7 +5851,7 @@ S;F;38.4392689;27.2553227;0;0;;0;;Akaryakıt istasyonu
 S;F;38.4384412;27.2512243;0;0;;0;;Akaryakıt istasyonu
 S;F;37.9439309;40.185199;0;0;;0;;GO
 S;F;39.6039518;27.0343424;0;0;;1;;Milangaz
-S;F;36.9018932;30.7353302;0;0;;0;BP;BP
+S;F;36.9018932;30.7353302;0;0;;0;Opet;Opet
 S;F;36.9022837;30.7346008;0;0;;0;Aytemiz;Aytemiz
 S;F;36.9126885;30.7145911;0;0;;1;Shell;Shell
 S;F;36.9126383;30.7135584;0;0;;0;Total;Total
@@ -6827,7 +6825,6 @@ S;F;37.7618503;27.3734012;0;0;;0;Petrall;Petrall
 S;F;37.7617385;27.3818499;0;0;;0;Shell;Shell
 S;F;37.7615176;27.3881082;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.7816165;30.5135591;0;0;;0;;Akaryakıt istasyonu
-S;F;40.5269626;29.3435151;0;0;;0;TotalEnergies;O37 - Orhangazi
 S;F;40.281859;28.9938592;0;0;;0;Opet;Opet
 S;F;38.9277536;27.70176;0;0;;0;Shell;O320 - Akhisar
 S;F;38.9283206;27.701221;0;0;;0;Shell;O320 - Akhisar
@@ -7105,7 +7102,7 @@ S;F;40.8743506;35.2375102;0;0;;0;Opet;Opet
 S;F;41.0270448;30.3083632;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0368118;30.3004826;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;36.9604575;36.1842432;0;0;;0;;Akaryakıt istasyonu
-S;F;36.9616357;36.1787621;0;0;;0;;Akaryakıt istasyonu
+S;F;36.9616357;36.1787621;0;0;;0;Petrol Ofisi;Vural Petrol
 S;F;41.4041013;26.8126101;0;0;;0;Kadoil;Kadoil
 S;F;40.9848882;37.1611382;0;0;;0;;Akaryakıt istasyonu
 S;F;41.6937589;27.3171497;0;0;;0;;Akaryakıt istasyonu
@@ -7115,7 +7112,7 @@ S;F;39.9966671;29.9088173;0;0;;0;;Akaryakıt istasyonu
 S;F;40.0679657;29.5549792;0;0;;0;;Akaryakıt istasyonu
 S;F;40.0614043;29.5764563;0;0;;0;;Q Plus
 S;F;40.061006;29.5804743;0;0;;0;;Akaryakıt istasyonu
-S;F;40.0495834;29.5902056;0;0;;0;;Total Energies
+S;F;40.0495834;29.5902056;0;0;;0;;TotalEnergies
 S;F;40.0474384;29.5898661;0;0;;0;;Memoil
 S;F;40.0912839;29.514649;0;0;;0;Shell;Shell
 S;F;40.0912947;29.5154453;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -7124,7 +7121,7 @@ S;F;40.0980635;29.4833012;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.0930665;29.4881333;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9288418;29.4395912;0;0;;0;;Akaryakıt istasyonu
 S;F;40.0821524;29.5252578;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.0788093;29.5214658;0;0;;0;TotalEnergies;Total
+S;F;40.0788093;29.5214658;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.4995015;34.7693207;0;0;;0;;Akaryakıt istasyonu
 S;F;39.9697233;32.7703265;0;0;;1;Aytemiz;YKD Akaryakıt 2
 S;F;41.4199252;33.790781;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -7164,12 +7161,12 @@ S;F;39.9002492;32.814436;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.9076197;32.8140783;0;0;;0;Aytemiz;Aytemiz
 S;F;39.8578497;32.8097994;0;0;;0;Shell;Shell
 S;F;39.8701555;32.8273867;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.2346508;28.9779809;0;0;;1;Opet;Opet Nilüfer
+S;F;40.2346508;28.9779809;0;0;;1;Opet;Opet
 S;F;40.2276681;28.9879588;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2255137;28.9920304;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2244939;28.9917782;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2122872;28.9998839;0;0;;0;Shell;Shell
-S;F;40.212914;28.9996961;0;0;;1;Opet;Opet Nilüfer
+S;F;40.212914;28.9996961;0;0;;1;Opet;Opet
 S;F;40.2170636;29.0124581;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2199716;29.0624428;0;0;;0;Shell;Shell
 S;F;40.220318;29.086088;0;0;;0;;Akaryakıt istasyonu
@@ -7177,15 +7174,15 @@ S;F;40.2033896;29.1054041;0;0;;0;;Türkiye Petrolleri
 S;F;40.1911486;29.1124571;0;0;;0;Total;Total
 S;F;40.1940429;29.1543455;0;0;;0;Shell;Shell
 S;F;40.1947944;29.1585085;0;0;;0;Shell;Shell
-S;F;40.1972984;29.1731973;0;0;;1;Opet;Opet Yıldırım
+S;F;40.1972984;29.1731973;0;0;;1;Opet;Opet
 S;F;40.1982064;29.175403;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1990553;29.1878078;0;0;;0;;Akaryakıt istasyonu
-S;F;40.190252;29.0819192;0;0;;1;Opet;Opet Yıldırım
+S;F;40.190252;29.0819192;0;0;;1;Opet;Opet
 S;F;40.1913314;29.082204;0;0;;0;BP;BP
 S;F;40.1919237;29.0878412;0;0;;0;BP;BP
 S;F;40.1921979;29.143517;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1932931;29.14963;0;0;;0;Total;Total
-S;F;40.2158337;28.8942886;0;0;;1;Opet;Opet Nilüfer
+S;F;40.2158337;28.8942886;0;0;;1;Opet;Opet
 S;F;40.2128782;28.9300146;0;0;;0;Shell;Shell
 S;F;40.2128006;28.9314596;0;0;;0;Total;Total
 S;F;40.4227434;29.1554362;0;0;;0;OPET;Opet
@@ -7276,7 +7273,7 @@ S;F;39.3792098;30.0480257;0;0;;0;TotalEnergies;Total
 S;F;39.3774607;30.0534514;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.3795764;30.0490306;0;0;;0;TotalEnergies;Total
 S;F;41.0144577;29.1904016;0;0;;0;Opet;Opet
-S;F;40.9936151;29.1889906;0;0;;1;Opet;Opet Ümraniye
+S;F;40.9936151;29.1889906;0;0;;1;Opet;Opet
 S;F;39.0206015;30.4081232;0;0;;0;;Akaryakıt istasyonu
 S;F;38.0052383;41.7752636;0;0;;0;;Akaryakıt istasyonu
 S;F;38.3867795;42.103525;0;0;;0;;Akaryakıt istasyonu
@@ -7457,7 +7454,7 @@ S;F;40.6171577;35.8149594;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;37.5225734;30.5149254;0;0;;0;;Memoil
 S;F;37.5218699;30.5148333;0;0;;0;;Akaryakıt istasyonu
 S;F;37.52766;30.5007064;0;0;;0;;Shell
-S;F;40.2929998;29.0567443;0;0;;1;Opet;Opet Osmangazi
+S;F;40.2929998;29.0567443;0;0;;1;Opet;Opet
 S;F;40.0921837;26.3891787;0;0;;0;Türkiye Petrolleri;TP Güvenal Gaz
 S;F;41.224565;42.3879034;0;0;;0;;Akaryakıt istasyonu
 S;F;39.9554396;41.0666397;0;0;;0;;Akaryakıt istasyonu
@@ -7584,7 +7581,7 @@ S;F;37.5695567;43.1583682;0;0;;0;BP;BP
 S;F;37.9142692;41.932451;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;39.3279324;29.2428643;0;0;;0;;Akaryakıt istasyonu
 S;F;40.993182;28.6303116;0;0;;0;Energy;Energy
-S;F;41.0049042;28.6376236;0;0;;1;Opet;Opet Beylikdüzü
+S;F;41.0049042;28.6376236;0;0;;1;Opet;Opet
 S;F;40.9894325;28.6573616;0;0;;0;TotalEnergies;TotalEnergies
 S;F;39.7430381;39.4965399;0;0;;0;;Akaryakıt istasyonu
 S;F;38.5966276;31.029082;0;0;;0;;atli tarim tp
@@ -8341,7 +8338,7 @@ S;F;37.1946945;40.4052364;0;0;;0;;Akaryakıt istasyonu
 S;F;37.194978;40.3920885;0;0;;0;;Akaryakıt istasyonu
 S;F;38.8027885;42.3526786;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0244198;28.6236569;0;0;;0;TotalEnergies;TotalEnergies
-S;F;41.0184268;28.6326581;0;0;;0;Shell;Shell Gürpınar Kavşak
+S;F;41.0184268;28.6326581;0;0;;0;Shell;Shell
 S;F;39.5983022;26.9789728;0;0;;1;Opet;Opet
 S;F;41.0023361;28.8860995;0;0;;0;Class;Class
 S;F;37.2082152;40.1298824;0;0;;0;;Akaryakıt istasyonu
@@ -8383,16 +8380,16 @@ S;F;37.0919918;40.4254907;0;0;;0;;Akaryakıt istasyonu
 S;F;40.720163;30.3679499;0;0;;1;Opet;Opet Arifiye
 S;F;39.9498601;32.8531921;0;0;;0;Shell;Shell
 S;F;41.0643318;28.3207631;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.0649785;28.3209172;0;0;;0;Petrol Ofisi;Petrol Ofisi Silivri Selimpaşa
-S;F;41.063846;28.322914;0;0;;0;Opet;Opet Silivri Selimpaşa
+S;F;41.0649785;28.3209172;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;41.063846;28.322914;0;0;;0;Opet;Opet
 S;F;38.4103136;35.491699;0;0;;0;;Akaryakıt istasyonu
 S;F;38.4080573;35.4903151;0;0;;1;Opet;Opet Develi
 S;F;38.419751;35.494276;0;0;;0;;Akaryakıt istasyonu
 S;F;39.9873381;32.6557351;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.9875561;32.6570929;0;0;;0;Shell;Shell
-S;F;40.931674;29.3389549;0;0;;1;Opet;Opet Tuzla
+S;F;40.931674;29.3389549;0;0;;1;Opet;Opet
 S;F;39.4840129;26.9367814;0;0;;1;Opet;Opet
-S;F;41.0009743;28.8226446;0;0;;0;Aytemiz;Aytemiz Bahçelievler Çobançeşme
+S;F;41.0009743;28.8226446;0;0;;0;Aytemiz;Aytemiz
 S;F;37.8263279;40.2487575;0;0;;0;;Akaryakıt istasyonu
 S;F;39.2126184;30.3182988;0;0;;0;;Sunpet
 S;F;38.3056136;26.3033841;0;0;;0;Shell;Shell
@@ -8429,7 +8426,7 @@ S;F;37.0037985;39.0279435;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1426889;29.9790064;0;0;;0;TotalEnergies;Total
 S;F;40.1457649;29.9782551;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.0223393;31.152317;0;0;;0;;avm akaryakit best aygaz
-S;F;41.0704898;28.902302;0;0;;0;Aytemiz;Aytemiz Gaziosmanpaşa Hürriyet
+S;F;41.0704898;28.902302;0;0;;0;Aytemiz;Aytemiz
 S;F;37.1595493;41.7541894;0;0;;0;;Akaryakıt istasyonu
 S;F;39.5378306;29.4947312;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;39.5348459;29.6142025;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -8496,7 +8493,7 @@ S;F;40.2810565;36.287522;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2866028;36.3042032;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2678539;36.1889607;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1932045;35.8871506;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0274062;28.8125769;0;0;;0;Opet;Opet Bağcılar 15 Temmuz
+S;F;41.0274062;28.8125769;0;0;;0;Opet;Opet
 S;F;40.2077294;37.5464853;0;0;;0;;Akaryakıt istasyonu
 S;F;39.8601458;37.409714;0;0;;0;;Akaryakıt istasyonu
 S;F;37.140672;37.2986636;0;0;;0;;Akaryakıt istasyonu
@@ -8637,8 +8634,8 @@ S;F;39.9399392;32.8792125;0;0;;0;;Petrol Ofisi
 S;F;39.9108054;32.8925282;0;0;;0;Aytemiz;Aytemiz
 S;F;40.871259;29.3314775;0;0;;0;Shell;Shell
 S;F;40.9950191;28.7052039;0;0;;0;Aygaz;Aygaz
-S;F;41.0769052;28.2464107;0;0;;0;BP;BP Silivri Piri Mehmet Paşa
-S;F;41.0799552;28.2069482;0;0;;0;Petrol Ofisi;Petrol Ofisi Silivri Mimarsinan
+S;F;41.0769052;28.2464107;0;0;;0;BP;BP
+S;F;41.0799552;28.2069482;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.3984547;27.3773895;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9950212;27.8360605;0;0;;0;Shell;Shell Yeniçiftlik
 S;F;36.866216;31.051471;0;0;;0;;Akaryakıt istasyonu
@@ -8672,7 +8669,7 @@ S;F;37.393922;27.2462625;0;0;;1;Opet;Opet Didim
 S;F;37.3987023;27.2406647;0;0;;0;Moil;Moil
 S;F;37.0072803;27.2661815;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.1003786;30.669121;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0143393;28.6469932;0;0;;0;BP;BP Büyükçekmece Yakuplu
+S;F;41.0143393;28.6469932;0;0;;0;BP;BP
 S;F;37.6724903;28.3133339;0;0;;0;Lukoil;Lukoil
 S;F;37.6704111;28.3092416;0;0;;0;;Teco
 S;F;39.0587326;26.8872753;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -9048,7 +9045,7 @@ S;F;41.0176379;34.0743494;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0129659;34.0690749;0;0;;0;;Akaryakıt istasyonu
 S;F;40.9494465;33.9080996;0;0;;0;;Akaryakıt istasyonu
 S;F;40.8603752;29.3863957;0;0;;1;Opet;Opet Çayırova
-S;F;40.9183976;29.3514665;0;0;;1;TotalEnergies;Total Tuzla
+S;F;40.9183976;29.3514665;0;0;;1;TotalEnergies;TotalEnergies
 S;F;40.9066206;33.6464466;0;0;;0;Shell;Shell
 S;F;40.9063934;33.647935;0;0;;1;Sunpet;Sunpet
 S;F;40.7336002;31.5695942;0;0;;0;Sunpet;Sunpet Aygaz
@@ -9316,38 +9313,38 @@ S;F;40.8800399;29.2594429;0;0;;0;Shell;Shell
 S;F;41.0095046;28.523367;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0103957;28.5316044;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.0126432;28.53724;0;0;;0;Opet;Opet
-S;F;41.0125326;28.5413531;0;0;;1;Opet;Opet Büyükçekmece Ekinoba
+S;F;41.0125326;28.5413531;0;0;;1;Opet;Opet
 S;F;41.0145481;28.5461599;0;0;;0;Shell;Shell
-S;F;41.013994;28.5473981;0;0;;0;Lukoil;Lukoil Akaryakıt İstasyonu
-S;F;41.0170614;28.557399;0;0;;0;TotalEnergies;TotalEnergies Mimarsinan
-S;F;41.0173813;28.5622728;0;0;;0;Shell;Shell Mimarsinan
+S;F;41.013994;28.5473981;0;0;;0;Lukoil;Lukoil
+S;F;41.0170614;28.557399;0;0;;0;TotalEnergies;TotalEnergies
+S;F;41.0173813;28.5622728;0;0;;0;Shell;Shell
 S;F;41.0185701;28.5639545;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0196623;28.5636778;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.02096;28.5631501;0;0;;0;Opet;Opet Büyükçekmece Mimar Sinan
+S;F;41.02096;28.5631501;0;0;;0;Opet;Opet
 S;F;41.0258567;28.5565171;0;0;;0;Shell;Shell
 S;F;40.8130443;29.3684457;0;0;;0;;Akaryakıt istasyonu
 S;F;40.814681;29.3721052;0;0;;0;bpet;Bpet Kübra PEtrol
 S;F;40.8225544;29.4151031;0;0;;0;;seng petrol petline
 S;F;40.8365985;29.4060533;0;0;;1;Opet;Opet Çayırova
-S;F;40.8194752;29.3062437;0;0;;1;Opet;Opet Tuzla
+S;F;40.8194752;29.3062437;0;0;;1;Opet;Opet
 S;F;40.9358432;29.3611401;0;0;;0;BP;BP
 S;F;40.9405618;29.3698716;0;0;;0;Shell;Shell
 S;F;40.9426442;29.373383;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9283857;29.4360139;0;0;;0;Opet;Opet
 S;F;40.9445864;29.3880242;0;0;;0;Lukoil;Lukoil
-S;F;40.9350119;29.3288072;0;0;;1;TotalEnergies;TotalEnergies TSK Mehmetcik Vakfı
-S;F;41.0603926;28.0843218;0;0;;0;Shell;Shell Gümüşyaka
-S;F;41.0711053;28.1128047;0;0;;0;Petrol Ofisi;Petrol Ofisi Silivri Sancaktepe
-S;F;41.0753209;28.1328825;0;0;;0;Petrol Ofisi;Petrol Ofisi Silivri Semizkumlar
+S;F;40.9350119;29.3288072;0;0;;1;TotalEnergies;TotalEnergies
+S;F;41.0603926;28.0843218;0;0;;0;Shell;Shell
+S;F;41.0711053;28.1128047;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;41.0753209;28.1328825;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0756559;28.1447099;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0819117;28.2184142;0;0;;0;Shell;Shell Silivri Kuzey
-S;F;41.0814435;28.220857;0;0;;0;Shell;Shell Silivri Güney
-S;F;41.0745974;28.2617667;0;0;;0;Aytemiz;Aytemiz Silivri Yeni
+S;F;41.0819117;28.2184142;0;0;;0;Shell;Shell
+S;F;41.0814435;28.220857;0;0;;0;Shell;Shell
+S;F;41.0745974;28.2617667;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0723206;28.2740187;0;0;;0;;Çekoil Onur Petrol
 S;F;41.0718014;28.2769366;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
-S;F;41.0709492;28.2767925;0;0;;0;Petrol Ofisi;Petrol Ofisi Silivri Murat Çeşme
-S;F;41.0705065;28.2788449;0;0;;0;Shell;Shell Silivri Alibey
-S;F;41.0696818;28.2926283;0;0;;0;Opet;Opet Silivri Alibey
+S;F;41.0709492;28.2767925;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;41.0705065;28.2788449;0;0;;0;Shell;Shell
+S;F;41.0696818;28.2926283;0;0;;0;Opet;Opet
 S;F;41.1278316;29.0961848;0;0;;0;BP;BP
 S;F;41.1305879;29.0935792;0;0;;0;Shell;Shell
 S;F;41.0221984;29.0429366;0;0;;0;TotalEnergies;Total
@@ -9645,11 +9642,11 @@ S;F;38.0727188;26.9217686;0;0;;0;;Akaryakıt istasyonu
 S;F;37.1387517;28.2951954;0;0;;0;;Akaryakıt istasyonu
 S;F;37.0410253;28.3803308;0;0;;0;Shell;Shell
 S;F;37.0513819;28.355347;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.1980058;28.9913043;0;0;;1;Opet;Opet Nilüfer
-S;F;40.205605;28.991527;0;0;;1;Opet;Opet Nilüfer
+S;F;40.1980058;28.9913043;0;0;;1;Opet;Opet
+S;F;40.205605;28.991527;0;0;;1;Opet;Opet
 S;F;40.211755;28.9938564;0;0;;1;TotalEnergies;TotalEnergies
 S;F;40.2057615;28.996225;0;0;;0;;Akaryakıt istasyonu
-S;F;40.2111907;28.9747191;0;0;;1;Opet;Opet Nilüfer
+S;F;40.2111907;28.9747191;0;0;;1;Opet;Opet
 S;F;40.211712;28.9446998;0;0;;0;BP;Petrol Ofisi
 S;F;40.1919419;29.136978;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1919608;29.1176299;0;0;;0;Opet;Opet
@@ -9681,7 +9678,7 @@ S;F;40.968664;27.8950103;0;0;;0;;Akaryakıt istasyonu
 S;F;40.973221;27.941405;0;0;;0;;Akaryakıt istasyonu
 S;F;40.9771958;27.9524733;0;0;;0;BP;BP Marmaraereğlisi Cedit Ali Paşa
 S;F;40.9828781;27.961966;0;0;;0;Hypco;Hypco Marmaraereğlisi Kamaradere
-S;F;41.0436104;28.0358371;0;0;;0;Total;Total Gümüşyaka
+S;F;41.0436104;28.0358371;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.9884144;27.6002493;0;0;;0;Opet;Opet Dempet
 S;F;40.9979606;27.6448631;0;0;;0;Petrol Ofisi;Petrol Ofisi Darcanlar Petrol
 S;F;40.9985311;27.6525093;0;0;;0;Petrol Ofisi;Petrol Ofisi Trakpet
@@ -9843,12 +9840,12 @@ S;F;40.2186903;29.0982364;0;0;;0;Opet;Opet
 S;F;40.2202448;29.0547235;0;0;;0;;Akaryakıt istasyonu
 S;F;37.3816743;27.2889374;0;0;;1;Opet;Opet
 S;F;37.3818746;27.2866604;0;0;;0;BP;BP
-S;F;40.2004981;28.9469624;0;0;;1;Opet;Opet Nilüfer
+S;F;40.2004981;28.9469624;0;0;;1;Opet;Opet
 S;F;40.1955933;28.9369656;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1801389;28.9150392;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1772411;28.9035474;0;0;;0;;Akaryakıt istasyonu
 S;F;40.1756529;28.8467498;0;0;;0;;Akaryakıt istasyonu
-S;F;40.3030088;29.0614287;0;0;;1;Opet;Opet Osmangazi
+S;F;40.3030088;29.0614287;0;0;;1;Opet;Opet
 S;F;41.0516552;28.3869997;0;0;;0;;Energy Süperpet
 S;F;41.0834328;28.3683074;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0834475;28.3708143;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -9856,15 +9853,15 @@ S;F;41.0201144;28.5593928;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0217351;28.5840546;0;0;;1;Opet;Opet
 S;F;41.0231996;28.6187494;0;0;;1;Opet;Opet
 S;F;41.016821;28.6392375;0;0;;0;Shell;Shell
-S;F;41.0001016;28.6950441;0;0;;0;;Türk Petrol
+S;F;41.0001016;28.6950441;0;0;;0;TotalEnergies;TotalEnergies
 S;F;40.9882554;28.7187248;0;0;;0;Shell;Shell
 S;F;40.9906709;28.7183578;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9868352;28.7699299;0;0;;0;Shell;Shell
 S;F;40.9859369;28.7839188;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9885513;28.7909023;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.0164732;28.8116205;0;0;;0;Opet;Opet Ceynak Lojistik
-S;F;41.0260494;28.8141226;0;0;;0;BP;BP Bağcılar Kirazlı Bağlar
-S;F;41.0432544;28.8030705;0;0;;0;Shell;Shell Halkalı
+S;F;41.0164732;28.8116205;0;0;;0;Opet;Opet
+S;F;41.0260494;28.8141226;0;0;;0;BP;BP
+S;F;41.0432544;28.8030705;0;0;;0;Shell;Shell
 S;F;41.0366263;28.7971332;0;0;;0;BP;BP
 S;F;41.0336744;28.7681455;0;0;;0;Shell;Shell
 S;F;41.0426641;28.7563563;0;0;;0;;Akaryakıt istasyonu
@@ -9913,7 +9910,7 @@ S;F;41.2814518;27.9967048;0;0;;0;;Opet
 S;F;41.3315458;27.9709895;0;0;;0;Opet;Opet
 S;F;41.3410721;27.9653536;0;0;;1;Petrol Ofisi;Petrol Ofisi
 S;F;40.9810361;29.1311204;0;0;;0;Shell;Shell
-S;F;40.9793625;29.1271977;0;0;;0;BP;BP Kayışdağı
+S;F;40.9793625;29.1271977;0;0;;0;BP;BP
 S;F;40.9790501;29.1046565;0;0;;0;Aytemiz;Aytemiz
 S;F;40.9853132;29.107179;0;0;;0;Shell;Shell
 S;F;40.9859873;29.108754;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -10001,7 +9998,7 @@ S;F;41.4048524;27.3388081;0;0;;0;Shell;Shell
 S;F;41.3722703;27.3403195;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.2110048;28.9706516;0;0;;0;Duman Petrol;DUMAN PETROL
 S;F;40.2302931;28.9644018;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.2239342;28.7775721;0;0;;1;Opet;Opet Nilüfer
+S;F;40.2239342;28.7775721;0;0;;1;Opet;Opet
 S;F;40.2329782;28.7818879;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2311906;28.7798114;0;0;;0;;Akaryakıt istasyonu
 S;F;38.7376828;27.5953936;0;0;;0;;Soil
@@ -10030,13 +10027,13 @@ S;F;41.2950704;27.9964716;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.3053693;27.9917282;0;0;;0;Petrol Ofisi;Petrol Ofisi - Sivrioğlu Petrol
 S;F;41.3074962;27.9998164;0;0;;0;Energy;Energy Çantaköy Petrol
 S;F;41.226284;28.06388;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.2038763;28.0768099;0;0;;0;Opet;Opet Erdağı Petrol
+S;F;41.2038763;28.0768099;0;0;;0;Opet;Opet
 S;F;41.2306434;28.1142936;0;0;;0;;Akaryakıt istasyonu
 S;F;40.8895343;29.2067711;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.8970717;29.2257208;0;0;;0;Aytemiz;Aytemiz
 S;F;40.9478483;29.1064953;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.9806612;29.0418373;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.9839354;29.0400899;0;0;;1;Opet;Opet Kızıltoprak
+S;F;40.9839354;29.0400899;0;0;;1;Opet;Opet
 S;F;41.2913354;27.7792667;0;0;;0;Shell;Shell
 S;F;41.093562;28.8634524;0;0;;0;Shell;Shell
 S;F;41.098707;28.9003775;0;0;;1;Shell;Shell
@@ -10045,10 +10042,10 @@ S;F;41.104532;28.8042785;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.2345213;28.8880194;0;0;;0;Shell;Shell
 S;F;41.1775918;28.748098;0;0;;0;Opet;Opet
 S;F;41.1568163;28.6723328;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.0141227;29.1637819;0;0;;1;Opet;Opet Ümraniye
+S;F;41.0141227;29.1637819;0;0;;1;Opet;Opet
 S;F;41.0157593;29.1531253;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0160928;29.1503703;0;0;;0;;Akaryakıt istasyonu
-S;F;41.01646;29.1460319;0;0;;0;Opet;Opet Ortaş
+S;F;41.01646;29.1460319;0;0;;0;Opet;Opet
 S;F;41.0055207;29.1463068;0;0;;0;Petrol Ofisi;Erk Petrol
 S;F;41.0132868;29.1072628;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.8967672;29.203426;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -10056,28 +10053,28 @@ S;F;41.1661931;29.056493;0;0;;0;;Akaryakıt istasyonu
 S;F;40.9585228;29.2148183;0;0;;0;Shell;Shell
 S;F;41.0033205;28.8663906;0;0;;0;BP;BP
 S;F;41.0069657;28.8713178;0;0;;0;Shell;Shell
-S;F;41.002278;28.8829966;0;0;;0;Petrol Ofisi;Petrol Ofisi Bahçelievler Mehmet Akif
+S;F;41.002278;28.8829966;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0795466;28.62606;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.079205;28.6248376;0;0;;0;TotalEnergies;TotalEnergies
-S;F;40.9725654;28.7899492;0;0;;0;Shell;Shell Florya
+S;F;40.9725654;28.7899492;0;0;;0;Shell;Shell
 S;F;40.9929402;28.793514;0;0;;1;Opet;Opet
-S;F;41.0151848;28.9078086;0;0;;0;Petrol Ofisi;Petrol Ofisi Zeytinburnu Maltepe
-S;F;41.0162795;28.9116473;0;0;;0;Opet;Opet Zeytinburnu Merkezefendi
+S;F;41.0151848;28.9078086;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;41.0162795;28.9116473;0;0;;0;Opet;Opet
 S;F;41.0167833;28.9128377;0;0;;0;Shell;Shell
 S;F;41.0612672;28.7767168;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.0996573;28.7666233;0;0;;0;Opet;Opet
-S;F;40.9743342;28.8740989;0;0;;0;Shell;Shell Ataköy Sahil
+S;F;40.9743342;28.8740989;0;0;;0;Shell;Shell
 S;F;41.0538729;28.8664719;0;0;;0;Shell;Shell
 S;F;41.0546792;28.8639486;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0841918;28.9783031;0;0;;0;Shell;Shell
-S;F;41.0889002;28.9849858;0;0;;1;Opet;Opet Kağıthane
+S;F;41.0889002;28.9849858;0;0;;1;Opet;Opet
 S;F;41.0937938;28.9927287;0;0;;0;Shell;Shell
-S;F;41.0383282;28.9567532;0;0;;1;Opet;Opet Beyoğlu
+S;F;41.0383282;28.9567532;0;0;;1;Opet;Opet
 S;F;41.0585181;28.9657014;0;0;;0;Aytemiz;Aytemiz
 S;F;39.777887;28.8900545;0;0;;0;;Akaryakıt istasyonu
 S;F;39.7795085;28.8921563;0;0;;0;;Akaryakıt istasyonu
 S;F;39.7838592;28.8969784;0;0;;0;;Akaryakıt istasyonu
-S;F;41.0449576;29.1771714;0;0;;0;TotalEnergies;TotalEnergies Çekmeköy
+S;F;41.0449576;29.1771714;0;0;;0;TotalEnergies;TotalEnergies
 S;F;39.9907459;26.9005373;0;0;;0;;Akaryakıt istasyonu
 S;F;39.776733;26.4856273;0;0;;0;;Akaryakıt istasyonu
 S;F;38.3396142;41.4081891;0;0;;0;Sunpet;Sunpet
@@ -10189,7 +10186,7 @@ S;F;41.0367809;28.8872845;0;0;;1;Opet;Opet
 S;F;41.2836604;27.9650275;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.1233153;42.0650256;0;0;;0;Aytemiz;Aytemiz - Turan Yiğit
 S;F;41.123553;42.0633855;0;0;;0;Petrol Ofisi;Petrol Ofisi - Özaydın Petrol
-S;F;41.0456765;28.9313796;0;0;;0;Opet;Opet
+S;F;41.0456765;28.9313796;0;0;;0;Opet;Shell
 S;F;36.9822907;28.675438;0;0;;0;Lukoil;Lukoil Özçakırlar
 S;F;36.4319739;36.3830495;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0562456;28.8756497;0;0;;0;BP;BP
@@ -10453,7 +10450,7 @@ S;F;41.011561;28.679358;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.9180961;32.8280343;0;0;;0;Aytemiz;Aytemiz
 S;F;39.8703958;32.6421423;0;0;;0;BP;BP
 S;F;37.179895;33.2444158;0;0;;0;;Akaryakıt istasyonu
-S;F;36.9667302;36.2004908;0;0;;0;;Akaryakıt istasyonu
+S;F;36.9667302;36.2004908;0;0;;1;Petrol Ofisi;Vural Petrol İsalı Şubesi
 S;F;37.0509245;27.447849;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;41.6688849;26.5549568;0;0;;0;Aytemiz;Aytemiz
 S;F;41.2034279;28.7598602;0;0;;0;;Akaryakıt istasyonu
@@ -10752,7 +10749,7 @@ S;F;37.2601949;29.5383449;0;0;;0;;Akaryakıt istasyonu
 S;F;37.4641771;30.611812;0;0;;0;;Akaryakıt istasyonu
 S;F;37.2979979;29.0336189;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0508416;28.0555739;0;0;;0;;Akaryakıt istasyonu
-S;F;40.9705543;29.1009385;0;0;;1;Opet;Opet Kadıköy
+S;F;40.9705543;29.1009385;0;0;;1;Opet;Opet
 S;F;37.6099711;30.5137592;0;0;;0;;Akaryakıt istasyonu
 S;F;41.7527095;27.2177937;0;0;;0;BP;BP
 S;F;39.9001642;32.016041;0;0;;0;termo;termo
@@ -11019,8 +11016,8 @@ S;F;41.0022429;28.9198623;0;0;;0;Shell;Shell
 S;F;41.028186;28.899395;0;0;;0;Shell;Shell
 S;F;41.0280911;28.9007152;0;0;;0;Shell;Shell
 S;F;41.0340694;28.8969993;0;0;;0;Shell;Shell
-S;F;40.9290485;29.1462548;0;0;;0;Opet;Opet Maltepe
-S;F;41.0330705;29.1107764;0;0;;0;Shell Express;Shell Express
+S;F;40.9290485;29.1462548;0;0;;0;Opet;Opet
+S;F;41.0330705;29.1107764;0;0;;0;Shell;Shell
 S;F;41.0544147;29.0337873;0;0;;0;Opet;Opet
 S;F;41.0738872;29.0159579;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0698742;29.0152452;0;0;;0;Shell;Shell
@@ -11287,7 +11284,7 @@ S;F;39.9958959;32.2823756;0;0;;0;;Akaryakıt istasyonu
 S;F;37.910562;28.8496051;0;0;;0;Opet;Opet
 S;F;40.1514296;43.2915916;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2423096;32.5022592;0;0;;0;TotalEnergies;TotalEnergies
-S;F;40.2735469;29.054513;0;0;;0;;Total Energies
+S;F;40.2735469;29.054513;0;0;;0;;TotalEnergies
 S;F;39.9550473;29.6795512;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.7711835;33.9084413;0;0;;0;;Akaryakıt istasyonu
 S;F;40.5264637;33.5048381;0;0;;0;;Akaryakıt istasyonu
@@ -11367,8 +11364,8 @@ S;F;39.9879625;28.2004993;0;0;;0;Petrol Ofisi;PO
 S;F;40.2100887;28.9180554;0;0;;0;;Akaryakıt istasyonu
 S;F;40.620769;27.0990794;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.46772;29.6660646;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.9172131;29.3543737;0;0;;0;TotalEnergies;Total Energies
-S;F;40.9206579;29.3502175;0;0;;1;TotalEnergies;Total Tuzla
+S;F;40.9172131;29.3543737;0;0;;0;TotalEnergies;TotalEnergies
+S;F;40.9206579;29.3502175;0;0;;1;TotalEnergies;TotalEnergies
 S;F;40.9108193;29.1991062;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;36.9628668;35.3669371;0;0;;0;;Akaryakıt istasyonu
 S;F;41.055581;28.9096727;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -11405,7 +11402,7 @@ S;F;41.1494671;35.4645312;0;0;;0;;Akaryakıt istasyonu
 S;F;39.723248;36.9872692;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;39.6632891;32.8085134;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.129753;28.8377788;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;41.0283824;28.4598276;0;0;;0;;Petrol Ofici
+S;F;41.0283824;28.4598276;0;0;;0;;Petrol Ofisi
 S;F;40.1764412;31.3450009;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;37.3425531;42.1756127;0;0;;0;Opet;Opet
 S;F;39.8517686;37.3908671;0;0;;0;;Akaryakıt istasyonu
@@ -11716,7 +11713,7 @@ S;F;41.0489337;29.0545769;0;0;;0;Shell;Shell
 S;F;40.9757576;29.0504819;0;0;;1;Opet;Opet
 S;F;41.4100589;33.8040266;0;0;;0;Shell;Shell
 S;F;40.3914126;28.7952571;0;0;;0;Lukoil;Lukoil
-S;F;41.0081262;28.7949119;0;0;;0;TotalEnergies;Total Energies
+S;F;41.0081262;28.7949119;0;0;;0;TotalEnergies;TotalEnergies
 S;F;37.8866952;34.144303;0;0;;0;;Petrall - Hasenan Petrol
 S;F;37.8905022;34.1394635;0;0;;0;;Akaryakıt istasyonu
 S;F;37.8959221;34.1363679;0;0;;0;;Memoil - İbrahim Orhan Petrol
@@ -11742,6 +11739,8 @@ S;F;37.0199147;37.3722887;0;0;;0;;Akaryakıt istasyonu
 S;F;37.8820536;40.2367863;0;0;;0;;Akaryakıt istasyonu
 S;F;41.4688962;32.3389594;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.4930251;32.3474835;0;0;;0;Petrol Ofisi;Petrol Ofisi
+S;F;40.9875511;29.1438297;0;0;;1;Opet;Opet
+S;F;40.5272744;29.3433447;0;0;;0;TotalEnergies;TotalEnergies
 S;F;41.0352907;28.9936989;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri
 S;F;37.2222656;33.3062685;0;0;;0;termo;Termo
 S;F;37.5859454;32.764776;0;0;;0;Best;Best
@@ -11807,7 +11806,6 @@ S;F;41.0232314;28.6187222;0;0;;0;;Akaryakıt istasyonu
 S;F;39.7769926;26.3485223;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;36.9760003;27.3000425;0;0;;1;Aytemiz;Aytemiz
 S;F;37.8912871;33.8228964;0;0;;0;Lukoil;Lukoil
-S;F;41.0080741;28.7949459;0;0;;0;TotalEnergies;Total Energies
 S;F;37.8088836;32.4309593;0;0;;0;Aytemiz;Aytemiz
 S;F;38.151934;34.9070303;0;0;;0;Aytemiz;Aytemiz
 S;F;41.0129288;28.7917857;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -11886,8 +11884,7 @@ S;F;40.60227;26.9052909;0;0;;0;BP;BP
 S;F;40.7897924;31.2431489;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.7913086;31.2383649;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;36.9076048;35.0703593;0;0;;0;Opet;Opet
-S;F;40.2684781;29.051957;0;0;;0;Shell;Shell-Bursa Terminali
-S;F;40.2685244;29.0518397;0;0;;0;Shell;Shell-Bursa Terminal
+S;F;40.2684781;29.051957;0;0;;0;Shell;Shell
 S;F;37.0190336;34.3004506;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0077929;39.5875683;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.137158;28.8113126;0;0;;0;Shell;Shell
@@ -11913,7 +11910,6 @@ S;F;40.4065675;29.3928162;0;0;;0;;Akaryakıt istasyonu
 S;F;40.2081697;32.245245;0;0;;0;Shell;Shell
 S;F;40.7909437;29.4239573;0;0;;0;Opet;Opet
 S;F;40.9749913;29.2407212;0;0;;0;Petrol Ofisi;Petrol Ofisi
-S;F;40.9875804;29.1438492;0;0;;1;Opet;Opet Ataşehir
 S;F;40.9885285;29.1455384;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;41.0167684;29.1415353;0;0;;0;;Akaryakıt istasyonu
 S;F;41.008602;29.2016653;0;0;;0;Petrol Ofisi;Petrol Ofisi
@@ -12018,7 +12014,6 @@ S;F;38.6641544;27.0737717;0;0;;0;Opet;Opet Menemen Yanıkköy
 S;F;38.6606346;27.0758289;0;0;;0;Opet;Opet Menemen Yanıkköy
 S;F;41.1365953;28.6229659;0;0;;0;;Akaryakıt istasyonu
 S;F;41.0600046;28.8409496;0;0;;0;Opet;Opet
-S;F;41.0540934;28.833546;0;0;;0;Türkiye Petrolleri;Türkiye Petrolleri SRS Akaryakıt
 S;F;40.3263639;28.000065;0;0;;0;TotalEnergies;Total
 S;F;41.2307422;26.5180657;0;0;;0;Petrol Ofisi;Petrol Ofisi
 S;F;40.8484718;31.193883;0;0;;0;Petrol Ofisi;Kuşçuoğlu Akaryakıt
