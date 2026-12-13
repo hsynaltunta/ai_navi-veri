@@ -11360,6 +11360,30 @@ S;C;38.652227;29.44176;1;0;240.0;0;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.;
 S;C;38.4767;28.0951;1;0;180.0;0;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş. • GİRGİNLER RESTAURANT BEST ŞARJ İSTASYONU
 S;C;36.713246;33.876317;1;0;240.0;0;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş. • Durmuş Ali Sindel Şarj İstasyonu
 S;C;36.8212;34.6525;1;1;240.0;0;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş.;ORBİT ENERJİ HAB. TEK. SAN. VE TİC. A.Ş. • Anıl Akü Şarj İstasyonu
+S;C;40.764088;29.939701;1;0;60.0;0;Wattarya;Wattarya • DOLPHİN CENTER
+S;C;40.804736;32.192764;0;1;22.0;0;Wattarya;Wattarya • THE SİGN HOTEL BOLU
+S;C;40.702593;29.882662;0;1;22.0;0;Wattarya;Wattarya • THE SİGN HOTEL KOCAELİ
+S;C;39.435473;29.9961;1;0;120.0;0;Wattarya;Wattarya • SERA AVM KÜTAHYA
+S;C;40.997391;39.748157;1;0;44.0;0;Wattarya;Wattarya • TUNALAR VOLVO BAYİ
+S;C;41.08614;28.971622;1;0;120.0;0;Wattarya;Wattarya • DKY ON KAĞITHANE
+S;C;41.308715;36.231321;0;1;22.0;0;Wattarya;Wattarya • CASTROL TUNALAR DEPO
+S;C;39.886085;32.629991;0;1;11.0;0;Wattarya;Wattarya • BAĞLICA LASTİK PARK
+S;C;40.962728;39.837712;0;1;22.0;0;Wattarya;Wattarya • Serapark A-B BLOK
+S;C;40.962098;39.837419;0;1;22.0;0;Wattarya;Wattarya • Serapark C-D BLOK
+S;C;41.011743;39.615012;1;1;120.0;0;Wattarya;Wattarya • HİLTON OTEL TRABZON
+S;C;41.008169;39.62438;0;1;22.0;0;Wattarya;Wattarya • Yıldızlı Villa
+S;C;41.002637;39.62178;0;1;22.0;0;Wattarya;Wattarya • SÜMELA 2 EVLERİ D BLOK
+S;C;40.989995;39.690047;0;1;22.0;0;Wattarya;Wattarya • AYDINLIK PARK SİTESİ
+S;C;41.0002;29.24197;0;1;22.0;0;Wattarya;Wattarya • Dumankaya Mozaik Sitesi 1.Etap
+S;C;41.00562;39.621564;0;1;22.0;0;Wattarya;Wattarya • Sümela Final Evleri
+S;C;41.007069;39.599236;0;1;22.0;0;Wattarya;Wattarya • Armada Cadde Sitesi
+S;C;40.937428;29.29698;0;1;22.0;0;Wattarya;Wattarya • ESTTANBUL SİTESİ
+S;C;41.013002;39.60434;0;1;22.0;0;Wattarya;Wattarya • İlyas Ağa Evleri
+S;C;41.001375;29.240859;0;1;11.0;0;Wattarya;Wattarya • Dumankaya Mozaik Sitesi 2.Etap
+S;C;40.9902;39.679019;0;1;22.0;0;Wattarya;Wattarya • Asya Residance
+S;C;40.957106;39.850585;0;1;22.0;0;Wattarya;Wattarya • Tuğra Sitesi
+S;C;41.00663;39.603643;0;1;22.0;0;Wattarya;Wattarya • Seyran Park Sitesi
+S;C;40.984713;39.694228;0;1;22.0;0;Wattarya;Wattarya • Ak City 2 Sitesi
 S;C;41.232464;36.421183;1;1;120.0;0;Wattarya;Wattarya • TUNALAR KİA SAMSUN BAYİ
 S;C;41.056738;28.759452;0;1;11.0;0;Wattarya;Wattarya • Dumankaya Miks Sitesi Ticari Kapalı Otopark
 S;C;41.056738;28.759452;1;0;120.0;0;Wattarya;Wattarya • Dumankaya Miks Sitesi Ticari Açık Otopark
@@ -11387,30 +11411,6 @@ S;C;40.862819;29.334627;1;0;60.0;0;Wattarya;Wattarya • DUMANKAYA ADRES LOBİ T
 S;C;41.013048;39.608303;1;1;120.0;0;Wattarya;Wattarya • FİAT BAYİ TRABZON
 S;C;40.842924;29.29937;0;1;22.0;0;Wattarya;Wattarya • Tuzla Medikal Termal Otel
 S;C;39.060155;30.104112;1;0;60.0;0;Wattarya;Wattarya • ECRİN OTEL KÜTAHYA
-S;C;40.764088;29.939701;1;0;60.0;0;Wattarya;Wattarya • DOLPHİN CENTER
-S;C;40.804736;32.192764;0;1;22.0;0;Wattarya;Wattarya • THE SİGN HOTEL BOLU
-S;C;40.702593;29.882662;0;1;22.0;0;Wattarya;Wattarya • THE SİGN HOTEL KOCAELİ
-S;C;39.435473;29.9961;1;0;120.0;0;Wattarya;Wattarya • SERA AVM KÜTAHYA
-S;C;40.997391;39.748157;1;0;44.0;0;Wattarya;Wattarya • TUNALAR VOLVO BAYİ
-S;C;41.08614;28.971622;1;0;120.0;0;Wattarya;Wattarya • DKY ON KAĞITHANE
-S;C;41.308715;36.231321;0;1;22.0;0;Wattarya;Wattarya • CASTROL TUNALAR DEPO
-S;C;39.886085;32.629991;0;1;11.0;0;Wattarya;Wattarya • BAĞLICA LASTİK PARK
-S;C;40.962728;39.837712;0;1;22.0;0;Wattarya;Wattarya • Serapark A-B BLOK
-S;C;40.962098;39.837419;0;1;22.0;0;Wattarya;Wattarya • Serapark C-D BLOK
-S;C;41.011743;39.615012;1;1;120.0;0;Wattarya;Wattarya • HİLTON OTEL TRABZON
-S;C;41.008169;39.62438;0;1;22.0;0;Wattarya;Wattarya • Yıldızlı Villa
-S;C;41.002637;39.62178;0;1;22.0;0;Wattarya;Wattarya • SÜMELA 2 EVLERİ D BLOK
-S;C;40.989995;39.690047;0;1;22.0;0;Wattarya;Wattarya • AYDINLIK PARK SİTESİ
-S;C;41.0002;29.24197;0;1;22.0;0;Wattarya;Wattarya • Dumankaya Mozaik Sitesi 1.Etap
-S;C;41.00562;39.621564;0;1;22.0;0;Wattarya;Wattarya • Sümela Final Evleri
-S;C;41.007069;39.599236;0;1;22.0;0;Wattarya;Wattarya • Armada Cadde Sitesi
-S;C;40.937428;29.29698;0;1;22.0;0;Wattarya;Wattarya • ESTTANBUL SİTESİ
-S;C;41.013002;39.60434;0;1;22.0;0;Wattarya;Wattarya • İlyas Ağa Evleri
-S;C;41.001375;29.240859;0;1;11.0;0;Wattarya;Wattarya • Dumankaya Mozaik Sitesi 2.Etap
-S;C;40.9902;39.679019;0;1;22.0;0;Wattarya;Wattarya • Asya Residance
-S;C;40.957106;39.850585;0;1;22.0;0;Wattarya;Wattarya • Tuğra Sitesi
-S;C;41.00663;39.603643;0;1;22.0;0;Wattarya;Wattarya • Seyran Park Sitesi
-S;C;40.984713;39.694228;0;1;22.0;0;Wattarya;Wattarya • Ak City 2 Sitesi
 S;C;40.015469;32.806943;1;0;120.0;0;MULTI FORCE;MULTI FORCE • Multiforce Northland DC
 S;C;40.015198;32.806972;0;1;22.0;0;MULTI FORCE;MULTI FORCE • Multiforce Northland AA2
 S;C;38.6271;39.2565;1;0;120.0;0;MULTI FORCE;MULTI FORCE • ECOLIFE ENERJİ
