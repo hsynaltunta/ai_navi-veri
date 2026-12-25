@@ -694,10 +694,10 @@ S;C;39.819324;32.715351;1;1;120.0;0;MAGIC LINE;MAGIC LINE • TÜRMOB
 S;C;41.270736;28.017253;1;0;120.0;0;MAGIC LINE;MAGIC LINE • HAS CENTER GAYRİMENKUL
 S;C;41.063694;28.841751;1;1;60.0;0;MAGIC LINE;MAGIC LINE • BATIŞEHİR A BLOK
 S;C;41.062572;28.842559;1;0;60.0;0;MAGIC LINE;MAGIC LINE • BATIŞEHİR K BLOK
-S;C;37.46813;36.892782;1;0;60.0;0;MAGIC LINE;MAGIC LINE • MARFEDO DONDURMA
 S;C;41.088956;28.798394;1;0;120.0;0;MAGIC LINE;MAGIC LINE • FATİH SANAYİ SİTESİ
 S;C;38.006697;37.984649;1;1;120.0;0;MAGIC LINE;MAGIC LINE • ALİ DAYI TURİZM
 S;C;41.088509;28.793436;1;0;120.0;0;MAGIC LINE;MAGIC LINE • BİKSAN SANAYİ SİTESİ
+S;C;37.46813;36.892782;1;0;120.0;0;MAGIC LINE;MAGIC LINE • MARFEDO DONDURMA
 S;C;36.924391;30.633267;0;1;11.0;0;ŞARJPLUS;ŞARJPLUS • TR-07-004 Günallar
 S;C;40.166728;29.206573;0;1;9.0;0;ŞARJPLUS;ŞARJPLUS • TR-16-001 ARAL Su Ürünleri
 S;C;40.174466;28.883553;0;1;11.0;0;ŞARJPLUS;ŞARJPLUS • TR-16-002 Lineer Kalıp Makine
@@ -990,12 +990,10 @@ S;C;40.007428;32.618345;0;1;20.0;0;önizşarj;önizşarj • ÖNİZŞARJ ANEMON 
 S;C;39.985947;32.649159;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ GÖLDEKENT SİTESİ F BLOK
 S;C;39.851061;32.710064;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ KOZ BEYTEPE A BLOK
 S;C;39.984566;32.698242;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ PARK MİRA EVLERİ B BLOK
-S;C;39.862037;32.643079;1;0;120.0;0;önizşarj;önizşarj • ÖNİZŞARJ BESA NOVA PLAZA
 S;C;39.916639;32.653316;1;0;200.0;0;önizşarj;önizşarj • ÖNİZŞARJ ÖNİZ KALE
 S;C;39.859824;32.713422;1;1;120.0;0;önizşarj;önizşarj • ÖNİZŞARJ VERA PARK A BLOK
 S;C;39.986035;32.649356;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ GÖLDEKENT SİTESİ C BLOK
 S;C;40.007857;32.61402;0;1;19.0;0;önizşarj;önizşarj • ÖNİZŞARJ ARMONİ LİFE SİTESİ A BLOK
-S;C;39.951248;32.580863;1;1;120.0;0;önizşarj;önizşarj • ÖNZİŞARJ DORA PARK KONUTLARI
 S;C;39.900126;32.636774;0;1;16.0;0;önizşarj;önizşarj • ÖNZİŞARJ AKSIN DORA KONUTLARI 1
 S;C;37.93839;40.142753;1;1;120.0;0;önizşarj;önizşarj • ÖNİZŞARJ CLUB MARDUK SPA&FİTNESS
 S;C;39.903972;32.635284;0;1;20.56;0;önizşarj;önizşarj • ÖNİZŞARJ FLORA PARK BAĞLICA
@@ -3713,66 +3711,6 @@ S;C;40.47522;33.273722;1;0;60.0;0;Otojet;Otojet - M Oil Dilara Akaryakıt
 S;C;40.5276;29.3418;1;0;180.0;0;Otojet;Otojet - TotalEnergies Orhangazi İzmir Yönü
 S;C;39.95515;32.69367;1;1;150.0;0;Otojet;Otojet - Kars Petrol
 S;C;37.790601;29.089465;1;1;180.0;0;Otojet;Otojet - Horizon Garden AVM
-S;C;40.745788;30.329309;0;1;22.0;0;Otopriz;Otopriz • Q8 Akademi Sitesi, Serdivan - AC 1, AC 2, AC 3
-S;C;41.05448;37.478396;1;0;180.0;0;Otopriz;Otopriz • Hünkar Restaurant, Fatsa - DC
-S;C;37.908193;41.153176;0;1;22.0;0;Otopriz;Otopriz • F1 Sitesi, Batman Merkez - AC 1, AC 2
-S;C;40.0546;32.6282;1;0;120.0;0;Otopriz;Otopriz • Anadolu Akaryakıt Petrol Ofisi, Kahramankazan - DC
-S;C;40.225862;33.456891;1;0;97.0;0;Otopriz;Otopriz • Mer Akaryakıt, Kalecik - DC
-S;C;39.96181;32.801689;0;1;22.0;0;Otopriz;Otopriz • Tarım ve Orman Bakanlığı, Yenimahalle - AC 1, AC 2
-S;C;36.832726;35.337656;1;0;180.0;0;Otopriz;Otopriz • Hamay Tarım, Karataş - DC
-S;C;41.64143;33.30206;1;0;180.0;0;Otopriz;Otopriz • Azdavay Belediyesi, Kastamonu - DC
-S;C;39.98099;32.659552;1;0;180.0;0;Otopriz;Otopriz • AP İst Port, Yenimahalle - DC 1, DC 2
-S;C;37.9188;40.1685;0;1;11.0;0;Otopriz;Otopriz • Nurka Enç Yapı Sitesi, Bağlar - AC 1, AC 2, AC 3, AC 4
-S;C;36.287393;32.2944;1;0;60.0;0;Otopriz;Otopriz • Gazipark Airport AVM, Gazipaşa - DC
-S;C;37.03749;35.273838;1;0;180.0;0;Otopriz;Otopriz • Erkan Koleji, Çukurova - DC
-S;C;41.044108;29.177357;1;0;180.0;0;Otopriz;Otopriz • Közkanat, Çekmeköy - DC
-S;C;37.744861;38.224935;1;0;80.0;0;Otopriz;Otopriz • Aryon Altınşehir AVM, Adıyaman Merkez - DC
-S;C;37.0451;35.3937;1;0;120.0;0;Otopriz;Otopriz • Hasan Usta, Sarıçam - DC
-S;C;40.913513;38.444317;1;0;160.0;0;Otopriz;Otopriz • Giresun Ada Hastanesi, Merkez - DC
-S;C;39.372252;36.439786;1;0;180.0;0;Otopriz;Otopriz • Özberat Petrol, Şarkışla - DC
-S;C;40.824214;31.193018;0;1;22.0;0;Otopriz;Otopriz • Kültür Merkezi, Düzce Merkez - AC 1, AC 2
-S;C;40.840767;31.14352;0;1;22.0;0;Otopriz;Otopriz • Kentpark, Düzce Merkez - AC 1, AC 2
-S;C;40.841045;31.161062;0;1;22.0;0;Otopriz;Otopriz • Katlı Otopark, Düzce Merkez - AC
-S;C;40.868171;31.227671;0;1;22.0;0;Otopriz;Otopriz • 26.Sokak Bahçelievler, Düzce Merkez - AC
-S;C;40.836862;31.159243;0;1;22.0;0;Otopriz;Otopriz • Asar Kemer Park, Düzce Merkez - AC
-S;C;36.9992;35.2332;0;1;22.0;0;Otopriz;Otopriz • Tekbaş City, Seyhan - AC 1, AC 2, AC 3
-S;C;40.841044;31.158067;0;1;22.0;0;Otopriz;Otopriz • Millet Bahçesi, Düzce Merkez - AC 1, AC 2, AC 3
-S;C;40.827556;31.167131;0;1;22.0;0;Otopriz;Otopriz • Otobüs Terminali, Düzce Merkez - AC 1, AC 2
-S;C;40.838214;31.153952;0;1;22.0;0;Otopriz;Otopriz • Valilik Otoparkı, Düzce Merkez - AC 1, AC 2, AC 3
-S;C;40.869676;31.232654;0;1;22.0;0;Otopriz;Otopriz • Erguvan Sosyal Tesisleri, Düzce Merkez - AC 1, AC 2
-S;C;38.47644;27.07004;1;0;180.0;0;Otopriz;Otopriz • Mavişehir, Karşıyaka - DC 1, DC 2
-S;C;40.9895;39.8016;1;0;180.0;0;Otopriz;Otopriz • Yazıcılar Mobilya, Ortahisar - DC
-S;C;39.972679;32.65906;1;0;180.0;0;Otopriz;Otopriz • Bosphorus Sitesi, Etimesgut - DC
-S;C;38.490378;27.706672;1;0;180.0;0;Otopriz;Otopriz • Kayıklar Petrol, Turgutlu - DC
-S;C;37.944;40.157;1;0;180.0;0;Otopriz;Otopriz • Pia Royal Sitesi, Kayapınar - DC
-S;C;38.677106;27.015738;1;0;180.0;0;Otopriz;Otopriz • Kasaba AVM, Menemen - DC
-S;C;37.31822;30.813932;1;0;120.0;0;Otopriz;Otopriz • Gölpark Restaurant, Bucak - DC
-S;C;38.503117;27.877856;1;0;120.0;0;Otopriz;Otopriz • Kayıklar Petrol, Ahmetli - DC
-S;C;36.9914;35.3276;1;0;120.0;0;Otopriz;Otopriz • Şirin Park Otel, Seyhan - DC
-S;C;36.262707;36.182076;1;1;180.0;0;Otopriz;Otopriz • Sibela Süpermarket, Antakya - DC, AC
-S;C;36.99435;35.283908;1;0;60.0;0;Otopriz;Otopriz • Serine Petrol, Seyhan - DC
-S;C;39.7057;32.815;1;0;160.0;0;Otopriz;Otopriz • Doğan Buyruk Ankara Gölbaşı DC
-S;C;41.465563;34.787681;1;0;40.0;0;Otopriz;Otopriz • The Liora Hotel, Boyabat - DC
-S;C;39.945443;32.736383;1;0;180.0;0;Otopriz;Otopriz • Velux Ankara AVM, Yenimahalle DC 1, DC 2, DC 3
-S;C;39.833672;32.5838;1;0;120.0;0;Otopriz;Otopriz • Şahinöz Petrol, Etimesgut - DC
-S;C;40.281051;28.936338;1;0;180.0;0;Otopriz;Otopriz • Örnek Et Steak House, Osmangazi - DC 1, DC 2
-S;C;37.0341;35.2556;1;0;120.0;0;Otopriz;Otopriz • Şenbayrak Plaza, Çukurova - DC
-S;C;41.184044;27.772774;1;0;180.0;0;Otopriz;Otopriz • Corner Plaza Residence, Ergene - DC
-S;C;37.0568;35.2282;0;1;22.0;0;Otopriz;Otopriz • New Point Panorama Sitesi, Çukurova - AC 1, AC 2, AC 3
-S;C;37.8875;32.4664;1;0;118.0;0;Otopriz;Otopriz • Yalın Evler Sitesi, Selçuklu - DC
-S;C;37.8788;32.451;1;0;120.0;0;Otopriz;Otopriz • Akparkur Deluxe Sitesi, Meram - DC
-S;C;37.8818;32.4629;1;0;60.0;0;Otopriz;Otopriz • Vera Kule Sitesi, Selçuklu - DC
-S;C;38.237198;27.283584;1;0;180.0;0;Otopriz;Otopriz • Yıldırım Petrol, Torbalı - DC 1, DC 2
-S;C;39.8083;32.567;0;1;22.0;0;Otopriz;Otopriz • Doruk Life Sitesi, Etimesgut - AC 1, AC 2, AC 3, AC 4
-S;C;40.007339;32.810479;1;0;60.0;0;Otopriz;Otopriz • Yıldızkent My Etlik, Keçiören - DC
-S;C;40.0076;32.8097;0;1;22.0;0;Otopriz;Otopriz • Yıldızkent My Etlik, Keçiören - AC 1, AC 2, AC 3, AC 4
-S;C;36.194314;33.650198;1;0;160.0;0;Otopriz;Otopriz • Elite World Resort, Silifke - DC
-S;C;37.8603;32.4905;1;0;160.0;0;Otopriz;Otopriz • Aksinne Evleri Sitesi, Meram - DC
-S;C;41.212027;26.679915;0;1;22.0;0;Otopriz;Otopriz • Aras Petrol Dinlenme Tesisi, Uzunköprü - AC 1, AC 2
-S;C;41.634185;28.088321;0;1;22.0;0;Otopriz;Otopriz • Kıyıköy Resort Hotel, Vize - AC 1, AC 2
-S;C;37.953008;29.101428;1;1;120.0;0;Otopriz;Otopriz • Richmond Pamukkale Thermal Otel, Pamukkale - DC, AC
-S;C;41.020991;28.641575;1;0;120.0;0;Otopriz;Otopriz • Twin Park Konutları, Esenyurt - DC
-S;C;41.077307;28.636864;1;0;180.0;0;Otopriz;Otopriz • Akçaburgaz, Esenyurt - DC
 S;C;37.783311;30.763708;0;1;22.0;0;Otopriz;Otopriz • Barida Hotels Davraz, Isparta Merkez - AC 1, AC 2
 S;C;39.93456;32.58566;1;1;160.0;0;Otopriz;Otopriz • Gallardo Lagom, Sincan - DC, AC 1, AC 2
 S;C;41.664107;26.572346;1;0;120.0;0;Otopriz;Otopriz • Edirne Barosu, Merkez - DC
@@ -4140,6 +4078,66 @@ S;C;36.7952;28.2466;1;1;120.0;0;Otopriz;Otopriz • Sinpaş Thermal Resort, Kız
 S;C;37.798296;30.537919;1;0;180.0;0;Otopriz;Otopriz • İyaş Bulvar AVM, Isparta Merkez - DC 1, DC 2
 S;C;36.987567;38.42557;1;0;120.0;0;Otopriz;Otopriz • Belediye Sosyal Tesisleri, Suruç - DC
 S;C;39.81939;32.565577;0;1;22.0;0;Otopriz;Otopriz • Çankaya Üniversitesi, Etimesgut - AC 12, AC 13, AC 14, AC 15
+S;C;40.745788;30.329309;0;1;22.0;0;Otopriz;Otopriz • Q8 Akademi Sitesi, Serdivan - AC 1, AC 2, AC 3
+S;C;41.05448;37.478396;1;0;180.0;0;Otopriz;Otopriz • Hünkar Restaurant, Fatsa - DC
+S;C;37.908193;41.153176;0;1;22.0;0;Otopriz;Otopriz • F1 Sitesi, Batman Merkez - AC 1, AC 2
+S;C;40.0546;32.6282;1;0;120.0;0;Otopriz;Otopriz • Anadolu Akaryakıt Petrol Ofisi, Kahramankazan - DC
+S;C;40.225862;33.456891;1;0;97.0;0;Otopriz;Otopriz • Mer Akaryakıt, Kalecik - DC
+S;C;39.96181;32.801689;0;1;22.0;0;Otopriz;Otopriz • Tarım ve Orman Bakanlığı, Yenimahalle - AC 1, AC 2
+S;C;36.832726;35.337656;1;0;180.0;0;Otopriz;Otopriz • Hamay Tarım, Karataş - DC
+S;C;41.64143;33.30206;1;0;180.0;0;Otopriz;Otopriz • Azdavay Belediyesi, Kastamonu - DC
+S;C;39.98099;32.659552;1;0;180.0;0;Otopriz;Otopriz • AP İst Port, Yenimahalle - DC 1, DC 2
+S;C;37.9188;40.1685;0;1;11.0;0;Otopriz;Otopriz • Nurka Enç Yapı Sitesi, Bağlar - AC 1, AC 2, AC 3, AC 4
+S;C;36.287393;32.2944;1;0;60.0;0;Otopriz;Otopriz • Gazipark Airport AVM, Gazipaşa - DC
+S;C;37.03749;35.273838;1;0;180.0;0;Otopriz;Otopriz • Erkan Koleji, Çukurova - DC
+S;C;41.044108;29.177357;1;0;180.0;0;Otopriz;Otopriz • Közkanat, Çekmeköy - DC
+S;C;37.744861;38.224935;1;0;80.0;0;Otopriz;Otopriz • Aryon Altınşehir AVM, Adıyaman Merkez - DC
+S;C;37.0451;35.3937;1;0;120.0;0;Otopriz;Otopriz • Hasan Usta, Sarıçam - DC
+S;C;40.913513;38.444317;1;0;160.0;0;Otopriz;Otopriz • Giresun Ada Hastanesi, Merkez - DC
+S;C;39.372252;36.439786;1;0;180.0;0;Otopriz;Otopriz • Özberat Petrol, Şarkışla - DC
+S;C;40.824214;31.193018;0;1;22.0;0;Otopriz;Otopriz • Kültür Merkezi, Düzce Merkez - AC 1, AC 2
+S;C;40.840767;31.14352;0;1;22.0;0;Otopriz;Otopriz • Kentpark, Düzce Merkez - AC 1, AC 2
+S;C;40.841045;31.161062;0;1;22.0;0;Otopriz;Otopriz • Katlı Otopark, Düzce Merkez - AC
+S;C;40.868171;31.227671;0;1;22.0;0;Otopriz;Otopriz • 26.Sokak Bahçelievler, Düzce Merkez - AC
+S;C;40.836862;31.159243;0;1;22.0;0;Otopriz;Otopriz • Asar Kemer Park, Düzce Merkez - AC
+S;C;36.9992;35.2332;0;1;22.0;0;Otopriz;Otopriz • Tekbaş City, Seyhan - AC 1, AC 2, AC 3
+S;C;40.841044;31.158067;0;1;22.0;0;Otopriz;Otopriz • Millet Bahçesi, Düzce Merkez - AC 1, AC 2, AC 3
+S;C;40.827556;31.167131;0;1;22.0;0;Otopriz;Otopriz • Otobüs Terminali, Düzce Merkez - AC 1, AC 2
+S;C;40.838214;31.153952;0;1;22.0;0;Otopriz;Otopriz • Valilik Otoparkı, Düzce Merkez - AC 1, AC 2, AC 3
+S;C;40.869676;31.232654;0;1;22.0;0;Otopriz;Otopriz • Erguvan Sosyal Tesisleri, Düzce Merkez - AC 1, AC 2
+S;C;38.47644;27.07004;1;0;180.0;0;Otopriz;Otopriz • Mavişehir, Karşıyaka - DC 1, DC 2
+S;C;40.9895;39.8016;1;0;180.0;0;Otopriz;Otopriz • Yazıcılar Mobilya, Ortahisar - DC
+S;C;39.972679;32.65906;1;0;180.0;0;Otopriz;Otopriz • Bosphorus Sitesi, Etimesgut - DC
+S;C;38.490378;27.706672;1;0;180.0;0;Otopriz;Otopriz • Kayıklar Petrol, Turgutlu - DC
+S;C;37.944;40.157;1;0;180.0;0;Otopriz;Otopriz • Pia Royal Sitesi, Kayapınar - DC
+S;C;38.677106;27.015738;1;0;180.0;0;Otopriz;Otopriz • Kasaba AVM, Menemen - DC
+S;C;37.31822;30.813932;1;0;120.0;0;Otopriz;Otopriz • Gölpark Restaurant, Bucak - DC
+S;C;38.503117;27.877856;1;0;120.0;0;Otopriz;Otopriz • Kayıklar Petrol, Ahmetli - DC
+S;C;36.9914;35.3276;1;0;120.0;0;Otopriz;Otopriz • Şirin Park Otel, Seyhan - DC
+S;C;36.262707;36.182076;1;1;180.0;0;Otopriz;Otopriz • Sibela Süpermarket, Antakya - DC, AC
+S;C;36.99435;35.283908;1;0;60.0;0;Otopriz;Otopriz • Serine Petrol, Seyhan - DC
+S;C;39.7057;32.815;1;0;160.0;0;Otopriz;Otopriz • Doğan Buyruk Ankara Gölbaşı DC
+S;C;41.465563;34.787681;1;0;40.0;0;Otopriz;Otopriz • The Liora Hotel, Boyabat - DC
+S;C;39.945443;32.736383;1;0;180.0;0;Otopriz;Otopriz • Velux Ankara AVM, Yenimahalle DC 1, DC 2, DC 3
+S;C;39.833672;32.5838;1;0;120.0;0;Otopriz;Otopriz • Şahinöz Petrol, Etimesgut - DC
+S;C;40.281051;28.936338;1;0;180.0;0;Otopriz;Otopriz • Örnek Et Steak House, Osmangazi - DC 1, DC 2
+S;C;37.0341;35.2556;1;0;120.0;0;Otopriz;Otopriz • Şenbayrak Plaza, Çukurova - DC
+S;C;41.184044;27.772774;1;0;180.0;0;Otopriz;Otopriz • Corner Plaza Residence, Ergene - DC
+S;C;37.0568;35.2282;0;1;22.0;0;Otopriz;Otopriz • New Point Panorama Sitesi, Çukurova - AC 1, AC 2, AC 3
+S;C;37.8875;32.4664;1;0;118.0;0;Otopriz;Otopriz • Yalın Evler Sitesi, Selçuklu - DC
+S;C;37.8788;32.451;1;0;120.0;0;Otopriz;Otopriz • Akparkur Deluxe Sitesi, Meram - DC
+S;C;37.8818;32.4629;1;0;60.0;0;Otopriz;Otopriz • Vera Kule Sitesi, Selçuklu - DC
+S;C;38.237198;27.283584;1;0;180.0;0;Otopriz;Otopriz • Yıldırım Petrol, Torbalı - DC 1, DC 2
+S;C;39.8083;32.567;0;1;22.0;0;Otopriz;Otopriz • Doruk Life Sitesi, Etimesgut - AC 1, AC 2, AC 3, AC 4
+S;C;40.007339;32.810479;1;0;60.0;0;Otopriz;Otopriz • Yıldızkent My Etlik, Keçiören - DC
+S;C;40.0076;32.8097;0;1;22.0;0;Otopriz;Otopriz • Yıldızkent My Etlik, Keçiören - AC 1, AC 2, AC 3, AC 4
+S;C;36.194314;33.650198;1;0;160.0;0;Otopriz;Otopriz • Elite World Resort, Silifke - DC
+S;C;37.8603;32.4905;1;0;160.0;0;Otopriz;Otopriz • Aksinne Evleri Sitesi, Meram - DC
+S;C;41.212027;26.679915;0;1;22.0;0;Otopriz;Otopriz • Aras Petrol Dinlenme Tesisi, Uzunköprü - AC 1, AC 2
+S;C;41.634185;28.088321;0;1;22.0;0;Otopriz;Otopriz • Kıyıköy Resort Hotel, Vize - AC 1, AC 2
+S;C;37.953008;29.101428;1;1;120.0;0;Otopriz;Otopriz • Richmond Pamukkale Thermal Otel, Pamukkale - DC, AC
+S;C;41.020991;28.641575;1;0;120.0;0;Otopriz;Otopriz • Twin Park Konutları, Esenyurt - DC
+S;C;41.077307;28.636864;1;0;180.0;0;Otopriz;Otopriz • Akçaburgaz, Esenyurt - DC
 S;C;41.076061;28.706354;0;1;15.0;0;TOGER;TOGER - YENİ HAYAT SİTESİ
 S;C;41.130976;28.774328;0;1;15.0;0;TOGER;TOGER - ASMALI BAHÇE 2 KISIM
 S;C;41.11142;28.809814;0;1;22.0;0;TOGER;TOGER - BAŞAKPAZARI
@@ -4501,8 +4499,6 @@ S;C;36.675442;34.326669;1;0;240.0;0;beefull;beefull • MERSİN OTOYOLU 10. KM K
 S;C;36.526014;34.198345;1;0;240.0;0;beefull;beefull • MERSİN OTOYOLU 30. KM GÜNEY OHT DC-1, DC-2, DC-3
 S;C;36.527164;34.196387;1;0;240.0;0;beefull;beefull • MERSİN OTOYOLU 30. KM KUZEY OHT DC-1, DC-2, DC-3
 S;C;41.089644;28.925178;1;0;80.0;0;beefull;beefull • LIFES HILL DC-1
-S;C;41.111184;28.977048;1;0;180.0;0;beefull;beefull • MASLAK KORU J ve L BLOK DC 1-5
-S;C;41.110905;28.989374;0;1;22.0;0;beefull;beefull • MARİOT İNVEST VADİ AC-1
 S;C;41.078844;29.022656;0;1;22.0;0;AARCONA;AARCONA • Arcona / Etiler Natüler Park Kafe
 S;C;38.7033;35.4806;0;1;22.0;0;AARCONA;AARCONA • Arcona / Hisar Pastanesi
 S;C;38.631216;34.808141;0;1;15.0;0;AARCONA;AARCONA • Arcona / Milstone Otel
@@ -5082,7 +5078,6 @@ S;C;39.936408;41.284193;1;0;180.0;0;Trugo;Trugo • Togg Store Erzurum
 S;C;39.91742;41.2357;1;0;180.0;0;Trugo;Trugo • ETÜ Edebiyat Fakültesi
 S;C;40.9988;39.7658;1;0;180.0;0;Trugo;Trugo • KTÜ Koru Otel
 S;C;41.0014;39.7769;1;0;180.0;0;Trugo;Trugo • KTÜ Sahil Tesisleri
-S;C;41.0256;40.5161;1;0;180.0;0;Trugo;Trugo • Rize Belediyesi Kapalı Otoparkı
 S;C;40.9927;39.7693;1;0;180.0;0;Trugo;Trugo • KTÜ Farabi Hastanesi
 S;C;41.109048;28.788666;1;0;180.0;0;Trugo;Trugo • Olimpa AVM-1
 S;C;41.109048;28.788666;0;1;22.0;0;Trugo;Trugo • Olimpa AVM-1 AC
@@ -5491,7 +5486,6 @@ S;C;39.7544;39.4523;1;0;120.0;0;Trugo;Trugo • Grand Emir Otel
 S;C;39.872293;38.107013;1;0;180.0;0;Trugo;Trugo • İmranlı Dinlenme Tesisi
 S;C;37.008855;35.339136;1;1;160.0;0;Trugo;Trugo • Adana İl Sağlık Müdürlüğü
 S;C;36.984013;35.336981;1;1;160.0;0;Trugo;Trugo • Karşıyaka Devlet Hastanesi
-S;C;40.4414;39.4997;1;0;240.0;0;Trugo;Trugo • Gümüşhane Devlet Hastanesi
 S;C;36.317349;33.885124;1;0;240.0;0;Trugo;Trugo • Marina Prestige Otel
 S;C;37.9682;40.155;1;0;180.0;0;Trugo;Trugo • Winstown AVM-2
 S;C;37.1489;38.7836;1;0;180.0;0;Trugo;Trugo • El-Ruha Hotel
@@ -5991,7 +5985,6 @@ S;C;39.908766;32.750599;0;1;22.0;0;Trugo;Trugo • ODTÜ Teknokent Bilim Açık 
 S;C;39.856177;33.482242;1;0;180.0;0;Trugo;Trugo • Kırıkkale Podium AVM
 S;C;38.0567;30.1448;1;0;120.0;0;Trugo;Trugo • İyaş Dinar AVM
 S;C;36.6397;34.3599;1;0;120.0;0;Trugo;Trugo • Mersin Erdemli BİM
-S;C;41.0007;35.8093;1;0;180.0;0;Trugo;Trugo • Köfteci Hasan Usta
 S;C;38.7736;30.5086;1;1;120.0;0;Trugo;Trugo • Park Hayat Hastanesi Afyonkarahisar
 S;C;40.9082;38.3491;1;0;120.0;0;Trugo;Trugo • Prof. Dr. A. İlhan Özdemir Devlet Hastanesi
 S;C;38.7548;30.5561;1;0;120.0;0;Trugo;Trugo • Park Afyon AVM
@@ -6240,7 +6233,17 @@ S;C;41.0555;29.2377;1;1;120.0;0;Trugo;Trugo • Migros Alemdağ-Dekon Silva Site
 S;C;40.05009;32.89375;1;1;180.0;0;Trugo;Trugo • Pursaklar Devlet Hastanesi
 S;C;40.0181;37.8712;1;0;60.0;0;Trugo;Trugo • Koop Market Oğlaklı Toki
 S;C;37.044659;35.255503;1;0;180.0;0;Trugo;Trugo • Pelit Akaryakıt İstasyonu
+S;C;40.920932;29.221993;0;1;11.0;0;Trugo;Trugo • Panorama Towers
 S;C;39.908389;41.288882;1;0;180.0;0;Trugo;Trugo • Shell Karskapı
+S;C;39.950614;32.581658;1;1;120.0;0;Trugo;Trugo • Dora Park Evleri
+S;C;39.854974;32.651488;1;0;120.0;0;Trugo;Trugo • Besa Nova Plaza
+S;C;36.35077;36.214291;1;0;160.0;0;Trugo;Trugo • Emmoğlu Baklava Hatay
+S;C;36.672996;29.132365;1;0;300.0;0;Trugo;Trugo • Togg Deneyim Merkezi Fethiye
+S;C;40.803126;29.440018;1;0;180.0;0;Trugo;Trugo • Shell Gebze
+S;C;40.4414;39.4997;1;1;240.0;0;Trugo;Trugo • Gümüşhane Devlet Hastanesi
+S;C;41.0256;40.5161;1;1;180.0;0;Trugo;Trugo • Rize Belediyesi Kapalı Otoparkı
+S;C;41.0007;35.8093;1;0;240.0;0;Trugo;Trugo • Köfteci Hasan Usta
+S;C;40.832976;29.413175;1;1;180.0;0;Trugo;Trugo • Akse Kitapevi
 S;C;37.04048;27.41107;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • BODRUM OASIS AVM
 S;C;38.6695;39.187035;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • RAMADA BY WYNDHAM ELAZIĞ
 S;C;40.90846;38.37049;0;1;22.0;0;AKSA ŞARJ;AKSA ŞARJ • GİRESUN SABAH CENTER AVM
@@ -6686,7 +6689,6 @@ S;C;41.454194;31.780139;1;0;120.0;0;eşarj;eşarj • Zonbel, Zonguldak
 S;C;37.056381;36.176317;1;0;180.0;0;eşarj;eşarj • Binboğa Fıstık, Osmaniye
 S;C;39.911362;32.811718;1;0;120.0;0;eşarj;eşarj • Next Level AVM, Ankara
 S;C;38.797584;30.452097;1;1;180.0;0;eşarj;eşarj • Önka Park AVM, Afyonkarahisar
-S;C;39.876958;32.705344;1;0;120.0;0;eşarj;eşarj • Base Life Club, Ankara (2)
 S;C;39.874306;32.763417;1;1;180.0;0;eşarj;eşarj • Bilkent Otel ve Konferans Merkezi, Çankaya
 S;C;39.883833;32.763;1;1;180.0;0;eşarj;eşarj • Sports International Bilkent, Ankara
 S;C;40.869658;29.269956;1;1;180.0;0;eşarj;eşarj • Şahsuvaroğlu, Pendik
@@ -6770,7 +6772,6 @@ S;C;37.008389;27.26325;1;0;30.0;0;eşarj;eşarj • Carrefoursa, Turgutreis 2, M
 S;C;41.012556;29.197;1;0;60.0;0;eşarj;eşarj • Carrefoursa, Çekmeköy Şile Yolu, İstanbul
 S;C;39.949004;32.713458;0;1;22.0;0;eşarj;eşarj • DB Garage, Ankara
 S;C;41.472278;33.775889;1;0;180.0;0;eşarj;eşarj • Taşcıoğlu Akaryakıt, Kastamonu
-S;C;39.877495;32.705788;1;1;120.0;0;eşarj;eşarj • Base Life Club, Ankara
 S;C;39.945638;32.742542;1;1;120.0;0;eşarj;eşarj • Mengerler, Ankara (2)
 S;C;40.964278;28.800667;1;1;120.0;0;eşarj;eşarj • Aqua Florya AVM, Florya 2
 S;C;36.991792;35.328658;1;0;120.0;0;eşarj;eşarj • Otel Seyhan, Adana
@@ -7135,6 +7136,8 @@ S;C;39.34976;27.62909;1;0;360.0;0;eşarj;eşarj • Oksijen 266 İstanbul Yönü
 S;C;39.34737;27.62698;1;0;360.0;0;eşarj;eşarj • Oksijen 266 İzmir Yönü, Savaştepe
 S;C;41.109585;28.989071;1;0;150.0;0;eşarj;eşarj • General Oto, Ayazağa
 S;C;39.869972;32.744222;1;1;180.0;0;eşarj;eşarj • Bilkent Cyberpark, Ankara
+S;C;39.876958;32.705344;1;1;120.0;0;eşarj;eşarj • Base Life Club, Ankara (2)
+S;C;39.877495;32.705788;1;0;120.0;0;eşarj;eşarj • Base Life Club, Ankara
 S;C;41.099671;28.509367;1;1;80.0;0;GezCar;GezCar • VİZYON KARAVAN DİZAYN ANONİM ŞİRKETİ
 S;C;40.700011;30.222197;0;1;11.0;0;GezCar;GezCar • DİDİ OTEL
 S;C;41.150155;28.453864;0;1;5.0;0;GezCar;GezCar • ÇATALCA EKONOMİK HALK PAZARI
@@ -7200,7 +7203,6 @@ S;C;37.9472;40.1743;0;1;22.0;0;ASPLUS;ASPLUS ATAŞLAR SERHAT SİTESİ
 S;C;37.9536;40.1577;0;1;22.0;0;ASPLUS;ASPLUS NUR-ÇAY SİTESİ
 S;C;37.9267;40.1543;0;1;22.0;0;ASPLUS;ASPLUS KARAYIL MEZOPOTAMYA 2 SİTESİ
 S;C;37.9384;40.1568;0;1;22.0;0;ASPLUS;ASPLUS 75 ADRESS PLAZA
-S;C;37.9326;40.1275;0;1;22.0;0;ASPLUS;ASPLUS YILSA ELİT SİTESİ
 S;C;37.9186;40.1408;0;1;22.0;0;ASPLUS;ASPLUS STAR OFFİCE
 S;C;37.941;40.1493;0;1;22.0;0;ASPLUS;ASPLUS OĞUR LAVİSTA SİTESİ
 S;C;37.9377;40.1507;0;1;22.0;0;ASPLUS;ASPLUS NEVRES SİTESİ
@@ -7512,7 +7514,6 @@ S;C;39.85604;32.84548;1;1;30.0;0;EPSIS;EPSIS • EGE VADİSİ
 S;C;37.250656;33.214212;0;1;22.0;0;EPSIS;EPSIS • SETA ELEKTRİK
 S;C;39.964065;32.735301;1;0;80.0;0;EPSIS;EPSIS • GİMATHAN PLAZA DC
 S;C;40.002064;32.82331;1;0;80.0;0;EPSIS;EPSIS • GAMADOR MEYDAN DC
-S;C;39.964696;32.625146;1;1;30.0;0;EPSIS;EPSIS • MEVAŞEHİR SİTESİ
 S;C;39.861427;32.637639;1;1;30.0;0;EPSIS;EPSIS • ANKA CADDE
 S;C;39.860451;32.812131;1;1;30.0;0;EPSIS;EPSIS • HİLL TOWERS
 S;C;38.720539;35.501154;1;1;80.0;0;EPSIS;EPSIS • ELMACIOĞLU RESTAURANT
@@ -7537,6 +7538,7 @@ S;C;39.945745;32.607785;1;0;80.0;0;EPSIS;EPSIS • HUKUKÇULAR PLAZA
 S;C;39.792843;32.395708;1;0;160.0;0;EPSIS;EPSIS • ANADOLU OSB DC - 2
 S;C;39.9671;32.6356;1;0;180.0;0;EPSIS;EPSIS • ATAYILDIZ PLAZA - 1
 S;C;38.761611;35.381511;1;0;80.0;0;EPSIS;EPSIS • KESOB EA
+S;C;39.964696;32.625146;1;1;30.0;0;EPSIS;EPSIS • MEVAŞEHİR SİTESİ
 S;C;39.824217;32.717641;0;1;11.0;0;ekoşarj en ekonomik, en ekolojik şekil;ekoşarj en ekonomik, en ekolojik şekil • EKOŞARJ - Castle Group Auto
 S;C;38.4907;28.1449;1;0;50.0;0;ekoşarj en ekonomik, en ekolojik şekil;ekoşarj en ekonomik, en ekolojik şekil • EKOŞARJ - Hamzaoğlu Petrol
 S;C;38.7369;41.5345;0;1;11.0;0;ekoşarj en ekonomik, en ekolojik şekil;ekoşarj en ekonomik, en ekolojik şekil • EKOŞARJ - Ada Önceller 1
@@ -8263,6 +8265,7 @@ S;C;41.0367;28.7833;0;1;11.0;0;MKS-ŞARJ;MKS-ŞARJ • ADRES ATAKENT EVLERİ
 S;C;41.037404;28.783959;1;0;120.0;0;MKS-ŞARJ;MKS-ŞARJ • ADRES ATAKENT EVLERİ  SİTESİ DC
 S;C;40.976111;28.814167;1;1;240.0;0;MKS-ŞARJ;MKS-ŞARJ • ATATÜRK HAVALİMANI MİLLET BAHÇESİ
 S;C;38.670571;34.741175;1;0;240.0;0;MKS-ŞARJ;MKS-ŞARJ • DEDEMAN OTEL NEVŞEHİR
+S;C;38.623951;34.793961;0;1;22.0;0;MKS-ŞARJ;MKS-ŞARJ • CAPPODOCİA NOBLE OTEL
 S;C;38.781348;30.486692;0;1;22.0;0;biogreen;BioGreen: Söztürk Hotel - 22 kW AC
 S;C;41.652796;26.600113;0;1;22.0;0;biogreen;BioGreen: Adresin Hotel - 22 kW AC
 S;C;36.898893;30.699867;0;1;22.0;0;biogreen;BioGreen: Grand Kayalar Otel - 22 kW AC
@@ -8952,7 +8955,6 @@ S;C;39.077232;26.892936;0;1;22.0;0;zes;zes • Dikili Migros
 S;C;38.445861;27.185819;0;1;22.0;0;zes;zes • Folkart Incity
 S;C;38.284276;26.377368;0;1;22.0;0;zes;zes • Gaia Alaçatı Hotel
 S;C;37.9627;27.3726;0;1;22.0;0;zes;zes • Hitit Hotel Selçuk
-S;C;38.261845;27.164825;0;1;22.0;0;zes;zes • İsabey Bağları
 S;C;38.403418;27.128812;0;1;22.0;0;zes;zes • İzmir Park AVM
 S;C;38.201515;27.349601;0;1;22.0;0;zes;zes • Key Museum Torbalı
 S;C;37.935913;27.279369;0;1;22.0;0;zes;zes • Korumar Ephesus Beach Resort
@@ -9016,7 +9018,6 @@ S;C;40.674531;31.44003;0;1;22.0;0;zes;zes • Abant Lotus Otel
 S;C;40.727351;31.603304;0;1;22.0;0;zes;zes • Bolu Migros
 S;C;40.688826;30.19278;0;1;22.0;0;zes;zes • Cabir Deluxe Hotel Sapanca
 S;C;40.757598;29.850741;0;1;22.0;0;zes;zes • Derince Kipa Kocaeli
-S;C;40.683104;31.629462;0;1;22.0;0;zes;zes • Gazelle Resort Bolu
 S;C;40.73119;31.569125;0;1;22.0;0;zes;zes • Hampton by Hilton Bolu
 S;C;40.590558;31.807031;0;1;22.0;0;zes;zes • Kartalkaya Kartal Otel Bolu
 S;C;40.720285;30.367986;0;1;22.0;0;zes;zes • Sakarya Köfteci Mert
@@ -9179,7 +9180,6 @@ S;C;40.992176;28.712167;0;1;22.0;0;zes;zes • Allure Tower
 S;C;41.024144;28.814728;0;1;22.0;0;zes;zes • The G Hotels
 S;C;40.963821;28.800996;1;1;60.0;0;zes;zes • Aqua Florya Vale Otopark
 S;C;41.066062;29.003323;0;1;22.0;0;zes;zes • Melas Hotel İstanbul
-S;C;41.012029;28.954923;1;0;60.0;0;zes;zes • Holiday Inn Istanbul Old City - Vezneciler
 S;C;38.312801;27.143165;1;0;60.0;0;zes;zes • Gaziemir Kipa
 S;C;38.458427;27.099729;0;1;22.0;0;zes;zes • Bostanlı Migros
 S;C;40.194961;29.057937;0;1;22.0;0;zes;zes • Bursa İl Milli Eğitim Müdürlüğü
@@ -9275,7 +9275,6 @@ S;C;41.0156;29.1772;1;0;60.0;0;zes;zes • Metrogarden AVM Ümraniye
 S;C;38.331446;27.13371;1;0;60.0;0;zes;zes • Svalinn Hotel
 S;C;37.846258;27.844564;1;1;120.0;0;zes;zes • Parktürk Aydın
 S;C;40.991817;28.830428;1;0;60.0;0;zes;zes • Airport AVM
-S;C;37.942818;40.186433;1;0;60.0;0;zes;zes • City Park AVM
 S;C;41.059445;28.812394;1;0;60.0;0;zes;zes • G Rotana Hotel
 S;C;39.793928;30.514206;1;0;60.0;0;zes;zes • Birsen Kebap Pide
 S;C;40.835508;29.436738;1;0;60.0;0;zes;zes • Güzeller OSB Big Shop
@@ -9326,7 +9325,6 @@ S;C;39.063869;34.39226;0;1;22.0;0;zes;zes • Can Kapadokya Dinlenme Tesisleri
 S;C;38.786781;30.564441;0;1;22.0;0;zes;zes • Afyonkarahisar OSB
 S;C;37.830763;29.051191;1;1;60.0;0;zes;zes • Turkuaz Motorlu Araçlar
 S;C;39.796914;32.534086;0;1;22.0;0;zes;zes • Real Grup Petrol Ankara
-S;C;41.273079;41.14219;1;1;180.0;0;zes;zes • RAMADA BY WYNDHAM RİZE FINDIKLI
 S;C;36.556732;31.96751;0;1;22.0;0;zes;zes • Muz Hotel
 S;C;39.587615;30.898373;0;1;22.0;0;zes;zes • Ette Osmanlı Tesisleri - 2
 S;C;37.882415;28.99615;0;1;22.0;0;zes;zes • Kasta Otomotiv
@@ -9393,7 +9391,6 @@ S;C;41.23013;36.421168;0;1;22.0;0;zes;zes • Orhan Acar Petrol Tekkeköy
 S;C;41.186349;36.111958;0;1;22.0;0;zes;zes • Turkish Oil Kavak IMC Petrol
 S;C;38.672112;29.596685;0;1;22.0;0;zes;zes • Cebeci Otel
 S;C;38.411682;28.99892;0;1;22.0;0;zes;zes • Gedik Petrol
-S;C;38.674201;29.562279;0;1;22.0;0;zes;zes • Lina Kasap Restorant
 S;C;37.0155;35.2402;1;1;60.0;0;zes;zes • Anemon Adana Hotel
 S;C;36.545;36.1439;1;1;60.0;0;zes;zes • Anemon Iskenderun Hotel
 S;C;41.026541;29.115566;1;0;60.0;0;zes;zes • Hisar Hospital
@@ -9489,7 +9486,6 @@ S;C;40.275695;26.625292;1;0;180.0;0;zes;zes • Batı Lapseki - Çanakkale Yön�
 S;C;40.275891;26.628381;1;0;180.0;0;zes;zes • Doğu Lapseki - İstanbul Yönü
 S;C;36.546601;29.125027;0;1;22.0;0;zes;zes • Belcekız Otel
 S;C;36.62414;29.125713;0;1;22.0;0;zes;zes • Fethiye Migros
-S;C;40.646245;29.282005;1;1;180.0;0;zes;zes • Hilton Garden lnn Yalova
 S;C;41.089474;29.286535;1;1;180.0;0;zes;zes • ICA Ömerli Bi' Mola DT
 S;C;36.878801;30.662007;1;0;60.0;0;zes;zes • Su Otel Antalya
 S;C;38.7359;35.4953;1;0;60.0;0;zes;zes • Novotel Kayseri
@@ -9500,7 +9496,6 @@ S;C;40.65365;29.246013;0;1;22.0;0;zes;zes • Yalova Ticaret ve Sanayi Odası - 
 S;C;38.781745;30.498844;0;1;22.0;0;zes;zes • TrioVista Konakları 3
 S;C;41.082789;29.012433;1;1;60.0;0;zes;zes • İş Kuleleri Kule 2 - 3
 S;C;42.015425;35.187594;1;1;60.0;0;zes;zes • Vira Otel Suites
-S;C;40.265433;26.382735;0;1;22.0;0;zes;zes • Hotel Caeli Çanakkale
 S;C;39.902271;30.033437;0;1;22.0;0;zes;zes • Grand Çalı Otel
 S;C;36.792914;31.375294;0;1;22.0;0;zes;zes • Armas Bella Sun
 S;C;36.889658;30.741914;0;1;22.0;0;zes;zes • Armas Global
@@ -9552,7 +9547,6 @@ S;C;38.448053;27.180165;0;1;22.0;0;zes;zes • Mistral Rezidans
 S;C;38.723344;35.526788;1;0;60.0;0;zes;zes • Mix Kayseri Yaşam Merkezi Açık Otopark
 S;C;36.780906;31.426051;1;1;60.0;0;zes;zes • Novamall Manavgat AVM
 S;C;40.99593;28.909959;1;0;60.0;0;zes;zes • Olivium AVM
-S;C;41.363589;33.766262;1;0;180.0;0;zes;zes • Park Dedeman Kastamonu
 S;C;41.04242;28.967556;1;1;60.0;0;zes;zes • Piyalepaşa İstanbul
 S;C;37.600274;36.820953;1;0;180.0;0;zes;zes • Ramada Otel Kahramanmaraş
 S;C;41.336044;36.273357;1;0;60.0;0;zes;zes • Samsun Citymall AVM
@@ -9565,7 +9559,6 @@ S;C;38.549657;28.675797;1;0;400.0;0;zes;zes • Akdoğan Petrol
 S;C;37.654299;34.701;1;0;400.0;0;zes;zes • Demireller Başmakçı Dinlenme Tesisi Adana Yönü
 S;C;41.024697;28.814375;1;0;60.0;0;zes;zes • Divan Rezidans G Plus
 S;C;41.23473;28.884231;1;0;180.0;0;zes;zes • ICA Odayeri Bi’ Mola DT
-S;C;38.09652;27.727827;1;0;42.0;0;zes;zes • Tire Park AVM
 S;C;40.715385;29.923252;1;0;60.0;0;zes;zes • Wellborn Luxury Hotel
 S;C;40.918367;29.174769;1;1;400.0;0;zes;zes • Anatolium Marmara AVM İstanbul
 S;C;37.064297;36.234545;1;0;180.0;0;zes;zes • Park 328 AVM Osmaniye
@@ -9669,11 +9662,9 @@ S;C;37.814409;27.27045;0;1;22.0;0;zes;zes • Ephesia Holiday Beach Club
 S;C;41.258491;32.674869;0;1;22.0;0;zes;zes • Hilton Safranbolu
 S;C;41.217407;32.760738;0;1;22.0;0;zes;zes • Safranpark AVM Safranbolu
 S;C;41.451924;33.735221;0;1;22.0;0;zes;zes • Gölköy Yaşam Resort
-S;C;40.940091;33.869928;1;0;180.0;0;zes;zes • Mete Dinlenme Tesisleri
 S;C;38.637786;34.902346;0;1;22.0;0;zes;zes • Kayakapı Premium Caves Hotel Nevşehir
 S;C;38.601564;34.686837;0;1;22.0;0;zes;zes • Nevşehir Kral Bosch Araç Servisi
 S;C;38.6246;34.7152;1;1;60.0;0;zes;zes • Nissara AVM Nevşehir
-S;C;38.555751;34.714015;0;1;22.0;0;zes;zes • Saatçi Makina
 S;C;38.629778;34.903935;0;1;22.0;0;zes;zes • Utopia Cave Cappadocia Nevşehir
 S;C;38.702327;34.842252;0;1;22.0;0;zes;zes • Venessa Seramik Nevşehir
 S;C;41.236203;36.413421;0;1;22.0;0;zes;zes • AZİZ ATİK RENAULT
@@ -9692,7 +9683,6 @@ S;C;41.028017;29.211341;1;0;60.0;0;zes;zes • Çekmeköy Belediyesi Güngören 
 S;C;40.970719;35.787275;0;1;22.0;0;zes;zes • Hilas Termal Resort&Spa
 S;C;41.330758;36.291561;1;1;180.0;0;zes;zes • Yeşilyurt AVM Açık Otopark
 S;C;41.227322;36.450309;1;1;60.0;0;zes;zes • Park lnn By Radisson Samsun
-S;C;41.206413;37.000776;1;0;400.0;0;zes;zes • Payidar Restoran
 S;C;40.467954;32.661659;0;1;22.0;0;zes;zes • Ankara Eliz Hotel
 S;C;37.645847;28.029448;1;0;180.0;0;zes;zes • Kaltun Opet Çine
 S;C;37.878345;27.265358;0;1;22.0;0;zes;zes • Korumar Hotels Kuşadası
@@ -9820,7 +9810,6 @@ S;C;37.81489;29.062422;1;1;180.0;0;zes;zes • Coşkunlar Otomotiv Denizli DC
 S;C;37.868733;32.512737;1;1;60.0;0;zes;zes • Hilton Garden lnn Konya
 S;C;41.010235;28.875248;1;0;120.0;0;zes;zes • Güngören Belediyesi Başkanlık Otoparkı
 S;C;39.420899;29.986211;1;1;60.0;0;zes;zes • Hilton Garden Inn Kütahya
-S;C;41.032908;29.035499;1;0;60.0;0;zes;zes • Bridge Restaurant
 S;C;41.092063;29.097449;1;0;180.0;0;zes;zes • Limak Eurasia Luxury Hotel Açık Otopark
 S;C;41.021241;28.901781;1;0;120.0;0;zes;zes • Mengerler Davutpaşa Showroom
 S;C;40.725004;31.436977;1;1;180.0;0;zes;zes • Bolu Koru Hotel
@@ -9866,7 +9855,6 @@ S;C;40.969682;29.255341;1;0;60.0;0;zes;zes • Atlaspark AVM
 S;C;36.85918;31.023994;1;0;60.0;0;zes;zes • Bellis Deluxe Hotel
 S;C;40.337727;36.544264;1;1;60.0;0;zes;zes • Dedeman Tokat Hotel
 S;C;41.066169;29.000599;1;0;60.0;0;zes;zes • Fairmont Quasar İstanbul
-S;C;36.683147;29.075492;1;0;60.0;0;zes;zes • Fethiye Sensatori Barut Hotel
 S;C;40.832639;32.732215;1;0;180.0;0;zes;zes • Kocalar Çerkeş Dinlenme Tesisi
 S;C;40.467063;32.363673;1;0;180.0;0;zes;zes • Kocalar Tatlak Dinlenme Tesisi İstanbul Yönü
 S;C;37.138457;27.559843;0;1;22.0;0;zes;zes • Lujo Hotel
@@ -9903,7 +9891,6 @@ S;C;41.051098;28.987125;1;0;60.0;0;zes;zes • Ramada Plaza By Wyndham Istanbul 
 S;C;36.913428;30.769015;1;0;60.0;0;zes;zes • Metro Market Antalya
 S;C;41.235965;28.907532;1;1;180.0;0;zes;zes • ICA Çiftalan Bi' Mola DT
 S;C;39.910193;32.777766;1;0;400.0;0;zes;zes • Cepa AVM Bauhaus Girişi
-S;C;41.007222;29.200331;1;1;180.0;0;zes;zes • Çamsan Park AVM İstanbul
 S;C;36.939868;30.923846;1;0;180.0;0;zes;zes • Kırbıyık Mall
 S;C;40.205451;29.344374;1;0;240.0;0;zes;zes • Aytemiz Kestel Petrol
 S;C;41.019097;28.630916;1;0;180.0;0;zes;zes • Beylikdüzü Opet
@@ -9937,7 +9924,6 @@ S;C;40.746939;29.944723;0;1;22.0;0;zes;zes • Emex Otel
 S;C;40.761782;29.961256;1;0;60.0;0;zes;zes • Toyota Plaza Kaya
 S;C;40.75524;29.946776;1;0;180.0;0;zes;zes • Outlet Center İzmit
 S;C;38.45119;27.187388;1;0;60.0;0;zes;zes • Bayraklı Tower
-S;C;38.616258;27.398743;1;0;60.0;0;zes;zes • Manisa Prime AVM Açık Otopark
 S;C;36.670112;29.130939;1;0;60.0;0;zes;zes • Metro Market Fethiye
 S;C;40.746533;30.063685;1;0;180.0;0;zes;zes • Özdilek Kocaeli AVM
 S;C;40.989888;28.66864;1;0;180.0;0;zes;zes • Yakuplu Opet
@@ -10046,7 +10032,6 @@ S;C;36.89471;30.715253;1;0;60.0;0;zes;zes • Adalya Petrol Antalya
 S;C;38.248924;33.533545;1;0;180.0;0;zes;zes • Aytemiz Şanlı Petrol
 S;C;36.65641;29.16177;1;0;180.0;0;zes;zes • Coşkunlar Otomotiv Fethiye
 S;C;38.275379;27.139069;1;0;240.0;0;zes;zes • Erboy Plaza
-S;C;41.063926;28.987851;1;0;160.0;0;zes;zes • Marriot Hotel Şişli
 S;C;36.902874;34.869165;1;0;400.0;0;zes;zes • Mega Petrol
 S;C;40.659531;29.279119;0;1;22.0;0;zes;zes • İdo Yalova
 S;C;36.913328;30.696866;1;0;60.0;0;zes;zes • Onay Hamamı Dokuma Şube
@@ -10070,7 +10055,6 @@ S;C;37.165032;27.590016;1;0;160.0;0;zes;zes • Kariaport AVM
 S;C;37.808154;27.277897;1;0;60.0;0;zes;zes • Kuşadası AVM Arka Otopark
 S;C;36.795987;34.575759;1;0;180.0;0;zes;zes • Metro Market Mersin
 S;C;40.982985;29.106428;1;0;180.0;0;zes;zes • Mirsan Otomotiv
-S;C;41.66598;26.574686;1;0;180.0;0;zes;zes • Rys Hotel & Restaurant Edirne
 S;C;41.214898;29.031889;1;0;400.0;0;zes;zes • Sarıyer Market Zekeriyaköy
 S;C;40.988687;27.576594;1;0;180.0;0;zes;zes • YSK Center
 S;C;37.020967;37.339784;1;1;60.0;0;zes;zes • Oska – Kule Hotel
@@ -10131,7 +10115,6 @@ S;C;39.894731;32.64797;1;0;60.0;0;zes;zes • Bağlıca Meydan Çarşı
 S;C;37.380479;27.330345;0;1;22.0;0;zes;zes • Akra Didim Resort & Spa
 S;C;36.221203;29.983073;0;1;22.0;0;zes;zes • Andriake Beach Club Otel
 S;C;39.917519;30.01502;1;0;400.0;0;zes;zes • Bozüyük Sarar Outlet İstanbul Yönü
-S;C;40.980785;29.097191;1;1;400.0;0;zes;zes • City's İstanbul
 S;C;41.020805;29.183123;1;1;60.0;0;zes;zes • Çekmeköy Kapalı Katlı Otoparkı - Çekpa
 S;C;41.011672;28.815797;1;0;180.0;0;zes;zes • Starcity Outlet AVM
 S;C;36.942324;30.711689;1;0;160.0;0;zes;zes • Tahtakale AVM Gazi Şubesi
@@ -10157,7 +10140,6 @@ S;C;38.731481;35.525353;1;0;60.0;0;zes;zes • İpeksaray AVM
 S;C;38.723332;35.485382;1;1;60.0;0;zes;zes • Wyndham Grand Kayseri
 S;C;40.082277;32.960379;1;0;400.0;0;zes;zes • Otonomi Galericiler Sitesi
 S;C;37.576572;31.564042;1;0;400.0;0;zes;zes • Demirkapı Dinlenme Tesisleri
-S;C;39.869602;36.624161;1;0;400.0;0;zes;zes • Yıldız Dinlenme Tesisi
 S;C;39.962831;32.771424;1;0;180.0;0;zes;zes • Podium AVM Açık Otopark Ankara
 S;C;40.601168;31.275269;1;1;60.0;0;zes;zes • Abant Köşk Hoteli
 S;C;36.711688;29.915832;1;0;160.0;0;zes;zes • Çavuşoğlu Süt Fabrika Satış Mağazası
@@ -10198,7 +10180,6 @@ S;C;38.927993;27.70282;1;0;180.0;0;zes;zes • Oksijen O320 İstanbul Yönü
 S;C;38.930311;27.703305;1;0;180.0;0;zes;zes • Oksijen O320 İzmir Yönü
 S;C;39.437496;31.559413;1;0;720.0;0;zes;zes • TŞOF Sivrihisar DC
 S;C;39.08668;26.916823;1;0;400.0;0;zes;zes • Ramiz Plus Dikili
-S;C;39.990874;32.643678;1;0;160.0;0;zes;zes • Kaşmir Center AVM Ankara
 S;C;41.3209;27.967276;1;1;180.0;0;zes;zes • Krempark AVM Tekirdağ
 S;C;41.010261;28.659465;1;0;180.0;0;zes;zes • Marmarapark AVM İstanbul
 S;C;41.07024;36.030337;1;0;60.0;0;zes;zes • An İnşaat Acar Petrol Kavak
@@ -10244,6 +10225,28 @@ S;C;41.162102;29.572862;1;0;120.0;0;zes;zes • Şile Devlet Hastanesi-2
 S;C;40.922076;29.304401;0;1;22.0;0;zes;zes • Hobi Extra Sitesi Pendik
 S;C;41.065335;28.832352;0;1;22.0;0;zes;zes • İstoç Genel Müdürlük
 S;C;39.916011;32.85871;0;1;22.0;0;zes;zes • Parktürk Kocatepe Ankara
+S;C;41.206413;37.000776;1;1;400.0;0;zes;zes • Payidar Restoran
+S;C;39.990874;32.643678;1;0;160.0;0;zes;zes • Kaşmir Center AVM Ankara
+S;C;41.032908;29.035499;1;0;60.0;0;zes;zes • Bridge Restaurant
+S;C;38.555751;34.714015;0;1;22.0;0;zes;zes • Saatçi Makina
+S;C;37.942818;40.186433;1;0;60.0;0;zes;zes • City Park AVM
+S;C;39.869602;36.624161;1;0;400.0;0;zes;zes • Yıldız Dinlenme Tesisi
+S;C;40.646245;29.282005;1;1;180.0;0;zes;zes • Hilton Garden lnn Yalova
+S;C;41.363589;33.766262;1;0;180.0;0;zes;zes • Park Dedeman Kastamonu
+S;C;38.261845;27.164825;0;1;22.0;0;zes;zes • İsabey Bağları
+S;C;41.007222;29.200331;1;0;180.0;0;zes;zes • Çamsan Park AVM İstanbul
+S;C;40.940091;33.869928;1;0;180.0;0;zes;zes • Mete Dinlenme Tesisleri
+S;C;40.683104;31.629462;0;1;22.0;0;zes;zes • Gazelle Resort Bolu
+S;C;40.265433;26.382735;0;1;22.0;0;zes;zes • Hotel Caeli Çanakkale
+S;C;38.09652;27.727827;1;0;60.0;0;zes;zes • Tire Park AVM
+S;C;41.66598;26.574686;1;1;180.0;0;zes;zes • Rys Hotel & Restaurant Edirne
+S;C;41.273079;41.14219;1;0;180.0;0;zes;zes • RAMADA BY WYNDHAM RİZE FINDIKLI
+S;C;41.012029;28.954923;0;1;22.0;0;zes;zes • Holiday Inn Istanbul Old City - Vezneciler
+S;C;38.616258;27.398743;1;0;60.0;0;zes;zes • Manisa Prime AVM Açık Otopark
+S;C;36.683147;29.075492;1;0;60.0;0;zes;zes • Fethiye Sensatori Barut Hotel
+S;C;40.980785;29.097191;1;1;400.0;0;zes;zes • City's İstanbul
+S;C;41.063926;28.987851;1;1;160.0;0;zes;zes • Marriot Hotel Şişli
+S;C;38.674201;29.562279;0;1;22.0;0;zes;zes • Lina Kasap Restorant
 S;C;40.64941;29.16395;0;1;11.0;0;fixcharge;fixcharge • BEYTTÜRK PLUS
 S;C;40.697575;29.50938;1;1;30.0;0;fixcharge;fixcharge • ALTINOVA BELEDİYESİ
 S;C;40.694691;29.616951;0;1;22.0;0;fixcharge;fixcharge • ESKİ HÜKÜMET KONAĞI
@@ -11096,6 +11099,7 @@ S;C;38.410069;43.260393;0;1;22.0;0;gotedygo;gotedygo • VAN EDREMİT 13. ETAP
 S;C;38.410424;43.256646;0;1;22.0;0;gotedygo;gotedygo • VAN EDREMİT 14. ETAP
 S;C;41.065026;28.621415;1;1;180.0;0;gotedygo;gotedygo • ZIRHLI MARKET BÜYÜKÇEKMECE
 S;C;41.010615;28.814713;1;1;180.0;0;gotedygo;gotedygo • ZIRHLI MARKET YENİBOSNA
+S;C;40.7572;30.3927;1;1;180.0;0;gotedygo;gotedygo • KALYONCULAR PETROL
 S;C;38.671027;34.954861;1;0;40.0;0;QC QUIKŞARJ;QC QUIKŞARJ • Simurg Cave House
 S;C;41.126158;28.77533;0;1;11.0;0;QC QUIKŞARJ;QC QUIKŞARJ • BOTANİK PARK SİTESİ 35. BLOK
 S;C;41.125672;28.775601;0;1;11.0;0;QC QUIKŞARJ;QC QUIKŞARJ • BOTANİK PARK SİTESİ 34. BLOK
@@ -12062,7 +12066,6 @@ S;C;41.385193;27.347666;1;0;120.0;0;wat mobilite;wat mobilite • Kırklareli 39
 S;C;40.005521;32.885292;1;1;60.0;0;wat mobilite;wat mobilite • Kuzey Ankara 4. Etap Konutları
 S;C;41.168595;29.561242;1;1;120.0;0;wat mobilite;wat mobilite • Işık Üniversitesi Ana Giriş
 S;C;40.0951;26.386294;0;1;22.0;0;wat mobilite;wat mobilite • Trio Nefes Konutları
-S;C;39.912132;32.804029;1;1;120.0;0;wat mobilite;wat mobilite • Koç Kuleleri
 S;C;36.858065;30.775311;1;0;120.0;0;wat mobilite;wat mobilite • Bal Plaza
 S;C;41.393851;27.381216;1;1;120.0;0;wat mobilite;wat mobilite • Aksoylar Mobilya
 S;C;40.962425;39.975782;1;0;90.0;0;wat mobilite;wat mobilite • Santan Otel Restaurant
@@ -12158,7 +12161,6 @@ S;C;41.2153;32.6483;1;0;120.0;0;wat mobilite;wat mobilite • Opet Karabük Anad
 S;C;37.775471;30.574154;1;0;120.0;0;wat mobilite;wat mobilite • Öz Nebioğulları
 S;C;36.539031;32.039703;0;1;22.0;0;wat mobilite;wat mobilite • Sabaş Beko 1
 S;C;36.463129;32.263338;0;1;11.0;0;wat mobilite;wat mobilite • Sabaş Beko 2
-S;C;37.711579;31.710577;1;0;240.0;0;wat mobilite;wat mobilite • Sunpet Umut-Pet
 S;C;41.070811;29.018074;0;1;22.0;0;wat mobilite;wat mobilite • Teknoloji Plaza
 S;C;38.177986;26.831162;1;0;180.0;0;wat mobilite;wat mobilite • Uçak Kardeşler Dinlenme Tesisleri
 S;C;36.929825;30.725925;0;1;22.0;0;wat mobilite;wat mobilite • Ülker Arçelik 1
@@ -12179,7 +12181,6 @@ S;C;41.244802;32.697091;0;1;11.0;0;wat mobilite;wat mobilite • Çeşmeli Konak
 S;C;39.966737;32.637804;1;0;120.0;0;wat mobilite;wat mobilite • Koçtaş Eryaman
 S;C;41.008638;28.657104;1;0;120.0;0;wat mobilite;wat mobilite • Koçtaş Beylikdüzü
 S;C;40.99392;28.833958;1;0;120.0;0;wat mobilite;wat mobilite • Koçtaş Yenibosna
-S;C;40.660678;29.27789;0;1;22.0;0;wat mobilite;wat mobilite • Setur Marina Yalova
 S;C;38.055729;30.140207;1;0;120.0;0;wat mobilite;wat mobilite • Opet Bağırkanlar
 S;C;38.065483;30.165539;1;0;120.0;0;wat mobilite;wat mobilite • Opet Güneyce
 S;C;40.976882;37.951875;1;0;120.0;0;wat mobilite;wat mobilite • Ford Altaş
@@ -12224,6 +12225,9 @@ S;C;41.053166;28.995556;1;1;60.0;0;wat mobilite;wat mobilite • Amerikan Hastan
 S;C;36.85655;30.606198;1;0;180.0;0;wat mobilite;wat mobilite • Opet Erdem Petrol Hurma
 S;C;40.256951;29.06203;1;0;180.0;0;wat mobilite;wat mobilite • As Outlet
 S;C;38.456987;27.247477;1;0;180.0;0;wat mobilite;wat mobilite • Park Bornova AVM
+S;C;37.711579;31.710577;1;0;240.0;0;wat mobilite;wat mobilite • Sunpet Umut-Pet
+S;C;40.660678;29.27789;1;1;120.0;0;wat mobilite;wat mobilite • Setur Marina Yalova
+S;C;39.912132;32.804029;1;1;180.0;0;wat mobilite;wat mobilite • Koç Kuleleri
 S;C;36.841447;31.117213;1;0;180.0;0;ODEON ŞARJ;ODEON ŞARJ • Xanadu Otel Otopark-2
 S;C;36.86049;31.078773;0;1;22.0;0;ODEON ŞARJ;ODEON ŞARJ • Xanadu Lojman Otopark
 S;C;36.890693;31.224202;1;0;180.0;0;ODEON ŞARJ;ODEON ŞARJ • BEPET Akaryakıt Şarj İstasyonu
@@ -12391,6 +12395,7 @@ S;C;41.004316;28.686141;1;0;160.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Ze
 S;C;40.113391;37.913011;1;0;80.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Mepa Bmw
 S;C;38.248511;27.123021;1;1;120.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Mia Garden
 S;C;37.543995;29.046136;1;0;200.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Enerji Park 20
+S;C;40.98284;29.13365;1;0;160.0;0;ZEPLİN CAR rental;ZEPLİN CAR rental • Zeplin Anex Selectum Otel
 S;C;41.093813;28.775181;1;1;120.0;0;carbonage;carbonage • Medikule
 S;C;39.984475;32.698459;0;1;19.0;0;solinved;solinved • Park Mira A Blok
 S;C;39.984611;32.698158;0;1;16.0;0;solinved;solinved • Park Mira B Blok
@@ -12631,6 +12636,8 @@ S;C;37.855099;32.550233;0;1;11.0;0;VOLTGO;VOLTGO • Konya – Karatay - Cadde P
 S;C;37.855099;32.550233;0;1;11.0;0;VOLTGO;VOLTGO • Konya – Karatay - Cadde Prime Otoparkı
 S;C;37.021503;35.32254;1;0;60.0;0;VOLTGO;VOLTGO • Adana - Seyhan - Bedesten Ocakbaşı
 S;C;37.003832;35.253353;1;0;160.0;0;VOLTGO;VOLTGO • Adana - Seyhan - Oto Cadde AVM
+S;C;37.539536;35.401014;1;0;80.0;0;VOLTGO;VOLTGO • Adana - Aladağ - Çetinkaya Kardeşler Akaryakıt İstasyonu
+S;C;37.249681;35.071107;1;0;160.0;0;VOLTGO;VOLTGO • Adana - Karaisalı - Karaisalı Belediyesi Akaryakıt İstasyonu
 S;C;39.96027;32.889988;0;1;7.5;0;powerpay by metropolcard;powerpay by metropolcard • TERPA DAYANIKLI TÜKETİM MALLARI TİCARET A.Ş.
 S;C;39.855366;32.661666;0;1;11.0;0;powerpay by metropolcard;powerpay by metropolcard • ANKARA OZAN WİNGS SİTESİ SİTE YÖNETİCİLİĞİ-1
 S;C;39.91599;32.644327;0;1;9.0;0;powerpay by metropolcard;powerpay by metropolcard • ANKARA OZAN CITY SİTESİ SİTE YÖNETİCİLİĞİ
@@ -12782,7 +12789,6 @@ S;C;37.90772;34.564306;0;1;22.0;0;Teknus;Teknus • Bor Öğretmenevi
 S;C;39.893556;32.771562;0;1;22.0;0;Teknus;Teknus • ODTÜ Teknokent Satgeb
 S;C;39.920919;32.801764;0;1;22.0;0;Teknus;Teknus • TOBB ETÜ Öğrenci Yurdu
 S;C;38.63232;34.790135;1;0;60.0;0;SWAPP;SWAPP • YAŞAR BABA
-S;C;41.039555;28.81444;0;1;7.0;0;fastin energy;fastin energy • Tora Merkez Fastin
 S;C;41.07167;28.642967;0;1;7.4;0;AVRUPA ŞARJ;AVRUPA ŞARJ • ARLON İPLİK
 S;C;40.977421;29.079305;0;1;7.4;0;AVRUPA ŞARJ;AVRUPA ŞARJ • Avrupa Plaza Şarj
 S;C;41.121399;28.630392;0;1;7.4;0;AVRUPA ŞARJ;AVRUPA ŞARJ • Billur Cam Şarj
@@ -12902,6 +12908,154 @@ S;C;37.18021;33.24541;1;0;180.0;0;POWERŞARJ;POWERŞARJ • Karaman Üniversites
 S;C;40.82833;29.4222;1;0;180.0;0;POWERŞARJ;POWERŞARJ • Mutlukent Fitness-G
 S;C;37.235686;31.918247;1;0;180.0;0;POWERŞARJ;POWERŞARJ • Zirve Tınaztepe Dinlenme Tesisleri ve Akaryakıt İstasyonu
 S;C;37.189465;32.247328;1;0;120.0;0;POWERŞARJ;POWERŞARJ • Bozkır Belediyesi Açık Otopark
+S;C;38.668465;39.178355;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ ELAZIĞ VERA AVM
+S;C;37.54397;29.046069;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ TAVAS ENERJİ PARK
+S;C;39.729267;37.006479;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SİVAS MEKA 1 AKARYAKIT
+S;C;39.945416;32.718248;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA CADDE
+S;C;37.588518;36.877303;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANMARAŞ NAZ KONUTLARI
+S;C;39.75422;32.444455;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ SİNCAN TAYMEK
+S;C;39.918615;33.432249;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE ÇİTLEKÇİ
+S;C;40.042216;32.638091;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANKAZAN KVK ENERJİ
+S;C;38.483997;43.362743;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ VAN HYUNDAI AHSEN
+S;C;39.867029;32.857156;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇANKAYA PARK AKMAN
+S;C;37.598911;36.846113;1;0;50.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANMARAŞ ÜSKÜDAR KONUTLARI
+S;C;40.922227;29.159463;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ RİTİM İSTANBUL AVM
+S;C;38.513133;27.93366;1;0;150.0;0;ASTORŞARJ;ASTORŞARJ AHMETLİ ÇAMLIK DİNLENME ALANI
+S;C;36.554499;32.062659;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ALANYA LOOVOX SUITES
+S;C;38.794428;30.388813;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KOLAYLI CUMHURİYET TESİSLERİ
+S;C;39.671518;27.883702;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ KARESİ THE MILLENIUM RESİDENCE
+S;C;37.09821;27.49586;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ DUJA BODRUM HOTEL
+S;C;40.5745;43.1067;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ KARS HYUNDAİ DC
+S;C;38.7513;35.3983;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MEYSU AVM
+S;C;41.117939;28.656575;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ARNAVUTKÖY TESKOOP İŞ MERKEZİ
+S;C;40.931941;29.127126;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ MESA CADDE
+S;C;41.102416;29.290999;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA ÖMERLİ
+S;C;41.198273;28.822308;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA FENERTEPE
+S;C;41.102416;29.290999;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA REŞADİYE
+S;C;41.195994;28.825914;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA IŞIKLAR
+S;C;39.900332;32.68371;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ AĞAÇLI BMW SERVİS
+S;C;39.91182;32.808166;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ MOVENPICK HOTEL ANKARA
+S;C;41.265228;36.379465;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ LOVELET AVM
+S;C;39.97193;32.745077;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ OSTİM OFİM İŞ MERKEZİ
+S;C;39.98339;32.747491;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ  OSTİM ALİMAR İŞ MERKEZİ
+S;C;39.981342;32.749568;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ UZAY ÇAĞI CADDESİ
+S;C;39.973698;32.745868;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ OSTİM OSB MÜDÜRLÜĞÜ
+S;C;39.967119;32.746211;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ BOSNA İŞ MERKEZİ
+S;C;39.969653;32.745714;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ OSTİM PRESTİJ İŞ MERKEZİ
+S;C;39.786518;30.478439;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ ESKİŞEHİR KOÇTAŞ
+S;C;39.44397;31.56787;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BAŞKENT MOLA PARK
+S;C;41.273826;27.978749;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ÇERKEZKÖY TİCARET MERKEZİ
+S;C;36.768657;34.554234;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SAYAPARK AVM
+S;C;36.801541;34.595638;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PALMCİTY AVM
+S;C;37.27941;38.793883;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ HASANOĞLU PETROL
+S;C;41.07818;28.25119;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MAXİ VEGA AVM
+S;C;37.22884;39.77296;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ YÜKSELHAN HOTEL
+S;C;40.1967;29.060178;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BURSA KENT MEYDANI AVM
+S;C;39.870576;33.44779;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE EYPARK
+S;C;39.839783;33.508878;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE ÇİTLEKÇİ
+S;C;41.06308;28.80743;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ MALL OF İSTANBUL
+S;C;37.3227;40.72322;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ MARDİAN MALL AVM
+S;C;37.18279;38.80862;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ URFA CİTY AVM
+S;C;37.89692;41.12998;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ BATMAN WORLDMAR AVM
+S;C;40.25689;29.06231;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ BURSA  ASOUTLET AVM
+S;C;37.090547;36.206796;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ OSMANİYE TUFAN TESİSLERİ
+S;C;39.994475;32.729195;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ASTOR PLAZA
+S;C;39.971202;32.714851;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ATLANTİS AVM
+S;C;37.92619;32.50926;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KONYA ÖZKAYMAK OPEL
+S;C;38.62476;34.8648;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ACER CAVE HOTEL
+S;C;38.759;35.5541;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ THN ELEKTRİK
+S;C;36.88683;30.67615;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ANTALYA ÖZKAYMAK FALEZ
+S;C;36.59891;30.57095;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KEMER ÖZKAYMAK OTEM OTEL
+S;C;36.59854;30.57255;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KEMER ÖZKAYMAK MARİNA
+S;C;36.62555;31.76213;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ALANYA ÖZKAYMAK HOTEL İNCEKUM
+S;C;36.62474;31.76336;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ALANYA ÖZKAYMAK SELECT HOTEL
+S;C;37.89485;41.12885;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BATMAN YAŞAM HASTANESİ
+S;C;40.544326;34.946703;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ÇORUM AHL PARK
+S;C;40.25119;28.95872;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BURSA KORUPARK AVM
+S;C;41.004037;28.687718;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ TORIUM AVM
+S;C;40.80702;30.85779;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BERCESTE İSTANBUL YÖNÜ
+S;C;40.80713;30.84979;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BERCESTE ANKARA YÖNÜ
+S;C;39.91636;30.0183;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BOZÜYÜK SARAR OUTLET BURSA YÖNÜ
+S;C;39.83414;35.00503;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ SELVİ KARDEŞLER AKARYAKIT
+S;C;39.985038;32.700644;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ ÇAKIRLAR ASTİM SKYPARK
+S;C;39.908188;32.743837;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ VIA GREEN
+S;C;37.37762;31.86911;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SEYDİŞEHİR METRO TESİSİ
+S;C;39.984156;32.555873;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ SİNCAN SİNOVA İŞ MERKEZİ
+S;C;39.912231;32.796462;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ VIA TWINS
+S;C;38.67372;34.75453;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ NEVŞEHİR ACER PETROL
+S;C;41.01698;40.51469;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ RİZE TİMYA AVM
+S;C;37.44973;38.32735;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ BOZOVA GAP AKARYAKIT
+S;C;38.79637;30.45704;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ AFİUM AVM ELEKTRİKLİ
+S;C;38.470982;27.21769;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ HASKÖY BORNOVA
+S;C;39.750545;37.01502;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SİVAS İVAPARK AVM
+S;C;39.902617;30.02848;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BOZÜYÜK SARAR OUTLET ESKİŞEHİR YÖNÜ
+S;C;39.78217;30.47906;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA OUTLET AVM
+S;C;39.9099;32.77596;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KENTPARK AVM
+S;C;38.71259;31.0484;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BOLVADİN HEYBELİ TERMAL TESİSLERİ
+S;C;36.920735;30.787438;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ KEPEZ MALL OF ANTALYA
+S;C;37.09332;41.20136;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ NUSAYBİN AYDINLAR KONAKLAMA TESİSİ
+S;C;40.841368;33.167027;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ŞEKERLER DİNLENME TESİSİ
+S;C;37.512239;34.04921;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MİREL HOTEL EREĞLİ
+S;C;41.06383;28.80459;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ MALL OF İSTANBUL HİLTON HOTEL
+S;C;37.8886;32.49595;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KONYA ÖZKAYMAK OTEL
+S;C;39.93648;28.16074;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SUSURLUK METRO TESİSLERİ
+S;C;39.43983;31.56364;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ CAN OSMAN DİNLENME TESİSİ
+S;C;40.72243;31.4683;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ BOLU HIGHWAY OUTLET
+S;C;36.814036;31.336347;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ SİDE WİN HOTEL
+S;C;41.08527;28.612822;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BÜYÜKÇEKMECE FOLKART NEFES
+S;C;39.890611;32.811016;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇANKAYA İPEKYOL KULE REZİDANS
+S;C;41.21657;32.761141;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SAFRANPARK AVM
+S;C;41.295521;32.129138;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ GÖKÇEBEY HUZURPARK KUP PETROL TESİSLERİ
+S;C;41.272809;41.142047;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ FINDIKLI RAMADA BY WYNDHAM
+S;C;37.098999;28.378475;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ ULA MUĞLA ENERJİ
+S;C;40.77158;31.35259;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KAYNAŞLI BERCESTE DİNLENME TESİSLERİ
+S;C;40.042181;32.637896;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANKAZAN KVK ENERJİ
+S;C;39.741794;34.252339;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SEKİLİ ATALAY AKARYAKIT
+S;C;39.884106;32.660294;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ HAYAL PARK EVLERİ
+S;C;37.848616;32.700971;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KARATAY AKF GRUP SOSYAL TESİSLERİ
+S;C;39.796521;26.337918;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ EZİNE PAMAK AKARYAKIT
+S;C;37.6169;39.1558;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SİVEREK ÇELEBİ PETROL
+S;C;37.311352;37.15111;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PAZARCIK GÜLSEDEF DİNLENME TESİSLERİ
+S;C;40.256798;30.020605;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ BİLECİK GÖMLEK SANAYİ
+S;C;40.873255;29.563107;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ DİLOVASI RAFGRUP
+S;C;39.75901;32.804145;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ GÖLBAŞI ÇİTLEKÇİ
+S;C;40.919941;29.306411;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ KURTKÖY MRF CADDE AVM
+S;C;37.475072;31.494384;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ BEYŞEHİR HASYIL BALATİNİ DİNLENME TESİSİ
+S;C;39.900464;32.692247;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ŞA-RA ŞARJ İSTASYONU
+S;C;41.07819;28.25179;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ İSTANBUL SİLİVRİ VEGA  AVM
+S;C;41.09371;29.90331;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SULTANGAZİ VEGA AVM
+S;C;41.235973;28.907609;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA ÇİFTALAN
+S;C;36.087149;32.88049;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ANAMUR SARIOĞLU AKARYAKIT
+S;C;40.889871;29.264341;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PENDİK FARİLYA SİTESİ
+S;C;39.975326;32.883851;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SUBAYEVLERİ VEGA AVM
+S;C;39.882873;32.685926;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ARCADIUM AVM
+S;C;39.88728;32.933309;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ NATA VEGA AVM
+S;C;39.990503;32.695544;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ACİTY AVM
+S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 1
+S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 2
+S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 3
+S;C;41.050211;28.939824;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ HALİÇ KONGRE MERKEZİ
+S;C;37.57688;31.56426;1;0;90.0;0;ASTORŞARJ;ASTORŞARJ DEMİRKAPI DİNLENME TESİSLERİ
+S;C;37.6067;37.7704;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ GÖLBAŞI MHY AKARYAKIT
+S;C;40.869243;35.496139;1;0;344.0;0;ASTORŞARJ;ASTORŞARJ MERZİFON ENSPARK
+S;C;36.911911;30.646198;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ KEPEZ LOEWİNN HOTEL
+S;C;39.952304;32.831893;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ANKAMALL AVM
+S;C;37.992681;32.598096;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SELÇUKLU BEZ-BİL AKARYAKIT
+S;C;40.679006;30.363465;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ARİFİYE CLASS AKARYAKIT
+S;C;36.215689;33.6222;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SİLİFKE BREAK MOLA YOL TESİSLERİ
+S;C;36.347537;30.28319;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ KUMLUCA DOYUM RESTAURANT
+S;C;40.65385;29.25439;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA AVM YALOVA
+S;C;40.313248;28.004497;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ BANDIRMA AKGÜN ELEKTRİK
+S;C;37.394514;38.864194;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ İKRA PETROL
+S;C;37.087286;37.426353;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ŞEHİTKAMİL BOSSAN HOSPİTAL
+S;C;39.875354;32.651685;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ELYA CENTER
+S;C;41.01114;28.65838;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ESENYURT CARREFOURSA
+S;C;36.673757;29.102753;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ FETHİYE JİVA BEACH RESORT
+S;C;38.35258;38.04509;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ AKÇADAĞ KINAY KARDEŞLER AKARYAKIT
+S;C;41.391938;26.800146;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KIRCASALİH BELEDİYESİ
+S;C;37.850905;32.477289;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MERAM TEMAŞEHİR KONUTLARI
+S;C;39.875387;32.65179;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ELYA CENTER
+S;C;36.601875;31.813954;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ ALANYA EKSTRAMALL AVM
 S;C;39.910529;32.649218;1;0;60.0;0;ASTORŞARJ;ASTORŞARJ BAĞLICA MEYDAN
 S;C;37.51804;29.30308;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ACIPAYAM SUIT PARK
 S;C;37.66549;28.01812;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ AYDIN ÇİNE SEL MADENCİLİK
@@ -13123,154 +13277,6 @@ S;C;41.207929;31.953457;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ DEVREK DEVPET AKARYAKI
 S;C;39.994369;32.72938;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ ASTOR PLAZA DC 2
 S;C;36.80453;34.581297;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ MERSİN HAYAT MEYDAN
 S;C;37.056392;37.541854;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ ŞEHİTKAMİL ASKOÇ DİNLENME TESİSLERİ
-S;C;38.668465;39.178355;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ ELAZIĞ VERA AVM
-S;C;37.54397;29.046069;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ TAVAS ENERJİ PARK
-S;C;39.729267;37.006479;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SİVAS MEKA 1 AKARYAKIT
-S;C;39.945416;32.718248;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA CADDE
-S;C;37.588518;36.877303;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANMARAŞ NAZ KONUTLARI
-S;C;39.75422;32.444455;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ SİNCAN TAYMEK
-S;C;39.918615;33.432249;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE ÇİTLEKÇİ
-S;C;40.042216;32.638091;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANKAZAN KVK ENERJİ
-S;C;38.483997;43.362743;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ VAN HYUNDAI AHSEN
-S;C;39.867029;32.857156;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇANKAYA PARK AKMAN
-S;C;37.598911;36.846113;1;0;50.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANMARAŞ ÜSKÜDAR KONUTLARI
-S;C;40.922227;29.159463;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ RİTİM İSTANBUL AVM
-S;C;38.513133;27.93366;1;0;150.0;0;ASTORŞARJ;ASTORŞARJ AHMETLİ ÇAMLIK DİNLENME ALANI
-S;C;36.554499;32.062659;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ALANYA LOOVOX SUITES
-S;C;38.794428;30.388813;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KOLAYLI CUMHURİYET TESİSLERİ
-S;C;39.671518;27.883702;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ KARESİ THE MILLENIUM RESİDENCE
-S;C;37.09821;27.49586;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ DUJA BODRUM HOTEL
-S;C;40.5745;43.1067;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ KARS HYUNDAİ DC
-S;C;38.7513;35.3983;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MEYSU AVM
-S;C;41.117939;28.656575;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ARNAVUTKÖY TESKOOP İŞ MERKEZİ
-S;C;40.931941;29.127126;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ MESA CADDE
-S;C;41.102416;29.290999;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA ÖMERLİ
-S;C;41.198273;28.822308;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA FENERTEPE
-S;C;41.102416;29.290999;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA REŞADİYE
-S;C;41.195994;28.825914;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA IŞIKLAR
-S;C;39.900332;32.68371;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ AĞAÇLI BMW SERVİS
-S;C;39.91182;32.808166;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ MOVENPICK HOTEL ANKARA
-S;C;41.265228;36.379465;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ LOVELET AVM
-S;C;39.97193;32.745077;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ OSTİM OFİM İŞ MERKEZİ
-S;C;39.98339;32.747491;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ  OSTİM ALİMAR İŞ MERKEZİ
-S;C;39.981342;32.749568;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ UZAY ÇAĞI CADDESİ
-S;C;39.973698;32.745868;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ OSTİM OSB MÜDÜRLÜĞÜ
-S;C;39.967119;32.746211;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ BOSNA İŞ MERKEZİ
-S;C;39.969653;32.745714;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ OSTİM PRESTİJ İŞ MERKEZİ
-S;C;39.786518;30.478439;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ ESKİŞEHİR KOÇTAŞ
-S;C;39.44397;31.56787;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BAŞKENT MOLA PARK
-S;C;41.273826;27.978749;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ÇERKEZKÖY TİCARET MERKEZİ
-S;C;36.768657;34.554234;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SAYAPARK AVM
-S;C;36.801541;34.595638;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PALMCİTY AVM
-S;C;37.27941;38.793883;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ HASANOĞLU PETROL
-S;C;41.07818;28.25119;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MAXİ VEGA AVM
-S;C;37.22884;39.77296;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ YÜKSELHAN HOTEL
-S;C;40.1967;29.060178;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BURSA KENT MEYDANI AVM
-S;C;39.870576;33.44779;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE EYPARK
-S;C;39.839783;33.508878;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KIRIKKALE ÇİTLEKÇİ
-S;C;41.06308;28.80743;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ MALL OF İSTANBUL
-S;C;37.3227;40.72322;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ MARDİAN MALL AVM
-S;C;37.18279;38.80862;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ URFA CİTY AVM
-S;C;37.89692;41.12998;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ BATMAN WORLDMAR AVM
-S;C;40.25689;29.06231;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ BURSA  ASOUTLET AVM
-S;C;37.090547;36.206796;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ OSMANİYE TUFAN TESİSLERİ
-S;C;39.994475;32.729195;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ ASTOR PLAZA
-S;C;39.971202;32.714851;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ATLANTİS AVM
-S;C;37.92619;32.50926;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KONYA ÖZKAYMAK OPEL
-S;C;38.62476;34.8648;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ACER CAVE HOTEL
-S;C;38.759;35.5541;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ THN ELEKTRİK
-S;C;36.88683;30.67615;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ANTALYA ÖZKAYMAK FALEZ
-S;C;36.59891;30.57095;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KEMER ÖZKAYMAK OTEM OTEL
-S;C;36.59854;30.57255;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ KEMER ÖZKAYMAK MARİNA
-S;C;36.62555;31.76213;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ALANYA ÖZKAYMAK HOTEL İNCEKUM
-S;C;36.62474;31.76336;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ALANYA ÖZKAYMAK SELECT HOTEL
-S;C;37.89485;41.12885;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BATMAN YAŞAM HASTANESİ
-S;C;40.544326;34.946703;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ÇORUM AHL PARK
-S;C;40.25119;28.95872;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BURSA KORUPARK AVM
-S;C;41.004037;28.687718;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ TORIUM AVM
-S;C;40.80702;30.85779;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BERCESTE İSTANBUL YÖNÜ
-S;C;40.80713;30.84979;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BERCESTE ANKARA YÖNÜ
-S;C;39.91636;30.0183;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BOZÜYÜK SARAR OUTLET BURSA YÖNÜ
-S;C;39.83414;35.00503;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ SELVİ KARDEŞLER AKARYAKIT
-S;C;39.985038;32.700644;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ ÇAKIRLAR ASTİM SKYPARK
-S;C;39.908188;32.743837;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ VIA GREEN
-S;C;37.37762;31.86911;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SEYDİŞEHİR METRO TESİSİ
-S;C;39.984156;32.555873;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ SİNCAN SİNOVA İŞ MERKEZİ
-S;C;39.912231;32.796462;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ VIA TWINS
-S;C;38.67372;34.75453;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ NEVŞEHİR ACER PETROL
-S;C;41.01698;40.51469;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ RİZE TİMYA AVM
-S;C;37.44973;38.32735;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ BOZOVA GAP AKARYAKIT
-S;C;38.79637;30.45704;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ AFİUM AVM ELEKTRİKLİ
-S;C;38.470982;27.21769;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ HASKÖY BORNOVA
-S;C;39.750545;37.01502;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SİVAS İVAPARK AVM
-S;C;39.902617;30.02848;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ BOZÜYÜK SARAR OUTLET ESKİŞEHİR YÖNÜ
-S;C;39.78217;30.47906;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA OUTLET AVM
-S;C;39.9099;32.77596;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ KENTPARK AVM
-S;C;38.71259;31.0484;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BOLVADİN HEYBELİ TERMAL TESİSLERİ
-S;C;36.920735;30.787438;1;1;160.0;0;ASTORŞARJ;ASTORŞARJ KEPEZ MALL OF ANTALYA
-S;C;37.09332;41.20136;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ NUSAYBİN AYDINLAR KONAKLAMA TESİSİ
-S;C;40.841368;33.167027;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ŞEKERLER DİNLENME TESİSİ
-S;C;37.512239;34.04921;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MİREL HOTEL EREĞLİ
-S;C;41.06383;28.80459;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ MALL OF İSTANBUL HİLTON HOTEL
-S;C;37.8886;32.49595;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KONYA ÖZKAYMAK OTEL
-S;C;39.93648;28.16074;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SUSURLUK METRO TESİSLERİ
-S;C;39.43983;31.56364;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ CAN OSMAN DİNLENME TESİSİ
-S;C;40.72243;31.4683;1;1;300.0;0;ASTORŞARJ;ASTORŞARJ BOLU HIGHWAY OUTLET
-S;C;36.814036;31.336347;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ SİDE WİN HOTEL
-S;C;41.08527;28.612822;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ BÜYÜKÇEKMECE FOLKART NEFES
-S;C;39.890611;32.811016;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇANKAYA İPEKYOL KULE REZİDANS
-S;C;41.21657;32.761141;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SAFRANPARK AVM
-S;C;41.295521;32.129138;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ GÖKÇEBEY HUZURPARK KUP PETROL TESİSLERİ
-S;C;41.272809;41.142047;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ FINDIKLI RAMADA BY WYNDHAM
-S;C;37.098999;28.378475;1;0;320.0;0;ASTORŞARJ;ASTORŞARJ ULA MUĞLA ENERJİ
-S;C;40.77158;31.35259;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KAYNAŞLI BERCESTE DİNLENME TESİSLERİ
-S;C;40.042181;32.637896;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KAHRAMANKAZAN KVK ENERJİ
-S;C;39.741794;34.252339;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SEKİLİ ATALAY AKARYAKIT
-S;C;39.884106;32.660294;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ HAYAL PARK EVLERİ
-S;C;37.848616;32.700971;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KARATAY AKF GRUP SOSYAL TESİSLERİ
-S;C;39.796521;26.337918;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ EZİNE PAMAK AKARYAKIT
-S;C;37.6169;39.1558;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SİVEREK ÇELEBİ PETROL
-S;C;37.311352;37.15111;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PAZARCIK GÜLSEDEF DİNLENME TESİSLERİ
-S;C;40.256798;30.020605;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ BİLECİK GÖMLEK SANAYİ
-S;C;40.873255;29.563107;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ DİLOVASI RAFGRUP
-S;C;39.75901;32.804145;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ GÖLBAŞI ÇİTLEKÇİ
-S;C;40.919941;29.306411;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ KURTKÖY MRF CADDE AVM
-S;C;37.475072;31.494384;1;0;400.0;0;ASTORŞARJ;ASTORŞARJ BEYŞEHİR HASYIL BALATİNİ DİNLENME TESİSİ
-S;C;39.900464;32.692247;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ŞA-RA ŞARJ İSTASYONU
-S;C;41.07819;28.25179;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ İSTANBUL SİLİVRİ VEGA  AVM
-S;C;41.09371;29.90331;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SULTANGAZİ VEGA AVM
-S;C;41.235973;28.907609;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ Bİ'MOLA ÇİFTALAN
-S;C;36.087149;32.88049;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ANAMUR SARIOĞLU AKARYAKIT
-S;C;40.889871;29.264341;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ PENDİK FARİLYA SİTESİ
-S;C;39.975326;32.883851;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ SUBAYEVLERİ VEGA AVM
-S;C;39.882873;32.685926;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ARCADIUM AVM
-S;C;39.88728;32.933309;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ NATA VEGA AVM
-S;C;39.990503;32.695544;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ ACİTY AVM
-S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 1
-S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 2
-S;C;41.01911;29.18303;0;1;22.0;0;ASTORŞARJ;ASTORŞARJ ÇEKMEKÖY PARK 3
-S;C;41.050211;28.939824;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ HALİÇ KONGRE MERKEZİ
-S;C;37.57688;31.56426;1;0;90.0;0;ASTORŞARJ;ASTORŞARJ DEMİRKAPI DİNLENME TESİSLERİ
-S;C;37.6067;37.7704;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ GÖLBAŞI MHY AKARYAKIT
-S;C;40.869243;35.496139;1;0;344.0;0;ASTORŞARJ;ASTORŞARJ MERZİFON ENSPARK
-S;C;36.911911;30.646198;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ KEPEZ LOEWİNN HOTEL
-S;C;39.952304;32.831893;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ANKAMALL AVM
-S;C;37.992681;32.598096;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ SELÇUKLU BEZ-BİL AKARYAKIT
-S;C;40.679006;30.363465;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ARİFİYE CLASS AKARYAKIT
-S;C;36.215689;33.6222;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ SİLİFKE BREAK MOLA YOL TESİSLERİ
-S;C;36.347537;30.28319;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ KUMLUCA DOYUM RESTAURANT
-S;C;40.65385;29.25439;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ VEGA AVM YALOVA
-S;C;40.313248;28.004497;1;0;120.0;0;ASTORŞARJ;ASTORŞARJ BANDIRMA AKGÜN ELEKTRİK
-S;C;37.394514;38.864194;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ İKRA PETROL
-S;C;37.087286;37.426353;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ŞEHİTKAMİL BOSSAN HOSPİTAL
-S;C;39.875354;32.651685;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ELYA CENTER
-S;C;41.01114;28.65838;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ESENYURT CARREFOURSA
-S;C;36.673757;29.102753;1;1;180.0;0;ASTORŞARJ;ASTORŞARJ FETHİYE JİVA BEACH RESORT
-S;C;38.35258;38.04509;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ AKÇADAĞ KINAY KARDEŞLER AKARYAKIT
-S;C;41.391938;26.800146;1;0;180.0;0;ASTORŞARJ;ASTORŞARJ KIRCASALİH BELEDİYESİ
-S;C;37.850905;32.477289;1;0;160.0;0;ASTORŞARJ;ASTORŞARJ MERAM TEMAŞEHİR KONUTLARI
-S;C;39.875387;32.65179;1;0;300.0;0;ASTORŞARJ;ASTORŞARJ ELYA CENTER
-S;C;36.601875;31.813954;1;0;240.0;0;ASTORŞARJ;ASTORŞARJ ALANYA EKSTRAMALL AVM
 S;C;41.18368;28.59822;0;1;11.0;0;ENH ŞARJ;ENH ŞARJ • ASB PETROL OPET
 S;C;41.19577;28.61164;0;1;11.0;0;ENH ŞARJ;ENH ŞARJ • AKPINAR SANAYİ SİTESİ
 S;C;40.96263;28.80741;1;1;60.0;0;ENH ŞARJ;ENH ŞARJ • DEVELİ FLORYA
@@ -13329,3 +13335,6 @@ S;C;37.922804;30.485325;0;1;22.0;0;euroLİNE;euroLİNE • Bladeco Fabrika
 S;C;41.075014;28.697753;1;0;120.0;0;ORKOŞARJ;ORKOŞARJ VADİTEPE-2 DC
 S;C;41.008499;28.901703;0;1;22.0;0;ORKOŞARJ;ORKOŞARJ • TOPKAPI-29
 S;C;41.075014;28.697753;0;1;11.0;0;ORKOŞARJ;ORKOŞARJ VADİTEPE-10 AC
+S;C;39.8465;32.6627;0;1;22.0;0;ORKOŞARJ;ORKOŞARJ • SAKURA EVLERİ
+S;C;39.8133;32.5821;0;1;22.0;0;ORKOŞARJ;ORKOŞARJ • TURKUAZ VADİ TOPLU KONUTLARI
+S;C;41.210789;28.714977;1;0;180.0;0;ORKOŞARJ;ORKOŞARJ • MİLTEN BAZAAR
