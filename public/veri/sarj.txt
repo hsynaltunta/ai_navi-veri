@@ -11129,25 +11129,6 @@ S;C;36.708478;37.108434;0;1;22.0;0;QC QUIKŞARJ;QC QUIKŞARJ • GRAND AYKANATLA
 S;C;41.125795;28.776612;1;0;60.0;0;QC QUIKŞARJ;QC QUIKŞARJ • BOTANİK PARK EVLERİ
 S;C;40.977998;28.667945;1;1;80.0;0;QC QUIKŞARJ;QC QUIKŞARJ • ESTON REŞİT PAŞA EVLERİ 3.KISIM
 S;C;41.012854;28.671923;1;1;60.0;0;QC QUIKŞARJ;QC QUIKŞARJ • MİLPARK OTOPARK
-S;C;40.788283;29.977063;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • NAİPOĞLU KUZEY MARMARA OTOBAN GİRİŞİ
-S;C;40.757534;30.022826;0;1;11.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ANTİK KÖFTE RESTORAN
-S;C;40.6991;30.11848;0;1;5.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KARTEPE BELEDİYESİ KAHVALTI EVİ
-S;C;41.00385;28.6885;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TORİUM AVM
-S;C;40.759369;30.01758;0;1;8.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • NAZEN CAFE
-S;C;39.435192;29.995972;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SERA AVM
-S;C;40.187524;29.059432;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ZAFER PLAZA AVM
-S;C;40.249739;28.959126;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KORUPARK AVM
-S;C;40.763006;29.947324;1;0;80.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ÖZKARAARSLAN PETROL OFİSİ-İZMİT
-S;C;36.92266;30.78516;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • MALL OF ANTALYA AVM
-S;C;40.895004;30.471886;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ÖZKARAARSLAN PETROL OFİSİ-SÖĞÜTLÜ
-S;C;40.778853;30.365033;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SERDİVAN AVM
-S;C;41.0565;28.6682;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKBATI AVM
-S;C;41.076931;29.026901;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKMERKEZ
-S;C;40.826085;29.920775;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KOCAELİ ÜNİVERSİTESİ BÜYÜK -AÇIK OTOPARK
-S;C;40.736073;30.027388;1;1;150.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KARTEPE BELEDİYESİ AÇIK OTOPARK
-S;C;40.852104;30.314051;1;0;110.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SAKARYA CAMİLİ-AÇIK OTOPARK
-S;C;40.738841;30.398864;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TT365 SELF SERVİS OTO YIKAMA
-S;C;40.790524;29.97859;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • 107 KARPAY
 S;C;40.738286;29.988725;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TURANAY TURİZM
 S;C;40.709811;29.893519;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • BİLGİLİ KÜLTÜR OKULLARI
 S;C;40.740722;30.41009;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • MEYDAN 54 AVM
@@ -11188,6 +11169,25 @@ S;C;40.727248;30.000674;1;0;55.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;S
 S;C;40.73752;30.398003;1;0;80.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ÖZTÜRKLER OTOMOTİV- SEAT BAYİSİ
 S;C;40.77805;29.971639;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKVEN PREMİUM OFFİCE
 S;C;40.744249;30.0478;0;1;11.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • VEDAT YAPI PRİME SİTESİ
+S;C;40.788283;29.977063;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • NAİPOĞLU KUZEY MARMARA OTOBAN GİRİŞİ
+S;C;40.757534;30.022826;0;1;11.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ANTİK KÖFTE RESTORAN
+S;C;40.6991;30.11848;0;1;5.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KARTEPE BELEDİYESİ KAHVALTI EVİ
+S;C;41.00385;28.6885;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TORİUM AVM
+S;C;40.759369;30.01758;0;1;8.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • NAZEN CAFE
+S;C;39.435192;29.995972;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SERA AVM
+S;C;40.187524;29.059432;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ZAFER PLAZA AVM
+S;C;40.249739;28.959126;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KORUPARK AVM
+S;C;40.763006;29.947324;1;0;80.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ÖZKARAARSLAN PETROL OFİSİ-İZMİT
+S;C;36.92266;30.78516;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • MALL OF ANTALYA AVM
+S;C;40.895004;30.471886;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • ÖZKARAARSLAN PETROL OFİSİ-SÖĞÜTLÜ
+S;C;40.778853;30.365033;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SERDİVAN AVM
+S;C;41.0565;28.6682;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKBATI AVM
+S;C;41.076931;29.026901;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKMERKEZ
+S;C;40.826085;29.920775;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KOCAELİ ÜNİVERSİTESİ BÜYÜK -AÇIK OTOPARK
+S;C;40.736073;30.027388;1;1;150.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KARTEPE BELEDİYESİ AÇIK OTOPARK
+S;C;40.852104;30.314051;1;0;110.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SAKARYA CAMİLİ-AÇIK OTOPARK
+S;C;40.738841;30.398864;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TT365 SELF SERVİS OTO YIKAMA
+S;C;40.790524;29.97859;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • 107 KARPAY
 S;C;40.995927;28.824156;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH A BLOK
 S;C;40.995263;28.824971;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH C BLOK
 S;C;40.995296;28.823902;0;1;22.0;0;TAMŞARJ;TAMŞARJ • Nish İstanbul A Blok

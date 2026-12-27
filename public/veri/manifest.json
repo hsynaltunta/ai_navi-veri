@@ -2,7 +2,7 @@
  "surum": 1,
  "dosyalar": {
   "sarj.txt": {
-   "zaman": 1798275431926,
+   "zaman": 1798363101877,
    "sayi": 13337,
    "boyut": 1095411
   },
@@ -22,10 +22,10 @@
    "boyut": 743686
   },
   "sarj_fiyat.txt": {
-   "zaman": 1798275471927,
+   "zaman": 1798363144411,
    "sayi": 34,
    "boyut": 2441
   }
  },
- "guncelleme": 1798275478389
+ "guncelleme": 1798363148402
 }
