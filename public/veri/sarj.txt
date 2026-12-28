@@ -976,6 +976,7 @@ S;C;37.414892;27.434292;0;1;22.0;0;Elaris Elektrikli Araç Şarj Hizmetleri;Elar
 S;C;40.5584;39.293;0;1;22.0;0;Elaris Elektrikli Araç Şarj Hizmetleri;Elaris Elektrikli Araç Şarj Hizmetleri • Torul Belediyesi
 S;C;40.894;38.8085;0;1;22.0;0;Elaris Elektrikli Araç Şarj Hizmetleri;Elaris Elektrikli Araç Şarj Hizmetleri • Güce Belediyesi
 S;C;37.8336;27.86719;0;1;22.0;0;Elaris Elektrikli Araç Şarj Hizmetleri;Elaris Elektrikli Araç Şarj Hizmetleri • Lotus Teras Rezidans
+S;C;37.712819;34.295234;1;0;80.0;0;Elaris Elektrikli Araç Şarj Hizmetleri;Elaris Elektrikli Araç Şarj Hizmetleri • Aksoylar Petrol
 S;C;41.061529;28.968075;1;1;120.0;0;önizşarj;önizşarj • ÖNİZŞARJ PERPA TİCARET MERKEZİ
 S;C;39.829419;32.728743;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ MEDİCAL PARK İNCEK HASTANESİ
 S;C;36.652565;31.665815;0;1;22.0;0;önizşarj;önizşarj • ÖNİZŞARJ JUSTİNİANO CLUB PARK CONTİ HOTEL
@@ -11129,6 +11130,9 @@ S;C;36.708478;37.108434;0;1;22.0;0;QC QUIKŞARJ;QC QUIKŞARJ • GRAND AYKANATLA
 S;C;41.125795;28.776612;1;0;60.0;0;QC QUIKŞARJ;QC QUIKŞARJ • BOTANİK PARK EVLERİ
 S;C;40.977998;28.667945;1;1;80.0;0;QC QUIKŞARJ;QC QUIKŞARJ • ESTON REŞİT PAŞA EVLERİ 3.KISIM
 S;C;41.012854;28.671923;1;1;60.0;0;QC QUIKŞARJ;QC QUIKŞARJ • MİLPARK OTOPARK
+S;C;40.852104;30.314051;1;0;110.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SAKARYA CAMİLİ-AÇIK OTOPARK
+S;C;40.738841;30.398864;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TT365 SELF SERVİS OTO YIKAMA
+S;C;40.790524;29.97859;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • 107 KARPAY
 S;C;40.738286;29.988725;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TURANAY TURİZM
 S;C;40.709811;29.893519;1;0;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • BİLGİLİ KÜLTÜR OKULLARI
 S;C;40.740722;30.41009;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • MEYDAN 54 AVM
@@ -11185,9 +11189,6 @@ S;C;41.0565;28.6682;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepa
 S;C;41.076931;29.026901;1;1;200.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • AKMERKEZ
 S;C;40.826085;29.920775;1;0;160.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KOCAELİ ÜNİVERSİTESİ BÜYÜK -AÇIK OTOPARK
 S;C;40.736073;30.027388;1;1;150.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • KARTEPE BELEDİYESİ AÇIK OTOPARK
-S;C;40.852104;30.314051;1;0;110.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • SAKARYA CAMİLİ-AÇIK OTOPARK
-S;C;40.738841;30.398864;1;0;120.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • TT365 SELF SERVİS OTO YIKAMA
-S;C;40.790524;29.97859;0;1;22.0;0;Sepaş Akıllı Çözümler Anonim Şirketi;Sepaş Akıllı Çözümler Anonim Şirketi • 107 KARPAY
 S;C;40.995927;28.824156;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH A BLOK
 S;C;40.995263;28.824971;0;1;22.0;0;TAMŞARJ;TAMŞARJ • TAM ŞARJ - NİSH C BLOK
 S;C;40.995296;28.823902;0;1;22.0;0;TAMŞARJ;TAMŞARJ • Nish İstanbul A Blok
