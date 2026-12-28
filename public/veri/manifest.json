@@ -12,14 +12,14 @@
    "boyut": 26496
   },
   "akaryakit.txt": {
-   "zaman": 1797834827675,
-   "sayi": 12128,
-   "boyut": 632693
+   "zaman": 1798443222617,
+   "sayi": 12132,
+   "boyut": 632888
   },
   "mola.txt": {
-   "zaman": 1797835322631,
-   "sayi": 7552,
-   "boyut": 743686
+   "zaman": 1798443610878,
+   "sayi": 7607,
+   "boyut": 748627
   },
   "sarj_fiyat.txt": {
    "zaman": 1798363144411,
@@ -27,5 +27,5 @@
    "boyut": 2441
   }
  },
- "guncelleme": 1798363148402
+ "guncelleme": 1798443611000
 }

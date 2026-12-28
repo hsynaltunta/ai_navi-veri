@@ -177,7 +177,6 @@ M;n9994366824;38.722072;37.280168;dinlenme;0;1;2;Bozkuşlar Dinlenme Tesisleri;A
 M;n10058236110;41.04942;28.687102;tesis;1;1;2;Dinlenme tesisi;Akaryakıt var
 M;n10172013676;39.966657;41.840628;tesis;1;1;2;Dinlenme tesisi;
 M;n10172013677;39.96631;41.841279;tesis;1;1;2;Dinlenme tesisi;
-M;n10172634966;40.962747;29.33006;tesis;1;1;2;Dinlenme tesisi;
 M;n10181608154;40.154733;38.148643;tesis;1;1;2;Dinlenme tesisi;
 M;n10596148608;37.638617;30.728358;dinlenme;0;0;2;Dinlenme alanı;
 M;n10598319656;39.576619;27.039227;tesis;3;2;3;Eurorepar;Restoran, akaryakıt var
@@ -294,6 +293,7 @@ M;n14330095101;37.99054;29.927814;dinlenme;0;1;3;Kaptan Konakoğlu Dinlenme Tesi
 M;n14391899501;41.778861;26.47962;dinlenme;0;3;2;Dinlenme alanı;Kafe var
 M;n14426678905;37.901915;27.803657;dinlenme;0;0;2;Dinlenme Alanı;
 M;n14481157016;41.143142;37.148081;dinlenme;3;2;2;Ali Osman Ulusoy Tesisleri;Restoran, akaryakıt var
+M;n14525177101;39.589801;30.138258;dinlenme;3;2;2;Dinlenme Telesi;Restoran var
 M;w113424205;37.136071;34.859943;tesis;3;2;3;Damlama Servis Alanı;Restoran, akaryakıt var
 M;w113435436;37.137206;34.855034;tesis;3;2;3;Damlama Servis Alanı;Restoran, akaryakıt var
 M;w120407866;40.466976;42.788191;tesis;1;1;3;Dinlenme tesisi;Tuvalet var
@@ -540,8 +540,8 @@ M;w827844174;38.739945;26.986146;tesis;1;3;3;Aliağa Şehit Kemal Servis Alanı;
 M;w841765950;40.472801;37.009071;dinlenme;0;0;2;Dinlenme alanı;
 M;w846780681;41.656457;26.714933;tesis;1;1;2;Köşençiftliği Park Alanı;Akaryakıt var
 M;w846780682;41.65771;26.715714;tesis;1;1;2;Köşençiftliği Park Alanı;Akaryakıt var
-M;w846780691;41.523877;27.081182;tesis;1;1;2;Babaeski Servis Alanı;Akaryakıt var
-M;w846780692;41.5245;27.082352;tesis;1;1;3;Babaeski Servis Alanı;Akaryakıt, tuvalet var
+M;w846780691;41.523877;27.081182;tesis;3;3;3;Babaeski Servis Alanı;Restoran, kafe, akaryakıt var
+M;w846780692;41.5245;27.082352;tesis;3;3;3;Babaeski Servis Alanı;Restoran, kafe, akaryakıt, tuvalet var
 M;w855914573;40.928233;29.43747;tesis;1;1;3;İstanbul Park Servis Alanı;Akaryakıt, tuvalet var
 M;w855914574;40.928762;29.437789;tesis;1;1;3;İstanbul Park Servis Alanı;Akaryakıt, tuvalet var
 M;w881631651;36.247768;30.114577;dinlenme;0;3;2;Dinlenme alanı;Kafe var
@@ -1003,7 +1003,7 @@ M;n2346233851;41.152841;27.835556;restoran;3;3;1;Zest Bistro Çorlu;Restoran, ka
 M;n2346234906;41.153011;27.835395;restoran;3;3;1;Yerciler;Restoran, kafe, hızlı yemek var
 M;n2379571847;40.796899;29.433567;hizli;3;3;1;Burger King;Restoran, kafe, hızlı yemek, akaryakıt var (burger)
 M;n2385652990;40.810221;29.369088;hizli;2;2;1;McDonald's;Hızlı yemek, akaryakıt var
-M;n2388985783;40.729089;31.433075;restoran;3;2;1;Ulusoy;Restoran, akaryakıt var
+M;n2388985783;40.729124;31.433172;restoran;3;2;1;Ulusoy;Restoran, akaryakıt var
 M;n2395646377;39.93084;32.817791;kafe;3;3;1;Keyfimce;Restoran, kafe, hızlı yemek var
 M;n2397936072;41.012345;28.643497;kafe;3;3;1;Gloria's Jeans;Restoran, kafe, hızlı yemek var (kahve)
 M;n2401027210;40.876677;29.240023;kafe;3;3;1;Marmara Aile Çay Bahçesi;Restoran, kafe, hızlı yemek var
@@ -1306,7 +1306,7 @@ M;n4165094913;41.049866;29.025452;restoran;3;3;2;Meshur Bursa Negolkoftelisi;Res
 M;n4165094915;41.050023;29.025387;kafe;3;3;2;Ortakoy Profiterol;Restoran, kafe, hızlı yemek, tuvalet var
 M;n4165094918;41.050152;29.025293;kafe;3;3;1;Alli Dorek Cafe;Restoran, kafe, hızlı yemek var
 M;n4165094921;41.050249;29.02522;kafe;3;3;1;Paklavaci Dedeoglu;Restoran, kafe, hızlı yemek var
-M;n4174613990;38.318573;27.138924;restoran;3;2;1;cadde restorant;Restoran, akaryakıt var
+M;n4174613990;38.318573;27.138924;restoran;3;3;1;cadde restorant;Restoran, kafe, akaryakıt var
 M;n4174613991;37.80811;27.838548;restoran;3;2;1;cafe marin;Restoran, akaryakıt var
 M;n4174658489;38.323775;27.135602;kafe;3;3;1;trileçe dünyası etiler;Restoran, kafe, hızlı yemek var
 M;n4174658490;38.405377;27.070773;restoran;3;2;1;Boğaziçi İnciraltı;Restoran var
@@ -2604,7 +2604,7 @@ M;n6174887395;39.677332;27.933594;kafe;0;3;1;Nefes Cafe;Kafe, akaryakıt var
 M;n6178502220;40.79914;29.437411;kafe;3;3;1;Antik Kafe;Restoran, kafe var
 M;n6187774886;39.932747;32.821875;kafe;0;3;1;Kare Çarşı;Kafe var
 M;n6191723741;39.652558;27.90046;hizli;2;3;1;Burger King;Kafe, hızlı yemek var
-M;n6193061961;40.936949;29.121741;kafe;3;3;1;Bemol;Restoran, kafe, hızlı yemek var
+M;n6193061961;40.936949;29.121741;kafe;3;3;1;Holly Holla;Restoran, kafe, hızlı yemek var
 M;n6196209986;40.965974;39.838002;restoran;3;3;1;Sultan's Mangal Restaurant;Restoran, kafe, akaryakıt var
 M;n6198246588;40.992229;28.846993;restoran;3;3;1;Kırkambarlar Lokantası;Restoran, kafe, hızlı yemek var
 M;n6201496385;38.669113;34.738941;restoran;3;3;1;Çigerci Yakup;Restoran, kafe, hızlı yemek, akaryakıt var
@@ -3589,7 +3589,7 @@ M;n9288113128;40.980801;29.089327;kafe;3;3;1;Starbucks;Restoran, kafe, hızlı y
 M;n9288127453;40.986607;29.110132;restoran;3;3;1;Cajun Corner;Restoran, kafe, hızlı yemek, akaryakıt var
 M;n9288130635;40.984609;29.107089;kafe;3;3;1;Cafe'M;Restoran, kafe, hızlı yemek, akaryakıt var
 M;n9288130636;40.98617;29.109683;restoran;3;3;1;Tatar Salim;Restoran, kafe, hızlı yemek, akaryakıt var
-M;n9288133111;40.985095;29.108271;restoran;3;3;1;Adanalı Şenol Kolcupoğlu;Restoran, kafe, hızlı yemek, akaryakıt var
+M;n9288133111;40.985095;29.108271;restoran;3;3;1;Dürümcü Emmi;Restoran, kafe, hızlı yemek, akaryakıt var
 M;n9292225472;38.631767;30.298792;restoran;3;2;1;Köfteci Yusuf;Restoran, akaryakıt var (Türk mutfağı)
 M;n9292766813;36.545559;32.045611;restoran;3;3;2;Barbecue Olive Garden;Restoran, kafe, tuvalet var
 M;n9299585733;37.61231;28.943947;restoran;3;2;1;Tune;Restoran var (Türk mutfağı)
@@ -4347,6 +4347,7 @@ M;n10182255986;38.674962;29.391147;restoran;3;2;1;Köfteci Yusuf;Restoran, hızl
 M;n10182257591;38.479613;28.118527;restoran;3;2;1;Köfteci Ramiz;Restoran, akaryakıt var
 M;n10183104124;41.005037;28.958007;restoran;3;3;1;Afghan Faryab restaurant;Restoran, kafe, hızlı yemek var (afghan)
 M;n10184727781;39.064398;34.391772;restoran;3;2;1;Öz Çamlibel;Restoran, akaryakıt var
+M;n10185196707;40.747208;31.382511;restoran;3;2;1;Uçar Et Mangal;Restoran var
 M;n10195992592;38.749803;36.450917;kafe;0;3;1;BK ET Lokantasi;Kafe, akaryakıt var
 M;n10197273686;38.722002;36.391654;hizli;2;3;2;Adana kebap;Kafe, hızlı yemek, akaryakıt, tuvalet var
 M;n10197273704;38.728551;36.402539;restoran;3;3;1;Onar;Restoran, kafe, akaryakıt var
@@ -5073,7 +5074,6 @@ M;n11971464221;41.337558;27.968356;kafe;2;3;1;Aydın Durak Kahvehanesi;Kafe, hı
 M;n11977690669;41.00396;28.979043;restoran;3;3;2;Sultanahmet Carlos Terrace Restaurant İstanbul;Restoran, kafe, hızlı yemek, tuvalet var (deniz ürünleri)
 M;n11978767294;38.670088;29.398968;kafe;3;3;2;Coffee Brou;Restoran, kafe, hızlı yemek, tuvalet var (kahve)
 M;n11979588555;40.874123;26.673219;restoran;3;2;1;Torunlar Dinlenme Tesisi;Restoran, akaryakıt var
-M;n11980471037;38.677549;29.45154;kafe;0;3;1;Polis Kantini;Kafe, akaryakıt var
 M;n11980521869;41.004111;28.964435;restoran;3;3;2;Doyuran Ev Yemekleri;Restoran, kafe, hızlı yemek, tuvalet var (kahvaltı)
 M;n11980554269;41.004031;28.964427;restoran;3;3;2;Ulusoy Cafe & Pastane;Restoran, kafe, hızlı yemek, tuvalet var
 M;n11980651471;36.78771;34.612748;kafe;3;3;1;Yürü Künefe;Restoran, kafe, hızlı yemek, akaryakıt var
@@ -6062,6 +6062,8 @@ M;n13382369762;40.340904;27.936287;restoran;3;3;1;Pilav Fakültesi;Restoran, kaf
 M;n13382369768;40.340819;27.937165;restoran;3;3;1;Rosso Lounge Bistro;Restoran, kafe, hızlı yemek var (italian)
 M;n13382369801;40.34155;27.937289;kafe;3;3;1;Boston Drink & Dessert;Restoran, kafe, hızlı yemek var
 M;n13382369804;40.341521;27.9375;kafe;3;3;1;Ghost Coffee;Restoran, kafe, hızlı yemek var
+M;n13382369816;40.341579;27.936036;kafe;3;3;1;Piu Del Coffee;Restoran, kafe, hızlı yemek var
+M;n13382369818;40.34157;27.936207;kafe;3;3;1;Capuchin Coffe;Restoran, kafe, hızlı yemek var
 M;n13383491651;38.488686;27.076188;hizli;3;2;1;Erbab Çiğ Köfte;Restoran, hızlı yemek var
 M;n13385770550;39.947738;32.707715;restoran;3;2;1;Bizim Kanatçı;Restoran, akaryakıt var
 M;n13385774015;39.946082;32.717234;hizli;2;3;1;Öztürk Kokoreç;Kafe, hızlı yemek, akaryakıt var
@@ -6938,7 +6940,7 @@ M;n14446344101;36.272418;32.310161;hizli;3;3;1;Bülent Börekçilik;Restoran, ka
 M;n14451967201;40.921752;29.156985;restoran;3;3;1;Puzzle;Restoran, kafe var
 M;n14451967401;40.921928;29.157079;kafe;3;3;1;Meşhur Sarıyer Börekçisi;Restoran, kafe var
 M;n14451967402;40.922545;29.157343;restoran;3;3;1;Hacı Ahmet Efendi;Restoran, kafe var (Türk mutfağı)
-M;n14451981401;40.921953;29.158715;restoran;3;3;1;Köfteci Yusuf;Restoran, kafe var
+M;n14451981401;40.921953;29.158715;restoran;3;3;1;Köfteci Yusuf;Restoran, kafe var (Türk mutfağı)
 M;n14452002501;40.922384;29.15711;kafe;3;3;1;Bülent Börekçilik;Restoran, kafe var
 M;n14453559943;41.021681;29.047296;hizli;3;3;2;Oses Çiğköfte;Restoran, kafe, hızlı yemek, tuvalet var
 M;n14454897984;40.953463;29.094629;restoran;3;3;2;Maziden Hasan Chef;Restoran, kafe, hızlı yemek, tuvalet var
@@ -6984,6 +6986,7 @@ M;n14482065901;38.749893;35.398165;hizli;2;2;1;Popeyes;Hızlı yemek, akaryakıt
 M;n14484670273;36.786476;31.411446;restoran;3;3;1;Sosyete Sucuk Ekmek Kadirli Sucuğu;Restoran, kafe, akaryakıt var
 M;n14484683701;40.341569;27.936144;kafe;3;3;1;Capuchin Coffee;Restoran, kafe, hızlı yemek var (kahve)
 M;n14485043169;40.147032;28.104874;restoran;3;2;1;Akkoç Izgara;Restoran var
+M;n14485641671;40.341516;27.936933;restoran;3;3;1;FK Köroğlu Kafe Restoran;Restoran, kafe, hızlı yemek var
 M;n14485681108;40.340241;27.965935;kafe;3;3;1;Mevsim Kahvaltı Salonu;Restoran, kafe var
 M;n14487065818;41.014644;29.189247;hizli;3;3;2;Oses Çiğköfte;Restoran, kafe, hızlı yemek, akaryakıt, tuvalet var (Türk mutfağı)
 M;n14487848832;41.053156;28.9585;hizli;3;2;1;Ozan Büfe;Restoran, hızlı yemek var (kebap)
@@ -6992,6 +6995,26 @@ M;n14503385938;39.913068;32.808504;restoran;3;3;1;Quick China;Restoran, kafe, h�
 M;n14503394716;39.913125;32.808596;restoran;3;3;1;New Casfle;Restoran, kafe, hızlı yemek var
 M;n14503428601;40.770157;32.03059;kafe;3;3;1;çay salonu;Restoran, kafe, akaryakıt var
 M;n14504363288;41.028332;29.134746;hizli;3;2;1;Lider Pide Salonu;Restoran, hızlı yemek var
+M;n14511554436;41.052898;28.959541;hizli;3;3;1;Pera Kokoreç;Restoran, kafe, hızlı yemek var (kebap)
+M;n14511662773;39.980591;32.659497;hizli;2;3;1;Kebo;Kafe, hızlı yemek, akaryakıt var
+M;n14511669940;39.980723;32.660001;kafe;2;3;1;GUA Coffee;Kafe, hızlı yemek, akaryakıt var
+M;n14511672106;39.980764;32.660131;kafe;2;3;1;Arabica;Kafe, hızlı yemek, akaryakıt var
+M;n14511845830;37.994202;32.520972;kafe;0;3;1;Waffle Home Konya;Kafe var
+M;n14511977256;41.216407;32.657937;kafe;2;3;1;Starbucks;Kafe, hızlı yemek var
+M;n14511977257;41.216423;32.658083;hizli;2;3;1;Popeyes;Kafe, hızlı yemek var
+M;n14511977258;41.216441;32.658206;hizli;2;3;1;Burger King;Kafe, hızlı yemek var
+M;n14512279501;40.937061;29.121529;restoran;3;3;1;Cadde Dürüm;Restoran, kafe, hızlı yemek var
+M;n14516059401;38.317429;27.137871;kafe;3;3;1;13 Coffee Roastery;Restoran, kafe, akaryakıt var (kahve)
+M;n14518991001;38.493975;27.706755;hizli;2;2;1;Komagene çiğ köfte;Hızlı yemek, akaryakıt var
+M;n14520287001;40.924482;29.311014;restoran;3;3;1;Kallav;Restoran, kafe, hızlı yemek var
+M;n14520684225;40.924467;29.310879;restoran;3;3;1;CEO's Lounge;Restoran, kafe, hızlı yemek var
+M;n14520684226;40.924583;29.311055;hizli;3;3;1;Arby's;Restoran, kafe, hızlı yemek var (sandviç)
+M;n14522864529;41.524435;27.083386;kafe;3;3;1;Coffeexpress;Restoran, kafe, akaryakıt var
+M;n14522897601;41.524415;27.083429;restoran;3;3;1;Köftexpress;Restoran, kafe, akaryakıt var
+M;n14525182801;39.58946;30.138906;restoran;3;2;1;Dogada Mola;Restoran var
+M;n14525942191;40.757668;31.356244;kafe;0;3;2;Saklı Bahçe Çay Bahçesi;Kafe, tuvalet var
+M;n14525942212;40.747432;31.380547;restoran;3;2;1;Eniştenin Yeri;Restoran var (kebap)
+M;n14525942215;40.752078;31.399374;restoran;3;2;2;Küçükoğlları Et ve Magal;Restoran, tuvalet var (Türk mutfağı)
 M;w26324266;39.770306;32.77296;restoran;3;2;1;Büyülü Bahçe;Restoran var
 M;w28668262;38.704417;34.840935;restoran;3;2;1;Hanedan;Restoran, akaryakıt var
 M;w28668263;38.704307;34.841787;restoran;3;2;1;Zerdali;Restoran, akaryakıt var
@@ -7242,7 +7265,7 @@ M;w815435623;39.743679;30.621295;restoran;3;2;1;Oda Restoran;Restoran var (Türk
 M;w821866851;36.270664;30.058851;kafe;0;3;2;Mavi Yengeç;Kafe, tuvalet var
 M;w824888575;38.438533;35.492961;restoran;3;2;1;Develi Mangal Restaurant;Restoran var (Türk mutfağı)
 M;w842585360;37.872474;27.59674;restoran;3;2;1;Park Restoran;Restoran var (yöresel)
-M;w857792302;38.347862;38.287824;restoran;3;3;1;Dedekorkut Restaurant;Restoran, kafe var (Türk mutfağı)
+M;w857792302;38.347862;38.287824;restoran;3;3;2;Dedekorkut Restaurant;Restoran, kafe, tuvalet var (Türk mutfağı)
 M;w865894653;38.458411;27.22283;kafe;0;3;2;Eğitim & Spor Cafe;Kafe, tuvalet var
 M;w866045614;40.759806;29.974203;restoran;3;3;1;Köfteci Yusuf;Restoran, kafe, hızlı yemek, akaryakıt var (Türk mutfağı)
 M;w866786276;40.986684;29.109763;restoran;3;3;1;Beyaz Fırın;Restoran, kafe, hızlı yemek, akaryakıt var
@@ -7506,7 +7529,7 @@ M;w1497307271;39.951426;32.806427;kafe;0;3;1;Bitki Evi Cafe;Kafe var
 M;w1498763889;40.712192;29.914348;restoran;3;2;1;Apaydın catering;Restoran var (Türk mutfağı)
 M;w1505114187;38.674064;29.561989;restoran;3;2;1;Lina Kasap & Restaurant;Restoran var (Türk mutfağı)
 M;w1505123148;37.827157;29.612026;kafe;0;3;2;İstasyon Kafe;Kafe, akaryakıt, tuvalet var
-M;w1520639831;38.348046;38.291811;restoran;3;3;1;Çamlıca Restaurant - Malatya Mutfağı;Restoran, kafe var (Türk mutfağı)
+M;w1520639831;38.348046;38.291811;restoran;3;3;2;Çamlıca Restaurant - Malatya Mutfağı;Restoran, kafe, tuvalet var (Türk mutfağı)
 M;w1531503872;40.828683;31.189653;hizli;3;2;1;Hasan Usta;Restoran, hızlı yemek, akaryakıt var (kebap)
 M;w1534035064;40.995293;29.068133;restoran;3;2;1;Yemekhane;Restoran var
 M;w1539005713;38.795319;30.390264;kafe;3;3;1;Starbucks;Restoran, kafe, akaryakıt var (kahve)
@@ -7547,6 +7570,38 @@ M;w1562267005;40.209251;28.982754;kafe;3;3;2;Nilbel Cafe;Restoran, kafe, hızlı
 M;w1563884686;40.296365;41.548227;kafe;0;3;1;Cevüz Kafe;Kafe, akaryakıt var
 M;w1565083891;40.650361;30.345219;restoran;3;2;1;AhmET ET Köfte;Restoran, akaryakıt var (et)
 M;w1568016140;40.913835;38.421682;kafe;0;3;1;Pink House Cafee;Kafe var
+M;w1568889564;40.757798;31.366685;restoran;3;2;1;Ganita Restorant;Restoran var
+M;w1568889565;40.757582;31.366083;restoran;3;2;1;Ganita Restorant;Restoran var
+M;w1568889566;40.757432;31.365994;restoran;3;2;1;Ganita Restorant;Restoran var
+M;w1568891010;40.752192;31.383952;restoran;3;2;1;Arslan Et Mangal;Restoran var
+M;w1568891015;40.752674;31.384656;restoran;3;2;1;Arslan Et Mangal;Restoran var
 M;w1576809909;39.564419;26.719962;hizli;2;2;1;Edremit Köftecisi;Hızlı yemek var
 M;w1579287100;40.850252;31.049662;restoran;3;3;2;Ağalar Pide Salonu;Restoran, kafe, akaryakıt, tuvalet var (Türk mutfağı)
+M;w1596503883;38.346985;38.290913;kafe;3;3;2;Turkuaz Cafe;Restoran, kafe, tuvalet var
+M;w1596503884;38.347277;38.291652;kafe;3;3;2;Belsos Glutensiz Kafe;Restoran, kafe, tuvalet var
+M;w1597143157;38.67741;29.451689;hizli;2;2;1;Polis Kantini;Hızlı yemek, akaryakıt var
+M;w1597669197;40.747526;31.380511;restoran;3;2;1;Eniştenin Yeri;Restoran var
+M;w1597669198;40.747805;31.379868;restoran;3;2;1;Cafer Usta Et Mangal;Restoran var
+M;w1597669208;40.757062;31.370072;restoran;3;2;1;Manzara Et Mangal;Restoran var
+M;w1597669209;40.757146;31.369813;restoran;3;2;1;Manzara Et Mangal;Restoran var
+M;w1597669219;40.754697;31.362595;restoran;3;2;1;Bolu Dağı Üç Kardeşler Lokantası;Restoran var
+M;w1597669220;40.75445;31.362833;restoran;3;2;1;Sabrinin Yeri;Restoran var
+M;w1597669221;40.754481;31.362579;restoran;3;2;1;Sabrinin Yeri;Restoran var
+M;w1597669222;40.75455;31.362702;restoran;3;2;1;Sabrinin Yeri;Restoran var
+M;w1597669223;40.755192;31.362267;restoran;3;2;1;Ferdanın Yeri;Restoran var
+M;w1597669224;40.755399;31.362028;restoran;3;2;1;Ferdanın Yeri;Restoran var
+M;w1597669228;40.758037;31.351163;restoran;3;2;1;Kavakyelleri Et Mangal;Restoran var
+M;w1597669229;40.758234;31.351166;restoran;3;2;1;Kavakyelleri Et Mangal;Restoran var
+M;w1597669230;40.758067;31.350854;restoran;3;2;1;Kavakyelleri Et Mangal;Restoran var
+M;w1597669249;40.770577;31.352649;restoran;3;2;1;Berceste Dinlenme Tesisleri;Restoran, akaryakıt var
+M;w1597705825;40.747521;31.383348;restoran;3;2;1;Kurunun Yeri;Restoran var
+M;w1597717569;40.75087;31.38277;restoran;3;2;1;Hacı Bey Et Mangal;Restoran var
+M;w1597717571;40.749209;31.38301;restoran;3;2;1;Muhtarın Yeri;Restoran var
+M;w1597844732;40.719948;31.465418;restoran;3;3;1;Gökdemirler Tesisleri;Restoran, kafe, hızlı yemek, akaryakıt var
+M;w1597909881;40.747836;31.40265;restoran;3;2;1;Muratın Yeri;Restoran var
+M;w1597909885;40.749765;31.407735;restoran;3;2;1;Köroğlu Restoran;Restoran var
+M;w1597957014;40.76359;31.351807;restoran;3;2;1;Sabahattinin Yeri Et Mangal;Restoran, akaryakıt var
+M;w1597957015;40.76372;31.352057;restoran;3;2;1;Sabahattinin Yeri Et Mangal;Restoran, akaryakıt var
+M;w1597957016;40.76344;31.351656;restoran;3;2;1;Sabahattinin Yeri Et Mangal;Restoran, akaryakıt var
+M;w1597957036;40.752123;31.399531;restoran;3;2;1;Küçükoğlları Et ve Magal;Restoran var
 M;r15649244;40.768144;29.814476;kafe;0;3;1;Red Hill Coffee;Kafe var
